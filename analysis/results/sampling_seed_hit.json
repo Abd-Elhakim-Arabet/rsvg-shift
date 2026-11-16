@@ -1,0 +1,163 @@
+{
+ "airplane": {
+  "n_tiles": 91,
+  "hit": 0.46153846153846156,
+  "base_rate": 0.0025,
+  "lift": 184.6153846153846,
+  "level": "seen"
+ },
+ "baseball field": {
+  "n_tiles": 87,
+  "hit": 0.4482758620689655,
+  "base_rate": 0.05,
+  "lift": 8.96551724137931,
+  "level": "seen"
+ },
+ "basketball court": {
+  "n_tiles": 121,
+  "hit": 0.47107438016528924,
+  "base_rate": 0.0475,
+  "lift": 9.917355371900825,
+  "level": "seen"
+ },
+ "bridge": {
+  "n_tiles": 119,
+  "hit": 0.2184873949579832,
+  "base_rate": 0.0275,
+  "lift": 7.944996180290298,
+  "level": "seen"
+ },
+ "chimney": {
+  "n_tiles": 113,
+  "hit": 0.168141592920354,
+  "base_rate": 0.12,
+  "lift": 1.40117994100295,
+  "level": "seen"
+ },
+ "cooling tower": {
+  "n_tiles": 14,
+  "hit": 0.0,
+  "base_rate": 0.0,
+  "lift": null,
+  "level": "novel"
+ },
+ "crane": {
+  "n_tiles": 101,
+  "hit": 0.22772277227722773,
+  "base_rate": 0.02,
+  "lift": 11.386138613861386,
+  "level": "novel"
+ },
+ "greenhouse": {
+  "n_tiles": 121,
+  "hit": 0.34710743801652894,
+  "base_rate": 0.01,
+  "lift": 34.710743801652896,
+  "level": "novel"
+ },
+ "ground track field": {
+  "n_tiles": 114,
+  "hit": 0.7368421052631579,
+  "base_rate": 0.0175,
+  "lift": 42.10526315789473,
+  "level": "seen"
+ },
+ "helipad": {
+  "n_tiles": 100,
+  "hit": 0.19,
+  "base_rate": 0.01,
+  "lift": 19.0,
+  "level": "novel"
+ },
+ "roundabout": {
+  "n_tiles": 120,
+  "hit": 0.775,
+  "base_rate": 0.07,
+  "lift": 11.071428571428571,
+  "level": "novel"
+ },
+ "silo": {
+  "n_tiles": 114,
+  "hit": 0.32456140350877194,
+  "base_rate": 0.0175,
+  "lift": 18.546365914786968,
+  "level": "novel"
+ },
+ "soccer field": {
+  "n_tiles": 120,
+  "hit": 0.8666666666666667,
+  "base_rate": 0.3525,
+  "lift": 2.4586288416075655,
+  "level": "novel"
+ },
+ "solar panel": {
+  "n_tiles": 119,
+  "hit": 0.7815126050420168,
+  "base_rate": 0.4025,
+  "lift": 1.941646223706874,
+  "level": "novel"
+ },
+ "stadium": {
+  "n_tiles": 101,
+  "hit": 0.37623762376237624,
+  "base_rate": 0.0225,
+  "lift": 16.721672167216724,
+  "level": "seen"
+ },
+ "storage tank": {
+  "n_tiles": 119,
+  "hit": 0.7058823529411765,
+  "base_rate": 0.0425,
+  "lift": 16.608996539792386,
+  "level": "seen"
+ },
+ "swimming pool": {
+  "n_tiles": 118,
+  "hit": 0.8305084745762712,
+  "base_rate": 0.215,
+  "lift": 3.862830114308238,
+  "level": "novel"
+ },
+ "tennis court": {
+  "n_tiles": 120,
+  "hit": 0.7333333333333333,
+  "base_rate": 0.0775,
+  "lift": 9.462365591397848,
+  "level": "seen"
+ },
+ "vehicle": {
+  "n_tiles": 119,
+  "hit": 1.0,
+  "base_rate": 0.92,
+  "lift": 1.0869565217391304,
+  "level": "seen"
+ },
+ "clarifier tank": {
+  "n_tiles": 113,
+  "hit": 0.7787610619469026,
+  "base_rate": 0.215,
+  "lift": 3.62214447417164,
+  "level": "novel"
+ },
+ "water tower": {
+  "n_tiles": 98,
+  "hit": 0.2653061224489796,
+  "base_rate": 0.02,
+  "lift": 13.26530612244898,
+  "level": "novel"
+ },
+ "wind turbine": {
+  "n_tiles": 85,
+  "hit": 0.24705882352941178,
+  "base_rate": 0.0,
+  "lift": null,
+  "level": "novel"
+ },
+ "windmill": {
+  "n_tiles": 71,
+  "hit": 0.1267605633802817,
+  "base_rate": 0.025,
+  "lift": 5.070422535211267,
+  "level": "seen"
+ }
+}

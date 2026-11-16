@@ -1,0 +1,76 @@
+{
+ "few edges": {
+  "useful": 11,
+  "empty": 48,
+  "junk": 16,
+  "n": 75,
+  "useful_share": 0.14666666666666667
+ },
+ "_source:ign": {
+  "useful": 31,
+  "empty": 53,
+  "junk": 15,
+  "n": 99,
+  "useful_share": 0.31313131313131315
+ },
+ "_all": {
+  "useful": 91,
+  "empty": 113,
+  "junk": 16,
+  "n": 220,
+  "useful_share": 0.41363636363636364
+ },
+ "water": {
+  "useful": 73,
+  "empty": 61,
+  "n": 134,
+  "useful_share": 0.5447761194029851
+ },
+ "flat": {
+  "empty": 34,
+  "useful": 20,
+  "junk": 5,
+  "n": 59,
+  "useful_share": 0.3389830508474576
+ },
+ "cloud/bright": {
+  "useful": 9,
+  "junk": 1,
+  "n": 10,
+  "useful_share": 0.9
+ },
+ "greyscale": {
+  "junk": 1,
+  "n": 1,
+  "useful_share": 0.0
+ },
+ "blurry": {
+  "junk": 1,
+  "empty": 1,
+  "n": 2,
+  "useful_share": 0.0
+ },
+ "_source:pdok": {
+  "junk": 1,
+  "useful": 20,
+  "empty": 20,
+  "n": 41,
+  "useful_share": 0.4878048780487805
+ },
+ "_source:naip": {
+  "empty": 27,
+  "useful": 26,
+  "n": 53,
+  "useful_share": 0.49056603773584906
+ },
+ "_source:swisstopo": {
+  "useful": 14,
+  "empty": 13,
+  "n": 27,
+  "useful_share": 0.5185185185185185
+ },
+ "_gate2": {
+  "missed_targets": 14,
+  "of": 178
+ }
+}

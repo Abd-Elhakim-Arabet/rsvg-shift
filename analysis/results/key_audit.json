@@ -1,0 +1,68 @@
+{
+ "xview|vehicle|high": {
+  "detections": 18491,
+  "tp": 11700,
+  "no_overlap": 4473,
+  "sampled": 48,
+  "real": 30,
+  "unsure": 6,
+  "key_precision": 0.6327402520144936,
+  "corrected_lo": 0.783928668000649,
+  "corrected_hi": 0.8141663511978801
+ },
+ "xview|vehicle|band": {
+  "detections": 6206,
+  "tp": 705,
+  "no_overlap": 4694,
+  "sampled": 48,
+  "real": 17,
+  "unsure": 12,
+  "key_precision": 0.11359974218498227,
+  "corrected_lo": 0.38147894510688585,
+  "corrected_hi": 0.5705701471694059
+ },
+ "fair1m|vehicle|high": {
+  "detections": 17141,
+  "tp": 12145,
+  "no_overlap": 4535,
+  "sampled": 48,
+  "real": 30,
+  "unsure": 9,
+  "key_precision": 0.7085350913015577,
+  "corrected_lo": 0.8738915465842133,
+  "corrected_hi": 0.92349848316901
+ },
+ "fair1m|vehicle|band": {
+  "detections": 6769,
+  "tp": 273,
+  "no_overlap": 6282,
+  "sampled": 48,
+  "real": 24,
+  "unsure": 15,
+  "key_precision": 0.04033092037228542,
+  "corrected_lo": 0.5043581031171517,
+  "corrected_hi": 0.7943750923326932
+ },
+ "fair1m|ship|high": {
+  "detections": 939,
+  "tp": 602,
+  "no_overlap": 195,
+  "sampled": 48,
+  "real": 29,
+  "unsure": 11,
+  "key_precision": 0.6411075612353567,
+  "corrected_lo": 0.766573482428115,
+  "corrected_hi": 0.8141640042598509
+ },
+ "fair1m|ship|band": {
+  "detections": 253,
+  "tp": 49,
+  "no_overlap": 146,
+  "sampled": 48,
+  "real": 18,
+  "unsure": 10,
+  "key_precision": 0.19367588932806323,
+  "corrected_lo": 0.41007905138339923,
+  "corrected_hi": 0.5303030303030304
+ }
+}

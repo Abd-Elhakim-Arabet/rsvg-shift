@@ -1,0 +1,9776 @@
+{
+ "meta": {
+  "source": "ign",
+  "region": "ile-de-france",
+  "pbf": "ile-de-france.osm.pbf",
+  "gsd_m": 0.25,
+  "cell_m": 302.9,
+  "spacing_cells": 3,
+  "min_objects": 3,
+  "cells_total": 103518,
+  "cells_eligible": 37268,
+  "cat_cells": {
+   "vehicle": 16116,
+   "substation": 9016,
+   "swimming pool": 8876,
+   "roundabout": 4712,
+   "tennis court": 2758,
+   "bridge": 2109,
+   "soccer field": 2095,
+   "construction site": 1822,
+   "basketball court": 1093,
+   "train station": 803,
+   "water tower": 670,
+   "ground track field": 633,
+   "greenhouse": 579,
+   "solar panel": 419,
+   "storage tank": 350,
+   "wastewater plant": 224,
+   "chimney": 188,
+   "airplane": 175,
+   "overpass": 152,
+   "helipad": 106,
+   "harbor": 98,
+   "service area": 75,
+   "silo": 65,
+   "toll station": 56,
+   "crane": 23,
+   "stadium": 22,
+   "windmill": 21,
+   "airport": 20,
+   "golf field": 20,
+   "dam": 19,
+   "baseball field": 15,
+   "wind turbine": 11,
+   "lighthouse": 5,
+   "cooling tower": 1
+  },
+  "seed": 42,
+  "created": "2026-10-13 14:02:19"
+ },
+ "locations": [
+  {
+   "id": "ign_ile-de-france_0000",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.200034,
+   "lat": 48.685829,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.198674,
+    48.68493,
+    2.201395,
+    48.686727
+   ],
+   "cell": [
+    808,
+    20539
+   ],
+   "seed": "cooling tower",
+   "cats": {
+    "substation": 2,
+    "cooling tower": 2,
+    "storage tank": 2
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0001",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.567387,
+   "lat": 49.091974,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.566026,
+    49.091083,
+    2.568747,
+    49.092865
+   ],
+   "cell": [
+    943,
+    20766
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "roundabout": 5,
+    "vehicle": 4,
+    "lighthouse": 1,
+    "windmill": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0002",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.461263,
+   "lat": 48.902731,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.459902,
+    48.901836,
+    2.462623,
+    48.903625
+   ],
+   "cell": [
+    904,
+    20660
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 3,
+    "substation": 2,
+    "construction site": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0003",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.023161,
+   "lat": 49.009938,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.0218,
+    49.009046,
+    2.024521,
+    49.01083
+   ],
+   "cell": [
+    743,
+    20720
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 2,
+    "basketball court": 2,
+    "substation": 1,
+    "baseball field": 1,
+    "soccer field": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0004",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.232688,
+   "lat": 48.766604,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.231327,
+    48.765707,
+    2.234048,
+    48.767501
+   ],
+   "cell": [
+    820,
+    20584
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "substation": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0005",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.605483,
+   "lat": 48.895575,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.604122,
+    48.894681,
+    2.606843,
+    48.89647
+   ],
+   "cell": [
+    957,
+    20656
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0006",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.028603,
+   "lat": 48.849041,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.027242,
+    48.848145,
+    2.029963,
+    48.849936
+   ],
+   "cell": [
+    745,
+    20630
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0007",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.232688,
+   "lat": 48.883051,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.231327,
+    48.882156,
+    2.234048,
+    48.883946
+   ],
+   "cell": [
+    820,
+    20649
+   ],
+   "seed": "windmill",
+   "cats": {
+    "train station": 1,
+    "substation": 1,
+    "bridge": 1,
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 78,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0008",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.249015,
+   "lat": 48.84725,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.247654,
+    48.846355,
+    2.250375,
+    48.848145
+   ],
+   "cell": [
+    826,
+    20629
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 2,
+    "tennis court": 2
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0009",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.485753,
+   "lat": 48.761223,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.484392,
+    48.760326,
+    2.487113,
+    48.76212
+   ],
+   "cell": [
+    913,
+    20581
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 9
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0010",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.363302,
+   "lat": 48.73072,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.361941,
+    48.729822,
+    2.364663,
+    48.731617
+   ],
+   "cell": [
+    868,
+    20564
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 5,
+    "bridge": 2,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0011",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.010931,
+   "lat": 48.563521,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.009571,
+    48.562621,
+    3.012292,
+    48.564422
+   ],
+   "cell": [
+    1106,
+    20471
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 32,
+    "vehicle": 1
+   },
+   "osm_objects": 61,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0012",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.172823,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.171462,
+    48.780054,
+    2.174183,
+    48.781847
+   ],
+   "cell": [
+    798,
+    20592
+   ],
+   "seed": "service area",
+   "cats": {
+    "overpass": 2,
+    "service area": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0013",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.314322,
+   "lat": 48.863364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.312961,
+    48.862469,
+    2.315682,
+    48.864259
+   ],
+   "cell": [
+    850,
+    20638
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 3,
+    "bridge": 2,
+    "train station": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0014",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.191871,
+   "lat": 48.770191,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.19051,
+    48.769294,
+    2.193231,
+    48.771088
+   ],
+   "cell": [
+    805,
+    20586
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 7,
+    "airplane": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0015",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.390513,
+   "lat": 48.827549,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.389153,
+    48.826653,
+    2.391874,
+    48.828444
+   ],
+   "cell": [
+    878,
+    20618
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 8,
+    "bridge": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0016",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.982344,
+   "lat": 48.840087,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.980983,
+    48.839191,
+    1.983704,
+    48.840982
+   ],
+   "cell": [
+    728,
+    20625
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 6,
+    "substation": 1,
+    "airport": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0017",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.352417,
+   "lat": 48.859783,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.351057,
+    48.858888,
+    2.353778,
+    48.860679
+   ],
+   "cell": [
+    864,
+    20636
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 14
+   },
+   "osm_objects": 85,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0018",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.689838,
+   "lat": 48.280003,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.688477,
+    48.279097,
+    2.691198,
+    48.280908
+   ],
+   "cell": [
+    988,
+    20314
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 7,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0019",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.180986,
+   "lat": 48.899153,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.179626,
+    48.898259,
+    2.182347,
+    48.900048
+   ],
+   "cell": [
+    801,
+    20658
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 94,
+    "harbor": 1,
+    "substation": 1
+   },
+   "osm_objects": 111,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0020",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.311601,
+   "lat": 48.825757,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.31024,
+    48.824862,
+    2.312961,
+    48.826653
+   ],
+   "cell": [
+    849,
+    20617
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 53
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0021",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.681674,
+   "lat": 48.65528,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.680314,
+    48.654381,
+    2.683035,
+    48.656178
+   ],
+   "cell": [
+    985,
+    20522
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 42,
+    "swimming pool": 1
+   },
+   "osm_objects": 50,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0022",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.346975,
+   "lat": 48.818591,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.345615,
+    48.817695,
+    2.348336,
+    48.819487
+   ],
+   "cell": [
+    862,
+    20613
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 8,
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0023",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.132006,
+   "lat": 48.793501,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.130645,
+    48.792604,
+    2.133366,
+    48.794397
+   ],
+   "cell": [
+    783,
+    20599
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 4,
+    "bridge": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0024",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.295274,
+   "lat": 48.874103,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.293913,
+    48.873208,
+    2.296634,
+    48.874998
+   ],
+   "cell": [
+    843,
+    20644
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 5
+   },
+   "osm_objects": 29,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0025",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.259899,
+   "lat": 48.909885,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.258538,
+    48.908991,
+    2.26126,
+    48.910779
+   ],
+   "cell": [
+    830,
+    20664
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "substation": 3,
+    "vehicle": 1,
+    "ground track field": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0026",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.458542,
+   "lat": 48.936705,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.457181,
+    48.935811,
+    2.459902,
+    48.937598
+   ],
+   "cell": [
+    903,
+    20679
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 7,
+    "vehicle": 2,
+    "substation": 1
+   },
+   "osm_objects": 164,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0027",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.058535,
+   "lat": 48.771985,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.057175,
+    48.771088,
+    2.059896,
+    48.772881
+   ],
+   "cell": [
+    756,
+    20587
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 5,
+    "vehicle": 2,
+    "substation": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0028",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.219082,
+   "lat": 48.902731,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.217722,
+    48.901836,
+    2.220443,
+    48.903625
+   ],
+   "cell": [
+    815,
+    20660
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 19,
+    "solar panel": 3,
+    "overpass": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0029",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.257178,
+   "lat": 48.865154,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.255817,
+    48.864259,
+    2.258538,
+    48.866049
+   ],
+   "cell": [
+    829,
+    20639
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 26,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0030",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.074862,
+   "lat": 48.988515,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.073502,
+    48.987622,
+    2.076223,
+    48.989408
+   ],
+   "cell": [
+    762,
+    20708
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "toll station": 2,
+    "bridge": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0031",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.665348,
+   "lat": 48.768398,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.663987,
+    48.767501,
+    2.666708,
+    48.769294
+   ],
+   "cell": [
+    979,
+    20585
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 16,
+    "roundabout": 1
+   },
+   "osm_objects": 117,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0032",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.240851,
+   "lat": 48.888419,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.239491,
+    48.887524,
+    2.242212,
+    48.889314
+   ],
+   "cell": [
+    823,
+    20652
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 9,
+    "chimney": 3,
+    "toll station": 2,
+    "bridge": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0033",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.556502,
+   "lat": 48.666064,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.555142,
+    48.665165,
+    2.557863,
+    48.666962
+   ],
+   "cell": [
+    939,
+    20528
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 47,
+    "substation": 2
+   },
+   "osm_objects": 132,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0034",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.774193,
+   "lat": 48.865154,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.772832,
+    48.864259,
+    2.775553,
+    48.866049
+   ],
+   "cell": [
+    1019,
+    20639
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "bridge": 2,
+    "lighthouse": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0035",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.385071,
+   "lat": 48.897364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.38371,
+    48.89647,
+    2.386432,
+    48.898259
+   ],
+   "cell": [
+    876,
+    20657
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "bridge": 8,
+    "wind turbine": 2,
+    "train station": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0036",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.254457,
+   "lat": 48.929554,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.253096,
+    48.92866,
+    2.255817,
+    48.930448
+   ],
+   "cell": [
+    828,
+    20675
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "substation": 3,
+    "vehicle": 2,
+    "basketball court": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0037",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.866711,
+   "lat": 48.70379,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.865351,
+    48.702892,
+    2.868072,
+    48.704688
+   ],
+   "cell": [
+    1053,
+    20549
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0038",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.938806,
+   "lat": 48.997442,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.937445,
+    48.99655,
+    1.940166,
+    48.998335
+   ],
+   "cell": [
+    712,
+    20713
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0039",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.259899,
+   "lat": 48.891997,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.258538,
+    48.891103,
+    2.26126,
+    48.892892
+   ],
+   "cell": [
+    830,
+    20654
+   ],
+   "seed": "golf field",
+   "cats": {
+    "basketball court": 2,
+    "tennis court": 1,
+    "golf field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0040",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.376908,
+   "lat": 48.660672,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.375547,
+    48.659773,
+    2.378268,
+    48.661571
+   ],
+   "cell": [
+    873,
+    20525
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 2,
+    "roundabout": 1,
+    "windmill": 1
+   },
+   "osm_objects": 84,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0041",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.461263,
+   "lat": 48.768398,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.459902,
+    48.767501,
+    2.462623,
+    48.769294
+   ],
+   "cell": [
+    904,
+    20585
+   ],
+   "seed": "stadium",
+   "cats": {
+    "roundabout": 3,
+    "vehicle": 2,
+    "soccer field": 1,
+    "ground track field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0042",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.289831,
+   "lat": 48.556318,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.288471,
+    48.555417,
+    2.291192,
+    48.557218
+   ],
+   "cell": [
+    841,
+    20467
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0043",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.146988,
+   "lat": 49.009938,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.145627,
+    49.009046,
+    3.148348,
+    49.01083
+   ],
+   "cell": [
+    1156,
+    20720
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0044",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.823173,
+   "lat": 48.644493,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.821813,
+    48.643594,
+    2.824534,
+    48.645392
+   ],
+   "cell": [
+    1037,
+    20516
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 12,
+    "vehicle": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0045",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.148333,
+   "lat": 48.635503,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.146972,
+    48.634604,
+    2.149693,
+    48.636402
+   ],
+   "cell": [
+    789,
+    20511
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 7,
+    "solar panel": 2,
+    "service area": 1,
+    "storage tank": 1,
+    "substation": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0046",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.303437,
+   "lat": 48.863364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.302077,
+    48.862469,
+    2.304798,
+    48.864259
+   ],
+   "cell": [
+    846,
+    20638
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 4
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0047",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.208198,
+   "lat": 48.768398,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.206837,
+    48.767501,
+    2.209558,
+    48.769294
+   ],
+   "cell": [
+    811,
+    20585
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 6
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0048",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.35786,
+   "lat": 48.900942,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.356499,
+    48.900048,
+    2.35922,
+    48.901836
+   ],
+   "cell": [
+    866,
+    20659
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 8,
+    "bridge": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0049",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.311601,
+   "lat": 49.164979,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.31024,
+    49.16409,
+    2.312961,
+    49.165869
+   ],
+   "cell": [
+    849,
+    20807
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 6,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0050",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.537454,
+   "lat": 49.008153,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.536094,
+    49.007261,
+    2.538815,
+    49.009046
+   ],
+   "cell": [
+    932,
+    20719
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 5
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0051",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.02044,
+   "lat": 48.610321,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.019079,
+    48.609421,
+    2.0218,
+    48.61122
+   ],
+   "cell": [
+    742,
+    20497
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 6
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0052",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.43133,
+   "lat": 48.741488,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.42997,
+    48.740591,
+    2.432691,
+    48.742385
+   ],
+   "cell": [
+    893,
+    20570
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 33
+   },
+   "osm_objects": 44,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0053",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.322485,
+   "lat": 48.825757,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.321124,
+    48.824862,
+    2.323846,
+    48.826653
+   ],
+   "cell": [
+    853,
+    20617
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 27,
+    "substation": 1,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0054",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.06942,
+   "lat": 49.011723,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.068059,
+    49.01083,
+    2.07078,
+    49.012615
+   ],
+   "cell": [
+    760,
+    20721
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 28
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0055",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.224524,
+   "lat": 49.015292,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.223164,
+    49.0144,
+    2.225885,
+    49.016185
+   ],
+   "cell": [
+    817,
+    20723
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 7,
+    "vehicle": 3,
+    "soccer field": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0056",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.420446,
+   "lat": 49.004583,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.419085,
+    49.003691,
+    2.421806,
+    49.005476
+   ],
+   "cell": [
+    889,
+    20717
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0057",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.341533,
+   "lat": 48.959937,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.340172,
+    48.959043,
+    2.342894,
+    48.96083
+   ],
+   "cell": [
+    860,
+    20692
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "bridge": 2,
+    "chimney": 1,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0058",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.461263,
+   "lat": 48.782744,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.459902,
+    48.781847,
+    2.462623,
+    48.78364
+   ],
+   "cell": [
+    904,
+    20593
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2,
+    "ground track field": 1,
+    "chimney": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0059",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.463984,
+   "lat": 49.024215,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.462623,
+    49.023323,
+    2.465344,
+    49.025107
+   ],
+   "cell": [
+    905,
+    20728
+   ],
+   "seed": "construction site",
+   "cats": {
+    "bridge": 6,
+    "construction site": 6,
+    "train station": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0060",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.180986,
+   "lat": 48.857993,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.179626,
+    48.857098,
+    2.182347,
+    48.858888
+   ],
+   "cell": [
+    801,
+    20635
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 7,
+    "basketball court": 5
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0061",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.303437,
+   "lat": 48.827549,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.302077,
+    48.826653,
+    2.304798,
+    48.828444
+   ],
+   "cell": [
+    846,
+    20618
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 20,
+    "solar panel": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0062",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.107516,
+   "lat": 48.88663,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.106155,
+    48.885735,
+    2.108876,
+    48.887524
+   ],
+   "cell": [
+    774,
+    20651
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 21
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0063",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.066699,
+   "lat": 49.061672,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.065338,
+    49.060781,
+    2.068059,
+    49.062564
+   ],
+   "cell": [
+    759,
+    20749
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 14,
+    "substation": 3,
+    "vehicle": 3
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0064",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.00821,
+   "lat": 48.779158,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.006849,
+    48.778261,
+    3.009571,
+    48.780054
+   ],
+   "cell": [
+    1105,
+    20591
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 13
+   },
+   "osm_objects": 46,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0065",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.26262,
+   "lat": 48.904519,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.26126,
+    48.903625,
+    2.263981,
+    48.905414
+   ],
+   "cell": [
+    831,
+    20661
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "vehicle": 2,
+    "construction site": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0066",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.640857,
+   "lat": 48.649887,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.639497,
+    48.648988,
+    2.642218,
+    48.650785
+   ],
+   "cell": [
+    970,
+    20519
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 37,
+    "substation": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0067",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.274881,
+   "lat": 48.924191,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.27352,
+    48.923297,
+    3.276241,
+    48.925085
+   ],
+   "cell": [
+    1203,
+    20672
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0068",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.295274,
+   "lat": 48.857993,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.293913,
+    48.857098,
+    2.296634,
+    48.858888
+   ],
+   "cell": [
+    843,
+    20635
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0069",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.039487,
+   "lat": 48.777364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.038127,
+    48.776468,
+    2.040848,
+    48.778261
+   ],
+   "cell": [
+    749,
+    20590
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 4,
+    "substation": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 163,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0070",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.205476,
+   "lat": 48.70379,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.204116,
+    48.702892,
+    2.206837,
+    48.704688
+   ],
+   "cell": [
+    810,
+    20549
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 71,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0071",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.624531,
+   "lat": 48.822174,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.62317,
+    48.821278,
+    2.625891,
+    48.82307
+   ],
+   "cell": [
+    964,
+    20615
+   ],
+   "seed": "airport",
+   "cats": {
+    "airplane": 5,
+    "helipad": 2,
+    "airport": 1
+   },
+   "osm_objects": 54,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0072",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.077583,
+   "lat": 48.631906,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.076223,
+    48.631007,
+    2.078944,
+    48.632805
+   ],
+   "cell": [
+    763,
+    20509
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0073",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.004113,
+   "lat": 48.979586,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.002752,
+    48.978693,
+    2.005473,
+    48.980479
+   ],
+   "cell": [
+    736,
+    20703
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 112,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0074",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.257178,
+   "lat": 48.834714,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.255817,
+    48.833818,
+    2.258538,
+    48.835609
+   ],
+   "cell": [
+    829,
+    20622
+   ],
+   "seed": "stadium",
+   "cats": {
+    "tennis court": 4,
+    "substation": 1,
+    "stadium": 1,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0075",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.055814,
+   "lat": 48.967083,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.054454,
+    48.96619,
+    2.057175,
+    48.967976
+   ],
+   "cell": [
+    755,
+    20696
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2,
+    "harbor": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0076",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.363302,
+   "lat": 48.759429,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.361941,
+    48.758532,
+    2.364663,
+    48.760326
+   ],
+   "cell": [
+    868,
+    20580
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0077",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.38235,
+   "lat": 48.831131,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.380989,
+    48.830236,
+    2.38371,
+    48.832027
+   ],
+   "cell": [
+    875,
+    20620
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 7,
+    "harbor": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0078",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.360581,
+   "lat": 48.754048,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.35922,
+    48.753151,
+    2.361941,
+    48.754945
+   ],
+   "cell": [
+    867,
+    20577
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2,
+    "bridge": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0079",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.325206,
+   "lat": 48.861574,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.323846,
+    48.860679,
+    2.326567,
+    48.862469
+   ],
+   "cell": [
+    854,
+    20637
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0080",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.043585,
+   "lat": 48.920615,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.042224,
+    48.919721,
+    3.044945,
+    48.921509
+   ],
+   "cell": [
+    1118,
+    20670
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0081",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.341533,
+   "lat": 48.900942,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.340172,
+    48.900048,
+    2.342894,
+    48.901836
+   ],
+   "cell": [
+    860,
+    20659
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "tennis court": 3,
+    "soccer field": 2,
+    "basketball court": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0082",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.06942,
+   "lat": 48.809632,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.068059,
+    48.808735,
+    2.07078,
+    48.810528
+   ],
+   "cell": [
+    760,
+    20608
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 6,
+    "vehicle": 3
+   },
+   "osm_objects": 29,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0083",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.371465,
+   "lat": 48.927766,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.370105,
+    48.926873,
+    2.372826,
+    48.92866
+   ],
+   "cell": [
+    871,
+    20674
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "soccer field": 1,
+    "ground track field": 1,
+    "construction site": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0084",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.99867,
+   "lat": 48.577926,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.99731,
+    48.577026,
+    2.000031,
+    48.578826
+   ],
+   "cell": [
+    734,
+    20479
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 6
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0085",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.412282,
+   "lat": 48.78633,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.410922,
+    48.785433,
+    2.413643,
+    48.787226
+   ],
+   "cell": [
+    886,
+    20595
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 29
+   },
+   "osm_objects": 37,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0086",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.395956,
+   "lat": 48.893786,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.394595,
+    48.892892,
+    2.397316,
+    48.894681
+   ],
+   "cell": [
+    880,
+    20655
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 30,
+    "soccer field": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0087",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.085747,
+   "lat": 48.804255,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.084386,
+    48.803359,
+    2.087107,
+    48.805151
+   ],
+   "cell": [
+    766,
+    20605
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 18,
+    "vehicle": 10
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0088",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.140169,
+   "lat": 48.802463,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.138809,
+    48.801567,
+    2.14153,
+    48.803359
+   ],
+   "cell": [
+    786,
+    20604
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 6,
+    "basketball court": 1,
+    "storage tank": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0089",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.066699,
+   "lat": 49.050973,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.065338,
+    49.050081,
+    2.068059,
+    49.051865
+   ],
+   "cell": [
+    759,
+    20743
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3,
+    "bridge": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0090",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.281668,
+   "lat": 48.877683,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.280308,
+    48.876788,
+    2.283029,
+    48.878577
+   ],
+   "cell": [
+    838,
+    20646
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0091",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.325206,
+   "lat": 48.942067,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.323846,
+    48.941173,
+    2.326567,
+    48.94296
+   ],
+   "cell": [
+    854,
+    20682
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2,
+    "swimming pool": 2,
+    "tennis court": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0092",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.366023,
+   "lat": 48.841878,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.364663,
+    48.840982,
+    2.367384,
+    48.842773
+   ],
+   "cell": [
+    869,
+    20626
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 4,
+    "train station": 2,
+    "substation": 2,
+    "bridge": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0093",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.9252,
+   "lat": 48.615718,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.923839,
+    48.614819,
+    1.926561,
+    48.616617
+   ],
+   "cell": [
+    707,
+    20500
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 6
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0094",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.308879,
+   "lat": 48.891997,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.307519,
+    48.891103,
+    2.31024,
+    48.892892
+   ],
+   "cell": [
+    848,
+    20654
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 20,
+    "substation": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0095",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.240851,
+   "lat": 48.874103,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.239491,
+    48.873208,
+    2.242212,
+    48.874998
+   ],
+   "cell": [
+    823,
+    20644
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 16,
+    "soccer field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0096",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.303437,
+   "lat": 48.608522,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.302077,
+    48.607622,
+    2.304798,
+    48.609421
+   ],
+   "cell": [
+    846,
+    20496
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "bridge": 10,
+    "chimney": 1,
+    "substation": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0097",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.755145,
+   "lat": 48.875893,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.753784,
+    48.874998,
+    2.756505,
+    48.876788
+   ],
+   "cell": [
+    1012,
+    20645
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 10,
+    "solar panel": 2
+   },
+   "osm_objects": 64,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0098",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.229967,
+   "lat": 48.891997,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.228606,
+    48.891103,
+    2.231327,
+    48.892892
+   ],
+   "cell": [
+    819,
+    20654
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0099",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.529291,
+   "lat": 48.766604,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.52793,
+    48.765707,
+    2.530652,
+    48.767501
+   ],
+   "cell": [
+    929,
+    20584
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 37
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0100",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.79052,
+   "lat": 48.866944,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.789159,
+    48.866049,
+    2.79188,
+    48.867839
+   ],
+   "cell": [
+    1025,
+    20640
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "swimming pool": 2,
+    "bridge": 2,
+    "lighthouse": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0101",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.278947,
+   "lat": 48.759429,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.277586,
+    48.758532,
+    2.280308,
+    48.760326
+   ],
+   "cell": [
+    837,
+    20580
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "vehicle": 7,
+    "wind turbine": 1,
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0102",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.194592,
+   "lat": 48.840087,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.193231,
+    48.839191,
+    2.195952,
+    48.840982
+   ],
+   "cell": [
+    806,
+    20625
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "basketball court": 2,
+    "bridge": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0103",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.178265,
+   "lat": 48.700198,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.176905,
+    48.6993,
+    2.179626,
+    48.701096
+   ],
+   "cell": [
+    800,
+    20547
+   ],
+   "seed": "dam",
+   "cats": {
+    "vehicle": 2,
+    "tennis court": 2,
+    "dam": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0104",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.200034,
+   "lat": 48.770191,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.198674,
+    48.769294,
+    2.201395,
+    48.771088
+   ],
+   "cell": [
+    808,
+    20586
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0105",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.515685,
+   "lat": 48.622913,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.514325,
+    48.622014,
+    2.517046,
+    48.623813
+   ],
+   "cell": [
+    924,
+    20504
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 8,
+    "golf field": 1
+   },
+   "osm_objects": 45,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0106",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.268062,
+   "lat": 48.95815,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.266702,
+    48.957257,
+    2.269423,
+    48.959043
+   ],
+   "cell": [
+    833,
+    20691
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0107",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.284389,
+   "lat": 48.849041,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.283029,
+    48.848145,
+    2.28575,
+    48.849936
+   ],
+   "cell": [
+    839,
+    20630
+   ],
+   "seed": "stadium",
+   "cats": {
+    "tennis court": 3,
+    "ground track field": 2,
+    "stadium": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0108",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.474868,
+   "lat": 48.759429,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.473508,
+    48.758532,
+    2.476229,
+    48.760326
+   ],
+   "cell": [
+    909,
+    20580
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0109",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.540175,
+   "lat": 48.426474,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.538815,
+    48.425571,
+    2.541536,
+    48.427377
+   ],
+   "cell": [
+    933,
+    20395
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "vehicle": 3,
+    "substation": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0110",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.95923,
+   "lat": 48.685829,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.957869,
+    48.68493,
+    2.96059,
+    48.686727
+   ],
+   "cell": [
+    1087,
+    20539
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 9
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0111",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.485753,
+   "lat": 48.630108,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.484392,
+    48.629208,
+    2.487113,
+    48.631007
+   ],
+   "cell": [
+    913,
+    20508
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0112",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.532012,
+   "lat": 48.572525,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.530652,
+    48.571624,
+    2.533373,
+    48.573425
+   ],
+   "cell": [
+    930,
+    20476
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "tennis court": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0113",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.273505,
+   "lat": 48.834714,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.272144,
+    48.833818,
+    2.274865,
+    48.835609
+   ],
+   "cell": [
+    835,
+    20622
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 3,
+    "helipad": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0114",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.110237,
+   "lat": 49.033136,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.108876,
+    49.032244,
+    2.111597,
+    49.034028
+   ],
+   "cell": [
+    775,
+    20733
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "bridge": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0115",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.1184,
+   "lat": 48.750459,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.11704,
+    48.749562,
+    2.119761,
+    48.751357
+   ],
+   "cell": [
+    778,
+    20575
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 5,
+    "vehicle": 2
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0116",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.327927,
+   "lat": 48.911674,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.326567,
+    48.910779,
+    2.329288,
+    48.912568
+   ],
+   "cell": [
+    855,
+    20665
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "substation": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0117",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.968738,
+   "lat": 48.675049,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.967377,
+    48.67415,
+    1.970099,
+    48.675947
+   ],
+   "cell": [
+    723,
+    20533
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 5
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0118",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.668069,
+   "lat": 48.518481,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.666708,
+    48.51758,
+    2.669429,
+    48.519382
+   ],
+   "cell": [
+    980,
+    20446
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 18,
+    "bridge": 4,
+    "substation": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0119",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.074862,
+   "lat": 48.78633,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.073502,
+    48.785433,
+    2.076223,
+    48.787226
+   ],
+   "cell": [
+    762,
+    20595
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 29,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0120",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.036766,
+   "lat": 49.038488,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.035406,
+    49.037596,
+    2.038127,
+    49.03938
+   ],
+   "cell": [
+    748,
+    20736
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 17,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0121",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.311601,
+   "lat": 48.906308,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.31024,
+    48.905414,
+    2.312961,
+    48.907202
+   ],
+   "cell": [
+    849,
+    20662
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 5,
+    "tennis court": 3,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0122",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.952411,
+   "lat": 48.746871,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.951051,
+    48.745974,
+    1.953772,
+    48.747768
+   ],
+   "cell": [
+    717,
+    20573
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 5,
+    "water tower": 2,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0123",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.35786,
+   "lat": 48.881262,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.356499,
+    48.880367,
+    2.35922,
+    48.882156
+   ],
+   "cell": [
+    866,
+    20648
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 3
+   },
+   "osm_objects": 55,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0124",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.14289,
+   "lat": 48.811424,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.14153,
+    48.810528,
+    2.144251,
+    48.812319
+   ],
+   "cell": [
+    787,
+    20609
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 6
+   },
+   "osm_objects": 33,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0125",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.281668,
+   "lat": 48.782744,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.280308,
+    48.781847,
+    2.283029,
+    48.78364
+   ],
+   "cell": [
+    838,
+    20593
+   ],
+   "seed": "construction site",
+   "cats": {
+    "bridge": 5,
+    "construction site": 3,
+    "substation": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0126",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.306158,
+   "lat": 48.920615,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.304798,
+    48.919721,
+    2.307519,
+    48.921509
+   ],
+   "cell": [
+    847,
+    20670
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0127",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.349696,
+   "lat": 48.91525,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.348336,
+    48.914356,
+    2.351057,
+    48.916144
+   ],
+   "cell": [
+    863,
+    20667
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 22,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0128",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.110237,
+   "lat": 48.891997,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.108876,
+    48.891103,
+    2.111597,
+    48.892892
+   ],
+   "cell": [
+    775,
+    20654
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 11,
+    "soccer field": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0129",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.995949,
+   "lat": 48.924191,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.994589,
+    48.923297,
+    1.99731,
+    48.925085
+   ],
+   "cell": [
+    733,
+    20672
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "bridge": 2,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0130",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.004113,
+   "lat": 48.936705,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.002752,
+    48.935811,
+    2.005473,
+    48.937598
+   ],
+   "cell": [
+    736,
+    20679
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 7,
+    "crane": 1,
+    "roundabout": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0131",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.175544,
+   "lat": 48.710973,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.174183,
+    48.710075,
+    2.176905,
+    48.71187
+   ],
+   "cell": [
+    799,
+    20553
+   ],
+   "seed": "substation",
+   "cats": {
+    "roundabout": 7,
+    "substation": 5,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0132",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.355139,
+   "lat": 48.745077,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.353778,
+    48.74418,
+    2.356499,
+    48.745974
+   ],
+   "cell": [
+    865,
+    20572
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 23,
+    "solar panel": 12
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0133",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.200034,
+   "lat": 48.779158,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.198674,
+    48.778261,
+    2.201395,
+    48.780054
+   ],
+   "cell": [
+    808,
+    20591
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0134",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.477589,
+   "lat": 48.856203,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.476229,
+    48.855308,
+    2.47895,
+    48.857098
+   ],
+   "cell": [
+    910,
+    20634
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "vehicle": 2,
+    "wind turbine": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0135",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.151054,
+   "lat": 48.942067,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.149693,
+    48.941173,
+    2.152414,
+    48.94296
+   ],
+   "cell": [
+    790,
+    20682
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "basketball court": 2,
+    "tennis court": 1,
+    "soccer field": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0136",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.613646,
+   "lat": 48.685829,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.612285,
+    48.68493,
+    2.615007,
+    48.686727
+   ],
+   "cell": [
+    960,
+    20539
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0137",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.902086,
+   "lat": 48.707381,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.900725,
+    48.706484,
+    2.903446,
+    48.708279
+   ],
+   "cell": [
+    1066,
+    20551
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0138",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.948345,
+   "lat": 48.563521,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.946985,
+    48.562621,
+    2.949706,
+    48.564422
+   ],
+   "cell": [
+    1083,
+    20471
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0139",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.336091,
+   "lat": 48.88663,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.33473,
+    48.885735,
+    2.337451,
+    48.887524
+   ],
+   "cell": [
+    858,
+    20651
+   ],
+   "seed": "windmill",
+   "cats": {
+    "substation": 2,
+    "windmill": 1
+   },
+   "osm_objects": 138,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0140",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.219082,
+   "lat": 48.644493,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.217722,
+    48.643594,
+    2.220443,
+    48.645392
+   ],
+   "cell": [
+    815,
+    20516
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0141",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.200034,
+   "lat": 48.88663,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.198674,
+    48.885735,
+    2.201395,
+    48.887524
+   ],
+   "cell": [
+    808,
+    20651
+   ],
+   "seed": "crane",
+   "cats": {
+    "substation": 1,
+    "crane": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0142",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.155151,
+   "lat": 49.013508,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.15379,
+    49.012615,
+    3.156512,
+    49.0144
+   ],
+   "cell": [
+    1159,
+    20722
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0143",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.902086,
+   "lat": 48.859783,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.900725,
+    48.858888,
+    2.903446,
+    48.860679
+   ],
+   "cell": [
+    1066,
+    20636
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0144",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.080304,
+   "lat": 48.995657,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.078944,
+    48.994764,
+    2.081665,
+    48.99655
+   ],
+   "cell": [
+    764,
+    20712
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0145",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.273505,
+   "lat": 48.841878,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.272144,
+    48.840982,
+    2.274865,
+    48.842773
+   ],
+   "cell": [
+    835,
+    20626
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "bridge": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0146",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.066699,
+   "lat": 48.945641,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.065338,
+    48.944748,
+    2.068059,
+    48.946535
+   ],
+   "cell": [
+    759,
+    20684
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0147",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.346975,
+   "lat": 48.922403,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.345615,
+    48.921509,
+    2.348336,
+    48.923297
+   ],
+   "cell": [
+    862,
+    20671
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 5,
+    "bridge": 4
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0148",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.668069,
+   "lat": 48.61212,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.666708,
+    48.61122,
+    2.669429,
+    48.61302
+   ],
+   "cell": [
+    980,
+    20498
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 5
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0149",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.178265,
+   "lat": 48.675049,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.176905,
+    48.67415,
+    2.179626,
+    48.675947
+   ],
+   "cell": [
+    800,
+    20533
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0150",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.111613,
+   "lat": 48.947428,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.110252,
+    48.946535,
+    3.112974,
+    48.948322
+   ],
+   "cell": [
+    1143,
+    20685
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0151",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.751048,
+   "lat": 48.972442,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.749687,
+    48.971549,
+    1.752408,
+    48.973335
+   ],
+   "cell": [
+    643,
+    20699
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 25
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0152",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.221803,
+   "lat": 48.897364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.220443,
+    48.89647,
+    2.223164,
+    48.898259
+   ],
+   "cell": [
+    816,
+    20657
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 16,
+    "vehicle": 7,
+    "construction site": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0153",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.151054,
+   "lat": 48.918827,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.149693,
+    48.917932,
+    2.152414,
+    48.919721
+   ],
+   "cell": [
+    790,
+    20669
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 20
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0154",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.570108,
+   "lat": 48.956363,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.568747,
+    48.95547,
+    2.571469,
+    48.957257
+   ],
+   "cell": [
+    944,
+    20690
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 6,
+    "soccer field": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0155",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.846287,
+   "lat": 48.972442,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.844927,
+    48.971549,
+    1.847648,
+    48.973335
+   ],
+   "cell": [
+    678,
+    20699
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 12,
+    "roundabout": 6,
+    "bridge": 3,
+    "water tower": 2
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0156",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.488474,
+   "lat": 48.854412,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.487113,
+    48.853517,
+    2.489835,
+    48.855308
+   ],
+   "cell": [
+    914,
+    20633
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "bridge": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0157",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.393234,
+   "lat": 48.709177,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.391874,
+    48.708279,
+    2.394595,
+    48.710075
+   ],
+   "cell": [
+    879,
+    20552
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0158",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.327927,
+   "lat": 48.797086,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.326567,
+    48.796189,
+    2.329288,
+    48.797982
+   ],
+   "cell": [
+    855,
+    20601
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "substation": 3,
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 79,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0159",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.57555,
+   "lat": 48.802463,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.57419,
+    48.801567,
+    2.576911,
+    48.803359
+   ],
+   "cell": [
+    946,
+    20604
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "tennis court": 4,
+    "soccer field": 3,
+    "ground track field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0160",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.300716,
+   "lat": 48.809632,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.299355,
+    48.808735,
+    2.302077,
+    48.810528
+   ],
+   "cell": [
+    845,
+    20608
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 16,
+    "substation": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0161",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.156496,
+   "lat": 48.791708,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.155136,
+    48.790812,
+    2.157857,
+    48.792604
+   ],
+   "cell": [
+    792,
+    20598
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 13,
+    "vehicle": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0162",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.640857,
+   "lat": 48.549113,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.639497,
+    48.548212,
+    2.642218,
+    48.550013
+   ],
+   "cell": [
+    970,
+    20463
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 16,
+    "bridge": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0163",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.591877,
+   "lat": 48.712768,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.590516,
+    48.71187,
+    2.593238,
+    48.713666
+   ],
+   "cell": [
+    952,
+    20554
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 12
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0164",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.311601,
+   "lat": 48.816799,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.31024,
+    48.815903,
+    2.312961,
+    48.817695
+   ],
+   "cell": [
+    849,
+    20612
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 7,
+    "construction site": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0165",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.540175,
+   "lat": 48.642695,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.538815,
+    48.641796,
+    2.541536,
+    48.643594
+   ],
+   "cell": [
+    933,
+    20515
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 17,
+    "roundabout": 4,
+    "swimming pool": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0166",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.548339,
+   "lat": 48.619316,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.546978,
+    48.618416,
+    2.549699,
+    48.620215
+   ],
+   "cell": [
+    936,
+    20502
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "vehicle": 2,
+    "wind turbine": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0167",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.447657,
+   "lat": 48.622913,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.446296,
+    48.622014,
+    2.449018,
+    48.623813
+   ],
+   "cell": [
+    899,
+    20504
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "bridge": 3,
+    "baseball field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0168",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.766029,
+   "lat": 48.741488,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.764669,
+    48.740591,
+    2.76739,
+    48.742385
+   ],
+   "cell": [
+    1016,
+    20570
+   ],
+   "seed": "dam",
+   "cats": {
+    "vehicle": 2,
+    "dam": 1
+   },
+   "osm_objects": 40,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0169",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.110237,
+   "lat": 48.750459,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.108876,
+    48.749562,
+    2.111597,
+    48.751357
+   ],
+   "cell": [
+    775,
+    20575
+   ],
+   "seed": "airport",
+   "cats": {
+    "airplane": 3,
+    "airport": 1
+   },
+   "osm_objects": 54,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0170",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.714328,
+   "lat": 48.745077,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.712967,
+    48.74418,
+    2.715688,
+    48.745974
+   ],
+   "cell": [
+    997,
+    20572
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0171",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.23813,
+   "lat": 48.945641,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.236769,
+    48.944748,
+    2.239491,
+    48.946535
+   ],
+   "cell": [
+    822,
+    20684
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0172",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.740163,
+   "lat": 48.943854,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.738803,
+    48.94296,
+    1.741524,
+    48.944748
+   ],
+   "cell": [
+    639,
+    20683
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "substation": 1,
+    "vehicle": 1,
+    "stadium": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0173",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.297995,
+   "lat": 48.906308,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.296634,
+    48.905414,
+    2.299355,
+    48.907202
+   ],
+   "cell": [
+    844,
+    20662
+   ],
+   "seed": "crane",
+   "cats": {
+    "bridge": 2,
+    "crane": 1,
+    "construction site": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0174",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.832682,
+   "lat": 48.529294,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.831321,
+    48.528393,
+    1.834042,
+    48.530195
+   ],
+   "cell": [
+    673,
+    20452
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0175",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.059911,
+   "lat": 48.993872,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.058551,
+    48.992979,
+    3.061272,
+    48.994764
+   ],
+   "cell": [
+    1124,
+    20711
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0176",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.442215,
+   "lat": 48.594126,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.440854,
+    48.593226,
+    2.443575,
+    48.595026
+   ],
+   "cell": [
+    897,
+    20488
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 3,
+    "service area": 1,
+    "substation": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0177",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.363302,
+   "lat": 48.84725,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.361941,
+    48.846355,
+    2.364663,
+    48.848145
+   ],
+   "cell": [
+    868,
+    20629
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0178",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.197313,
+   "lat": 48.700198,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.195952,
+    48.6993,
+    2.198674,
+    48.701096
+   ],
+   "cell": [
+    807,
+    20547
+   ],
+   "seed": "helipad",
+   "cats": {
+    "tennis court": 6,
+    "swimming pool": 1,
+    "soccer field": 1,
+    "basketball court": 1,
+    "helipad": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0179",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.477589,
+   "lat": 48.88663,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.476229,
+    48.885735,
+    2.47895,
+    48.887524
+   ],
+   "cell": [
+    910,
+    20651
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0180",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.083026,
+   "lat": 48.379505,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.081665,
+    48.378601,
+    2.084386,
+    48.380408
+   ],
+   "cell": [
+    765,
+    20369
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 4
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0181",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.980999,
+   "lat": 48.388541,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.979638,
+    48.387637,
+    2.982359,
+    48.389444
+   ],
+   "cell": [
+    1095,
+    20374
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0182",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.711607,
+   "lat": 48.330683,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.710246,
+    48.329778,
+    2.712967,
+    48.331587
+   ],
+   "cell": [
+    996,
+    20342
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 4
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0183",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.276226,
+   "lat": 48.945641,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.274865,
+    48.944748,
+    2.277586,
+    48.946535
+   ],
+   "cell": [
+    836,
+    20684
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 23
+   },
+   "osm_objects": 29,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0184",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.336091,
+   "lat": 48.920615,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.33473,
+    48.919721,
+    2.337451,
+    48.921509
+   ],
+   "cell": [
+    858,
+    20670
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 22
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0185",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.221803,
+   "lat": 48.594126,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.220443,
+    48.593226,
+    2.223164,
+    48.595026
+   ],
+   "cell": [
+    816,
+    20488
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 20
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0186",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.349696,
+   "lat": 48.788122,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.348336,
+    48.787226,
+    2.351057,
+    48.789019
+   ],
+   "cell": [
+    863,
+    20596
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 7,
+    "soccer field": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0187",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.610925,
+   "lat": 48.698402,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.609564,
+    48.697504,
+    2.612285,
+    48.6993
+   ],
+   "cell": [
+    959,
+    20546
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0188",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.782356,
+   "lat": 48.870524,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.780996,
+    48.869629,
+    2.783717,
+    48.871419
+   ],
+   "cell": [
+    1022,
+    20642
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0189",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.683019,
+   "lat": 48.997442,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.681659,
+    48.99655,
+    1.68438,
+    48.998335
+   ],
+   "cell": [
+    618,
+    20713
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 6
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0190",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.259899,
+   "lat": 48.820383,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.258538,
+    48.819487,
+    2.26126,
+    48.821278
+   ],
+   "cell": [
+    830,
+    20614
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "train station": 1,
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 66,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0191",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.436773,
+   "lat": 48.908097,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.435412,
+    48.907202,
+    2.438133,
+    48.908991
+   ],
+   "cell": [
+    895,
+    20663
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "vehicle": 2,
+    "basketball court": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0192",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.415003,
+   "lat": 48.816799,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.413643,
+    48.815903,
+    2.416364,
+    48.817695
+   ],
+   "cell": [
+    887,
+    20612
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 15,
+    "vehicle": 2,
+    "wastewater plant": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0193",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.485753,
+   "lat": 48.845459,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.484392,
+    48.844564,
+    2.487113,
+    48.846355
+   ],
+   "cell": [
+    913,
+    20628
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 8,
+    "soccer field": 1,
+    "substation": 1,
+    "ground track field": 1,
+    "construction site": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0194",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.042209,
+   "lat": 48.784537,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.040848,
+    48.78364,
+    2.043569,
+    48.785433
+   ],
+   "cell": [
+    750,
+    20594
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "substation": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0195",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.355139,
+   "lat": 49.074152,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.353778,
+    49.07326,
+    2.356499,
+    49.075043
+   ],
+   "cell": [
+    865,
+    20756
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 11
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0196",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.26262,
+   "lat": 48.990301,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.26126,
+    48.989408,
+    2.263981,
+    48.991193
+   ],
+   "cell": [
+    831,
+    20709
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "vehicle": 2,
+    "train station": 1,
+    "construction site": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0197",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.061256,
+   "lat": 48.807839,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.059896,
+    48.806943,
+    2.062617,
+    48.808735
+   ],
+   "cell": [
+    757,
+    20607
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 16,
+    "roundabout": 2,
+    "substation": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0198",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.306158,
+   "lat": 48.712768,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.304798,
+    48.71187,
+    2.307519,
+    48.713666
+   ],
+   "cell": [
+    847,
+    20554
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0199",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.205476,
+   "lat": 48.899153,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.204116,
+    48.898259,
+    2.206837,
+    48.900048
+   ],
+   "cell": [
+    810,
+    20658
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 4,
+    "baseball field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0200",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.159217,
+   "lat": 48.766604,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.157857,
+    48.765707,
+    2.160578,
+    48.767501
+   ],
+   "cell": [
+    793,
+    20584
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "substation": 1
+   },
+   "osm_objects": 80,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0201",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.572829,
+   "lat": 48.495044,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.571469,
+    48.494142,
+    2.57419,
+    48.495946
+   ],
+   "cell": [
+    945,
+    20433
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0202",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.047651,
+   "lat": 48.854412,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.04629,
+    48.853517,
+    2.049011,
+    48.855308
+   ],
+   "cell": [
+    752,
+    20633
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0203",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.374187,
+   "lat": 48.818591,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.372826,
+    48.817695,
+    2.375547,
+    48.819487
+   ],
+   "cell": [
+    872,
+    20613
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 2,
+    "windmill": 1
+   },
+   "osm_objects": 57,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0204",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.896644,
+   "lat": 48.954576,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.895283,
+    48.953683,
+    2.898004,
+    48.95547
+   ],
+   "cell": [
+    1064,
+    20689
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "stadium": 1,
+    "ground track field": 1,
+    "bridge": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0205",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.001392,
+   "lat": 48.945641,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.000031,
+    48.944748,
+    2.002752,
+    48.946535
+   ],
+   "cell": [
+    735,
+    20684
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0206",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.908873,
+   "lat": 48.457162,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.907513,
+    48.456259,
+    1.910234,
+    48.458064
+   ],
+   "cell": [
+    701,
+    20412
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0207",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.140169,
+   "lat": 48.298108,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.138809,
+    48.297203,
+    2.14153,
+    48.299014
+   ],
+   "cell": [
+    786,
+    20324
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 6,
+    "storage tank": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0208",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.631318,
+   "lat": 48.791708,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.629957,
+    48.790812,
+    1.632678,
+    48.792604
+   ],
+   "cell": [
+    599,
+    20598
+   ],
+   "seed": "service area",
+   "cats": {
+    "bridge": 3,
+    "roundabout": 3,
+    "vehicle": 1,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0209",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.469426,
+   "lat": 48.904519,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.468066,
+    48.903625,
+    2.470787,
+    48.905414
+   ],
+   "cell": [
+    907,
+    20661
+   ],
+   "seed": "harbor",
+   "cats": {
+    "bridge": 3,
+    "construction site": 2,
+    "harbor": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0210",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.341533,
+   "lat": 48.496847,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.340172,
+    48.495946,
+    2.342894,
+    48.497749
+   ],
+   "cell": [
+    860,
+    20434
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 2,
+    "airplane": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0211",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.439494,
+   "lat": 48.777364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.438133,
+    48.776468,
+    2.440854,
+    48.778261
+   ],
+   "cell": [
+    896,
+    20590
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 4,
+    "overpass": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0212",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.005489,
+   "lat": 48.832923,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.004128,
+    48.832027,
+    3.006849,
+    48.833818
+   ],
+   "cell": [
+    1104,
+    20621
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0213",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.153775,
+   "lat": 49.05454,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.152414,
+    49.053648,
+    2.155136,
+    49.055431
+   ],
+   "cell": [
+    791,
+    20745
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0214",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.159217,
+   "lat": 48.613919,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.157857,
+    48.61302,
+    2.160578,
+    48.614819
+   ],
+   "cell": [
+    793,
+    20499
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 4
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0215",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.410937,
+   "lat": 48.651684,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.409577,
+    48.650785,
+    3.412298,
+    48.652583
+   ],
+   "cell": [
+    1253,
+    20520
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 21
+   },
+   "osm_objects": 86,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0216",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.289831,
+   "lat": 48.836505,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.288471,
+    48.835609,
+    2.291192,
+    48.8374
+   ],
+   "cell": [
+    841,
+    20623
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 17,
+    "soccer field": 1
+   },
+   "osm_objects": 66,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0217",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.066699,
+   "lat": 49.024215,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.065338,
+    49.023323,
+    2.068059,
+    49.025107
+   ],
+   "cell": [
+    759,
+    20728
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 17
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0218",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.221803,
+   "lat": 49.001013,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.220443,
+    49.00012,
+    2.223164,
+    49.001905
+   ],
+   "cell": [
+    816,
+    20715
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "vehicle": 6,
+    "ground track field": 5,
+    "soccer field": 2,
+    "roundabout": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0219",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.295274,
+   "lat": 49.122258,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.293913,
+    49.121367,
+    2.296634,
+    49.123148
+   ],
+   "cell": [
+    843,
+    20783
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0220",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.297995,
+   "lat": 48.884841,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.296634,
+    48.883946,
+    2.299355,
+    48.885735
+   ],
+   "cell": [
+    844,
+    20650
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "tennis court": 1
+   },
+   "osm_objects": 56,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0221",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.229967,
+   "lat": 48.952789,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.228606,
+    48.951896,
+    2.231327,
+    48.953683
+   ],
+   "cell": [
+    819,
+    20688
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "substation": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0222",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.319764,
+   "lat": 48.802463,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.318403,
+    48.801567,
+    2.321124,
+    48.803359
+   ],
+   "cell": [
+    852,
+    20604
+   ],
+   "seed": "construction site",
+   "cats": {
+    "substation": 3,
+    "construction site": 3,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0223",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.453099,
+   "lat": 48.942067,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.451739,
+    48.941173,
+    2.45446,
+    48.94296
+   ],
+   "cell": [
+    901,
+    20682
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "basketball court": 1,
+    "ground track field": 1,
+    "construction site": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0224",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.306158,
+   "lat": 48.938492,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.304798,
+    48.937598,
+    2.307519,
+    48.939386
+   ],
+   "cell": [
+    847,
+    20680
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 18,
+    "substation": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0225",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.197313,
+   "lat": 48.861574,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.195952,
+    48.860679,
+    2.198674,
+    48.862469
+   ],
+   "cell": [
+    807,
+    20637
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 12,
+    "soccer field": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0226",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.816355,
+   "lat": 48.802463,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.814994,
+    48.801567,
+    1.817715,
+    48.803359
+   ],
+   "cell": [
+    667,
+    20604
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "vehicle": 2,
+    "train station": 1,
+    "construction site": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0227",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.785077,
+   "lat": 48.408414,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.783717,
+    48.407511,
+    2.786438,
+    48.409317
+   ],
+   "cell": [
+    1023,
+    20385
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 6,
+    "substation": 2,
+    "vehicle": 2,
+    "greenhouse": 1
+   },
+   "osm_objects": 103,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0228",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.798683,
+   "lat": 48.841878,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.797322,
+    48.840982,
+    2.800043,
+    48.842773
+   ],
+   "cell": [
+    1028,
+    20626
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "chimney": 1,
+    "construction site": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0229",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.031324,
+   "lat": 49.045622,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.029963,
+    49.044731,
+    2.032685,
+    49.046514
+   ],
+   "cell": [
+    746,
+    20740
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 22
+   },
+   "osm_objects": 37,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0230",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.292553,
+   "lat": 48.900942,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.291192,
+    48.900048,
+    2.293913,
+    48.901836
+   ],
+   "cell": [
+    842,
+    20659
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "bridge": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0231",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.132006,
+   "lat": 48.689421,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.130645,
+    48.688523,
+    2.133366,
+    48.690319
+   ],
+   "cell": [
+    783,
+    20541
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0232",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.126564,
+   "lat": 48.872314,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.125203,
+    48.871419,
+    2.127924,
+    48.873208
+   ],
+   "cell": [
+    781,
+    20643
+   ],
+   "seed": "dam",
+   "cats": {
+    "swimming pool": 2,
+    "dam": 1,
+    "bridge": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0233",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.005489,
+   "lat": 48.595926,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.004128,
+    48.595026,
+    3.006849,
+    48.596825
+   ],
+   "cell": [
+    1104,
+    20489
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0234",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.148333,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.146972,
+    48.780054,
+    2.149693,
+    48.781847
+   ],
+   "cell": [
+    789,
+    20592
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0235",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.243572,
+   "lat": 48.967083,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.242212,
+    48.96619,
+    2.244933,
+    48.967976
+   ],
+   "cell": [
+    824,
+    20696
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 90,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0236",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.50208,
+   "lat": 48.471596,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.500719,
+    48.470694,
+    2.50344,
+    48.472498
+   ],
+   "cell": [
+    919,
+    20420
+   ],
+   "seed": "stadium",
+   "cats": {
+    "tennis court": 1,
+    "stadium": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0237",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.028603,
+   "lat": 48.929554,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.027242,
+    48.92866,
+    2.029963,
+    48.930448
+   ],
+   "cell": [
+    745,
+    20675
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0238",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.930642,
+   "lat": 48.554516,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.929282,
+    48.553616,
+    1.932003,
+    48.555417
+   ],
+   "cell": [
+    709,
+    20466
+   ],
+   "seed": "toll station",
+   "cats": {
+    "vehicle": 5,
+    "toll station": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0239",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.141545,
+   "lat": 48.475204,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.140185,
+    48.474302,
+    3.142906,
+    48.476106
+   ],
+   "cell": [
+    1154,
+    20422
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 7
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0240",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.627252,
+   "lat": 48.615718,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.625891,
+    48.614819,
+    2.628612,
+    48.616617
+   ],
+   "cell": [
+    965,
+    20500
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 4,
+    "roundabout": 1,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0241",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.360581,
+   "lat": 48.852622,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.35922,
+    48.851727,
+    2.361941,
+    48.853517
+   ],
+   "cell": [
+    867,
+    20632
+   ],
+   "seed": "harbor",
+   "cats": {
+    "substation": 1,
+    "harbor": 1,
+    "tennis court": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0242",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.897989,
+   "lat": 48.859783,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.896628,
+    48.858888,
+    1.899349,
+    48.860679
+   ],
+   "cell": [
+    697,
+    20636
+   ],
+   "seed": "helipad",
+   "cats": {
+    "soccer field": 1,
+    "tennis court": 1,
+    "helipad": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0243",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.221803,
+   "lat": 48.777364,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.220443,
+    48.776468,
+    2.223164,
+    48.778261
+   ],
+   "cell": [
+    816,
+    20590
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 5,
+    "substation": 3,
+    "overpass": 3
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0244",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.834058,
+   "lat": 48.922403,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.832697,
+    48.921509,
+    2.835418,
+    48.923297
+   ],
+   "cell": [
+    1041,
+    20671
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0245",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.355139,
+   "lat": 48.795293,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.353778,
+    48.794397,
+    2.356499,
+    48.796189
+   ],
+   "cell": [
+    865,
+    20600
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0246",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.76875,
+   "lat": 48.640897,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.76739,
+    48.639998,
+    2.770111,
+    48.641796
+   ],
+   "cell": [
+    1017,
+    20514
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0247",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.415003,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.413643,
+    48.780054,
+    2.416364,
+    48.781847
+   ],
+   "cell": [
+    887,
+    20592
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 12,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0248",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.208198,
+   "lat": 48.890208,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.206837,
+    48.889314,
+    2.209558,
+    48.891103
+   ],
+   "cell": [
+    811,
+    20653
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 13,
+    "soccer field": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0249",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.570108,
+   "lat": 48.71995,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.568747,
+    48.719052,
+    2.571469,
+    48.720847
+   ],
+   "cell": [
+    944,
+    20558
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 13,
+    "substation": 1
+   },
+   "osm_objects": 61,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0250",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.349696,
+   "lat": 48.900942,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.348336,
+    48.900048,
+    2.351057,
+    48.901836
+   ],
+   "cell": [
+    863,
+    20659
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 5,
+    "soccer field": 1,
+    "bridge": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0251",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.651742,
+   "lat": 48.852622,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.650381,
+    48.851727,
+    2.653102,
+    48.853517
+   ],
+   "cell": [
+    974,
+    20632
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "vehicle": 2,
+    "construction site": 1
+   },
+   "osm_objects": 136,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0252",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.355139,
+   "lat": 48.775571,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.353778,
+    48.774675,
+    2.356499,
+    48.776468
+   ],
+   "cell": [
+    865,
+    20589
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "construction site": 2
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0253",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.145612,
+   "lat": 48.823966,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.144251,
+    48.82307,
+    2.146972,
+    48.824862
+   ],
+   "cell": [
+    788,
+    20616
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3,
+    "soccer field": 1,
+    "ground track field": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0254",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.229967,
+   "lat": 48.732515,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.228606,
+    48.731617,
+    2.231327,
+    48.733412
+   ],
+   "cell": [
+    819,
+    20565
+   ],
+   "seed": "construction site",
+   "cats": {
+    "roundabout": 3,
+    "construction site": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0255",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.605483,
+   "lat": 48.804255,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.604122,
+    48.803359,
+    2.606843,
+    48.805151
+   ],
+   "cell": [
+    957,
+    20605
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "ground track field": 1,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0256",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.934739,
+   "lat": 48.379505,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.933379,
+    48.378601,
+    2.9361,
+    48.380408
+   ],
+   "cell": [
+    1078,
+    20369
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 20
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0257",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.504801,
+   "lat": 48.773778,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.50344,
+    48.772881,
+    2.506161,
+    48.774675
+   ],
+   "cell": [
+    920,
+    20588
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 12,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0258",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.028603,
+   "lat": 49.02243,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.027242,
+    49.021538,
+    2.029963,
+    49.023323
+   ],
+   "cell": [
+    745,
+    20727
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "substation": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0259",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.148333,
+   "lat": 48.621115,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.146972,
+    48.620215,
+    2.149693,
+    48.622014
+   ],
+   "cell": [
+    789,
+    20503
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 8,
+    "vehicle": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0260",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.303437,
+   "lat": 48.815007,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.302077,
+    48.814111,
+    2.304798,
+    48.815903
+   ],
+   "cell": [
+    846,
+    20611
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "vehicle": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0261",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.650366,
+   "lat": 48.993872,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.649005,
+    48.992979,
+    1.651726,
+    48.994764
+   ],
+   "cell": [
+    606,
+    20711
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 17,
+    "roundabout": 4
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0262",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.006834,
+   "lat": 48.924191,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.005473,
+    48.923297,
+    2.008194,
+    48.925085
+   ],
+   "cell": [
+    737,
+    20672
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0263",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.624531,
+   "lat": 48.54551,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.62317,
+    48.544609,
+    2.625891,
+    48.546411
+   ],
+   "cell": [
+    964,
+    20461
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0264",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.17692,
+   "lat": 48.909885,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.17556,
+    48.908991,
+    3.178281,
+    48.910779
+   ],
+   "cell": [
+    1167,
+    20664
+   ],
+   "seed": "dam",
+   "cats": {
+    "bridge": 1,
+    "dam": 1
+   },
+   "osm_objects": 47,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0265",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.349696,
+   "lat": 49.045622,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.348336,
+    49.044731,
+    2.351057,
+    49.046514
+   ],
+   "cell": [
+    863,
+    20740
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0266",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.009555,
+   "lat": 49.038488,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.008194,
+    49.037596,
+    2.010916,
+    49.03938
+   ],
+   "cell": [
+    738,
+    20736
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0267",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.016373,
+   "lat": 48.637301,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.015013,
+    48.636402,
+    3.017734,
+    48.6382
+   ],
+   "cell": [
+    1108,
+    20512
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "water tower": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0268",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.341533,
+   "lat": 48.906308,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.340172,
+    48.905414,
+    2.342894,
+    48.907202
+   ],
+   "cell": [
+    860,
+    20662
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "stadium": 1,
+    "construction site": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0269",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.268062,
+   "lat": 48.938492,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.266702,
+    48.937598,
+    2.269423,
+    48.939386
+   ],
+   "cell": [
+    833,
+    20680
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0270",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.736097,
+   "lat": 48.917038,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.734736,
+    48.916144,
+    2.737457,
+    48.917932
+   ],
+   "cell": [
+    1005,
+    20668
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0271",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.32114,
+   "lat": 48.509468,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.319779,
+    48.508567,
+    3.322501,
+    48.510369
+   ],
+   "cell": [
+    1220,
+    20441
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 6
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0272",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.8395,
+   "lat": 48.854412,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.838139,
+    48.853517,
+    2.84086,
+    48.855308
+   ],
+   "cell": [
+    1043,
+    20633
+   ],
+   "seed": "service area",
+   "cats": {
+    "toll station": 1,
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0273",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.006834,
+   "lat": 48.931342,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.005473,
+    48.930448,
+    2.008194,
+    48.932236
+   ],
+   "cell": [
+    737,
+    20676
+   ],
+   "seed": "harbor",
+   "cats": {
+    "substation": 1,
+    "vehicle": 1,
+    "harbor": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0274",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.273505,
+   "lat": 48.999228,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.272144,
+    48.998335,
+    2.274865,
+    49.00012
+   ],
+   "cell": [
+    835,
+    20714
+   ],
+   "seed": "helipad",
+   "cats": {
+    "tennis court": 2,
+    "vehicle": 2,
+    "roundabout": 1,
+    "helipad": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0275",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.398677,
+   "lat": 48.771985,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.397316,
+    48.771088,
+    2.400037,
+    48.772881
+   ],
+   "cell": [
+    881,
+    20587
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 3,
+    "overpass": 3
+   },
+   "osm_objects": 50,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0276",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.024537,
+   "lat": 48.836505,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.023176,
+    48.835609,
+    3.025897,
+    48.8374
+   ],
+   "cell": [
+    1111,
+    20623
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0277",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.251736,
+   "lat": 48.890208,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.250375,
+    48.889314,
+    2.253096,
+    48.891103
+   ],
+   "cell": [
+    827,
+    20653
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0278",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 3.016373,
+   "lat": 49.018861,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.015013,
+    49.017969,
+    3.017734,
+    49.019754
+   ],
+   "cell": [
+    1108,
+    20725
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0279",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.289831,
+   "lat": 48.947428,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.288471,
+    48.946535,
+    2.291192,
+    48.948322
+   ],
+   "cell": [
+    841,
+    20685
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 17
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0280",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.317043,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.315682,
+    48.780054,
+    2.318403,
+    48.781847
+   ],
+   "cell": [
+    851,
+    20592
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 11,
+    "substation": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0281",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.379629,
+   "lat": 48.56172,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.378268,
+    48.56082,
+    2.380989,
+    48.562621
+   ],
+   "cell": [
+    874,
+    20470
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 16
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0282",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.681674,
+   "lat": 48.256456,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.680314,
+    48.25555,
+    2.683035,
+    48.257362
+   ],
+   "cell": [
+    985,
+    20301
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 4,
+    "solar panel": 3,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0283",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.605483,
+   "lat": 48.849041,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.604122,
+    48.848145,
+    2.606843,
+    48.849936
+   ],
+   "cell": [
+    957,
+    20630
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "solar panel": 1,
+    "bridge": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0284",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.570108,
+   "lat": 49.004583,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.568747,
+    49.003691,
+    2.571469,
+    49.005476
+   ],
+   "cell": [
+    944,
+    20717
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "construction site": 1
+   },
+   "osm_objects": 113,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0285",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.374187,
+   "lat": 48.91525,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.372826,
+    48.914356,
+    2.375547,
+    48.916144
+   ],
+   "cell": [
+    872,
+    20667
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3,
+    "construction site": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 84,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0286",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.393234,
+   "lat": 48.809632,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.391874,
+    48.808735,
+    2.394595,
+    48.810528
+   ],
+   "cell": [
+    879,
+    20608
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "vehicle": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0287",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.795962,
+   "lat": 49.077717,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.794601,
+    49.076825,
+    2.797322,
+    49.078608
+   ],
+   "cell": [
+    1027,
+    20758
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "substation": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0288",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.344254,
+   "lat": 48.936705,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.342894,
+    48.935811,
+    2.345615,
+    48.937598
+   ],
+   "cell": [
+    861,
+    20679
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 15,
+    "construction site": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0289",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.444936,
+   "lat": 48.644493,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.443575,
+    48.643594,
+    2.446296,
+    48.645392
+   ],
+   "cell": [
+    898,
+    20516
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 8,
+    "ground track field": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0290",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.78098,
+   "lat": 48.802463,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.779619,
+    48.801567,
+    1.782341,
+    48.803359
+   ],
+   "cell": [
+    654,
+    20604
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "vehicle": 5,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0291",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.28711,
+   "lat": 48.631906,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.28575,
+    48.631007,
+    2.288471,
+    48.632805
+   ],
+   "cell": [
+    840,
+    20509
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 10
+   },
+   "osm_objects": 100,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0292",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.270784,
+   "lat": 48.981372,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.269423,
+    48.980479,
+    2.272144,
+    48.982265
+   ],
+   "cell": [
+    834,
+    20704
+   ],
+   "seed": "substation",
+   "cats": {
+    "bridge": 6,
+    "substation": 5,
+    "train station": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0293",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.194592,
+   "lat": 48.893786,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.193231,
+    48.892892,
+    2.195952,
+    48.894681
+   ],
+   "cell": [
+    806,
+    20655
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 14,
+    "bridge": 3,
+    "substation": 2
+   },
+   "osm_objects": 133,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0294",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.908873,
+   "lat": 48.554516,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.907513,
+    48.553616,
+    1.910234,
+    48.555417
+   ],
+   "cell": [
+    701,
+    20466
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0295",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.477589,
+   "lat": 49.008153,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.476229,
+    49.007261,
+    2.47895,
+    49.009046
+   ],
+   "cell": [
+    910,
+    20719
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0296",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.224524,
+   "lat": 48.748665,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.223164,
+    48.747768,
+    2.225885,
+    48.749562
+   ],
+   "cell": [
+    817,
+    20574
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0297",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.553781,
+   "lat": 49.008153,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.552421,
+    49.007261,
+    2.555142,
+    49.009046
+   ],
+   "cell": [
+    938,
+    20719
+   ],
+   "seed": "airport",
+   "cats": {
+    "vehicle": 2,
+    "airport": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0298",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.504801,
+   "lat": 48.563521,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.50344,
+    48.562621,
+    2.506161,
+    48.564422
+   ],
+   "cell": [
+    920,
+    20471
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0299",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.687117,
+   "lat": 48.540105,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.685756,
+    48.539204,
+    2.688477,
+    48.541006
+   ],
+   "cell": [
+    987,
+    20458
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 7,
+    "roundabout": 1,
+    "windmill": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0300",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.387792,
+   "lat": 48.617517,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.386432,
+    48.616617,
+    2.389153,
+    48.618416
+   ],
+   "cell": [
+    877,
+    20501
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 2,
+    "roundabout": 1,
+    "stadium": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0301",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.224524,
+   "lat": 48.831131,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.223164,
+    48.830236,
+    2.225885,
+    48.832027
+   ],
+   "cell": [
+    817,
+    20620
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1,
+    "substation": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0302",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.578271,
+   "lat": 49.004583,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.576911,
+    49.003691,
+    2.579632,
+    49.005476
+   ],
+   "cell": [
+    947,
+    20717
+   ],
+   "seed": "toll station",
+   "cats": {
+    "bridge": 4,
+    "toll station": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0303",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.857172,
+   "lat": 48.986729,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.855811,
+    48.985836,
+    1.858532,
+    48.987622
+   ],
+   "cell": [
+    682,
+    20707
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 4,
+    "water tower": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0304",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.159217,
+   "lat": 48.913462,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.157857,
+    48.912568,
+    2.160578,
+    48.914356
+   ],
+   "cell": [
+    793,
+    20666
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0305",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.472147,
+   "lat": 48.788122,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.470787,
+    48.787226,
+    2.473508,
+    48.789019
+   ],
+   "cell": [
+    908,
+    20596
+   ],
+   "seed": "harbor",
+   "cats": {
+    "bridge": 2,
+    "harbor": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0306",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.806846,
+   "lat": 48.628309,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.805486,
+    48.62741,
+    2.808207,
+    48.629208
+   ],
+   "cell": [
+    1031,
+    20507
+   ],
+   "seed": "helipad",
+   "cats": {
+    "substation": 1,
+    "vehicle": 1,
+    "helipad": 1,
+    "construction site": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0307",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.417725,
+   "lat": 48.927766,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.416364,
+    48.926873,
+    2.419085,
+    48.92866
+   ],
+   "cell": [
+    888,
+    20674
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 3,
+    "bridge": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0308",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.042209,
+   "lat": 49.091974,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.040848,
+    49.091083,
+    2.043569,
+    49.092865
+   ],
+   "cell": [
+    750,
+    20766
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0309",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.153775,
+   "lat": 49.018861,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.152414,
+    49.017969,
+    2.155136,
+    49.019754
+   ],
+   "cell": [
+    791,
+    20725
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "train station": 1
+   },
+   "osm_objects": 102,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0310",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.806846,
+   "lat": 48.379505,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.805486,
+    48.378601,
+    2.808207,
+    48.380408
+   ],
+   "cell": [
+    1031,
+    20369
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0311",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.366023,
+   "lat": 48.72354,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.364663,
+    48.722642,
+    2.367384,
+    48.724438
+   ],
+   "cell": [
+    869,
+    20560
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 13,
+    "airplane": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0312",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.948345,
+   "lat": 48.840087,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.946985,
+    48.839191,
+    2.949706,
+    48.840982
+   ],
+   "cell": [
+    1083,
+    20625
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 11,
+    "vehicle": 2
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0313",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.012276,
+   "lat": 48.556318,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.010916,
+    48.555417,
+    2.013637,
+    48.557218
+   ],
+   "cell": [
+    739,
+    20467
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 16
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0314",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.311601,
+   "lat": 48.766604,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.31024,
+    48.765707,
+    2.312961,
+    48.767501
+   ],
+   "cell": [
+    849,
+    20584
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 4,
+    "tennis court": 3,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0315",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.297995,
+   "lat": 48.849041,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.296634,
+    48.848145,
+    2.299355,
+    48.849936
+   ],
+   "cell": [
+    844,
+    20630
+   ],
+   "seed": "random",
+   "cats": {
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 93,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0316",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.970114,
+   "lat": 48.513073,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.968754,
+    48.512172,
+    2.971475,
+    48.513975
+   ],
+   "cell": [
+    1091,
+    20443
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0317",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.229967,
+   "lat": 48.568923,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.228606,
+    48.568023,
+    2.231327,
+    48.569824
+   ],
+   "cell": [
+    819,
+    20474
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0318",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.643578,
+   "lat": 48.976014,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.642218,
+    48.975121,
+    2.644939,
+    48.976907
+   ],
+   "cell": [
+    971,
+    20701
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0319",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.761932,
+   "lat": 48.806047,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.760572,
+    48.805151,
+    1.763293,
+    48.806943
+   ],
+   "cell": [
+    647,
+    20606
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0320",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.273505,
+   "lat": 48.800671,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.272144,
+    48.799774,
+    2.274865,
+    48.801567
+   ],
+   "cell": [
+    835,
+    20603
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 113,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0321",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.895268,
+   "lat": 48.96351,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.893907,
+    48.962617,
+    1.896628,
+    48.964403
+   ],
+   "cell": [
+    696,
+    20694
+   ],
+   "seed": "random",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0322",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.401398,
+   "lat": 48.70379,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.400037,
+    48.702892,
+    2.402758,
+    48.704688
+   ],
+   "cell": [
+    882,
+    20549
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 7
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0323",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.259899,
+   "lat": 48.984944,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.258538,
+    48.984051,
+    2.26126,
+    48.985836
+   ],
+   "cell": [
+    830,
+    20706
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 98,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0324",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.55106,
+   "lat": 48.840087,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.549699,
+    48.839191,
+    2.552421,
+    48.840982
+   ],
+   "cell": [
+    937,
+    20625
+   ],
+   "seed": "random",
+   "cats": {
+    "roundabout": 8,
+    "tennis court": 2
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0325",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.344254,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.342894,
+    48.780054,
+    2.345615,
+    48.781847
+   ],
+   "cell": [
+    861,
+    20592
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0326",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.466705,
+   "lat": 48.698402,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.465344,
+    48.697504,
+    2.468066,
+    48.6993
+   ],
+   "cell": [
+    906,
+    20546
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 134,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0327",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.21364,
+   "lat": 48.895575,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.212279,
+    48.894681,
+    2.215,
+    48.89647
+   ],
+   "cell": [
+    813,
+    20656
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3,
+    "substation": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0328",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.401398,
+   "lat": 49.002798,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.400037,
+    49.001905,
+    2.402758,
+    49.003691
+   ],
+   "cell": [
+    882,
+    20716
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0329",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.82996,
+   "lat": 48.637301,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.8286,
+    48.636402,
+    1.831321,
+    48.6382
+   ],
+   "cell": [
+    672,
+    20512
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0330",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.200034,
+   "lat": 48.951003,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.198674,
+    48.950109,
+    2.201395,
+    48.951896
+   ],
+   "cell": [
+    808,
+    20687
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0331",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.039487,
+   "lat": 48.793501,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.038127,
+    48.792604,
+    2.040848,
+    48.794397
+   ],
+   "cell": [
+    749,
+    20599
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0332",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.463984,
+   "lat": 48.748665,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.462623,
+    48.747768,
+    2.465344,
+    48.749562
+   ],
+   "cell": [
+    905,
+    20574
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0333",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.542897,
+   "lat": 48.917038,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.541536,
+    48.916144,
+    2.544257,
+    48.917932
+   ],
+   "cell": [
+    934,
+    20668
+   ],
+   "seed": "random",
+   "cats": {
+    "tennis court": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0334",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.001392,
+   "lat": 48.624712,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.000031,
+    48.623813,
+    2.002752,
+    48.625611
+   ],
+   "cell": [
+    735,
+    20505
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0335",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.640857,
+   "lat": 48.904519,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.639497,
+    48.903625,
+    2.642218,
+    48.905414
+   ],
+   "cell": [
+    970,
+    20661
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0336",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.722491,
+   "lat": 48.319827,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.721131,
+    48.318922,
+    2.723852,
+    48.320732
+   ],
+   "cell": [
+    1000,
+    20336
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0337",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.895268,
+   "lat": 49.008153,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.893907,
+    49.007261,
+    1.896628,
+    49.009046
+   ],
+   "cell": [
+    696,
+    20719
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2,
+    "construction site": 1
+   },
+   "osm_objects": 64,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0338",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.989162,
+   "lat": 48.205702,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.987801,
+    48.204796,
+    2.990523,
+    48.206609
+   ],
+   "cell": [
+    1098,
+    20273
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0339",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.039487,
+   "lat": 48.843669,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.038127,
+    48.842773,
+    2.040848,
+    48.844564
+   ],
+   "cell": [
+    749,
+    20627
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 3
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0340",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.60004,
+   "lat": 48.780951,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.59868,
+    48.780054,
+    2.601401,
+    48.781847
+   ],
+   "cell": [
+    955,
+    20592
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 110,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0341",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.395956,
+   "lat": 48.884841,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.394595,
+    48.883946,
+    2.397316,
+    48.885735
+   ],
+   "cell": [
+    880,
+    20650
+   ],
+   "seed": "random",
+   "cats": {
+    "solar panel": 4
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0342",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.673511,
+   "lat": 48.558119,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.67215,
+    48.557218,
+    2.674871,
+    48.559019
+   ],
+   "cell": [
+    982,
+    20468
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 80,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0343",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 1.753769,
+   "lat": 49.024215,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.752408,
+    49.023323,
+    1.755129,
+    49.025107
+   ],
+   "cell": [
+    644,
+    20728
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0344",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.540175,
+   "lat": 48.676845,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.538815,
+    48.675947,
+    2.541536,
+    48.677744
+   ],
+   "cell": [
+    933,
+    20534
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 99,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0345",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.232688,
+   "lat": 48.386733,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.231327,
+    48.38583,
+    2.234048,
+    48.387637
+   ],
+   "cell": [
+    820,
+    20373
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0346",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.259899,
+   "lat": 48.947428,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.258538,
+    48.946535,
+    2.26126,
+    48.948322
+   ],
+   "cell": [
+    830,
+    20685
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0347",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.06942,
+   "lat": 48.714564,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.068059,
+    48.713666,
+    2.07078,
+    48.715461
+   ],
+   "cell": [
+    760,
+    20555
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 98,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0348",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.341533,
+   "lat": 48.972442,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.340172,
+    48.971549,
+    2.342894,
+    48.973335
+   ],
+   "cell": [
+    860,
+    20699
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2
+   },
+   "osm_objects": 113,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_ile-de-france_0349",
+   "source": "ign",
+   "region": "ile-de-france",
+   "lon": 2.303437,
+   "lat": 48.857993,
+   "gsd_m": 0.25,
+   "bbox": [
+    2.302077,
+    48.857098,
+    2.304798,
+    48.858888
+   ],
+   "cell": [
+    846,
+    20635
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 95,
+   "levels": [
+    "seen"
+   ]
+  }
+ ]
+}

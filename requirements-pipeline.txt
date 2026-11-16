@@ -1,0 +1,14 @@
+# Extra packages for the construction pipeline (scripts/, validation/, analysis/). Install torch for your CUDA first.
+-r requirements.txt
+torch>=2.6
+torchvision>=0.21
+transformers>=5.0          # SAM 3 and the checker models
+huggingface_hub>=0.30
+rasterio>=1.4
+pyarrow>=18
+requests>=2.32
+opencv-python-headless>=4.10
+scikit-learn>=1.5
+matplotlib>=3.9
+osmium>=4.0
+imagehash>=4.3

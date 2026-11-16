@@ -1,0 +1,2369 @@
+{
+ "pdok": [
+  {
+   "id": "schiphol_airport",
+   "kind": "POI",
+   "file": "candidates/pdok/schiphol_airport.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    4.762430680917599,
+    52.30960167560081,
+    4.7653693190824,
+    52.31139830616934
+   ],
+   "gate1": true,
+   "osm_objects": 11,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.196,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2281,
+    "sharp": 208.4755,
+    "bright": 0.109,
+    "water": 0.0544,
+    "flat": 0.0912,
+    "cast": 0.0155
+   }
+  },
+  {
+   "id": "rotterdam_maasvlakte_port",
+   "kind": "POI",
+   "file": "candidates/pdok/rotterdam_maasvlakte_port.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    4.0431424142391315,
+    51.95240167571734,
+    4.046057585760867,
+    51.954198306285896
+   ],
+   "gate1": true,
+   "osm_objects": 6,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.1576,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1897,
+    "sharp": 146.7829,
+    "bright": 0.0132,
+    "water": 0.0032,
+    "flat": 0.1664,
+    "cast": 0.0383
+   }
+  },
+  {
+   "id": "eemshaven_wind",
+   "kind": "POI",
+   "file": "candidates/pdok/eemshaven_wind.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    6.833491910043104,
+    53.43910167521961,
+    6.836508089956895,
+    53.44089830578817
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1087,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1509,
+    "sharp": 80.141,
+    "bright": 0.0053,
+    "water": 0.0704,
+    "flat": 0.2256,
+    "cast": 0.0164
+   }
+  },
+  {
+   "id": "utrecht_centre",
+   "kind": "POI",
+   "file": "candidates/pdok/utrecht_centre.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    5.1199379298849985,
+    52.08980167567273,
+    5.122862070115002,
+    52.09159830624126
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.24,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2879,
+    "sharp": 222.1428,
+    "bright": 0.0089,
+    "water": 0.1168,
+    "flat": 0.056,
+    "cast": 0.0181
+   }
+  },
+  {
+   "id": "random_0_51.538_5.863",
+   "kind": "random",
+   "file": "candidates/pdok/random_0_51.538_5.863.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    5.8610654439985685,
+    51.53661780868463,
+    5.8639539079824265,
+    51.53841443925317
+   ],
+   "gate1": true,
+   "osm_objects": 0,
+   "status": "rejected: gate 2",
+   "kept": false,
+   "reasons": [
+    "only 0 OSM objects"
+   ],
+   "interest": 0.1946,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2155,
+    "sharp": 81.8282,
+    "bright": 0.0,
+    "water": 0.0912,
+    "flat": 0.0064,
+    "cast": 0.0097
+   }
+  },
+  {
+   "id": "random_1_51.835_4.915",
+   "kind": "random",
+   "file": "candidates/pdok/random_1_51.835_4.915.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    4.913622480259534,
+    51.83391778297877,
+    4.916529975259887,
+    51.8357144135473
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1852,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2089,
+    "sharp": 82.3762,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.1136,
+    "cast": 0.0397
+   }
+  },
+  {
+   "id": "random_2_52.515_6.115",
+   "kind": "random",
+   "file": "candidates/pdok/random_2_52.515_6.115.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    6.113349007264235,
+    52.51415090666758,
+    6.116301306388631,
+    52.51594753723611
+   ],
+   "gate1": true,
+   "osm_objects": 303,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.273,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2734,
+    "sharp": 156.0652,
+    "bright": 0.0032,
+    "water": 0.0,
+    "flat": 0.0016,
+    "cast": 0.0191
+   }
+  },
+  {
+   "id": "random_3_51.630_6.520",
+   "kind": "random",
+   "file": "candidates/pdok/random_3_51.630_6.520.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    6.518219688485928,
+    51.629509924765216,
+    6.521114063579268,
+    51.631306555333744
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "cloud/bright 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 1.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  }
+ ],
+ "ign": [
+  {
+   "id": "paris_orly_airport",
+   "kind": "POI",
+   "file": "candidates/ign/paris_orly_airport.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    2.3638382107130043,
+    48.72530167669247,
+    2.3665617892869957,
+    48.72709830726097
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0268,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0616,
+    "sharp": 19.3648,
+    "bright": 0.2805,
+    "water": 0.016,
+    "flat": 0.5584,
+    "cast": 0.0051
+   }
+  },
+  {
+   "id": "marseille_port",
+   "kind": "POI",
+   "file": "candidates/ign/marseille_port.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    5.355765136954376,
+    43.325101678073516,
+    5.3582348630456265,
+    43.32689830864202
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2563,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2648,
+    "sharp": 116.4469,
+    "bright": 0.0852,
+    "water": 0.0016,
+    "flat": 0.0304,
+    "cast": 0.0152
+   }
+  },
+  {
+   "id": "le_havre_port",
+   "kind": "POI",
+   "file": "candidates/ign/le_havre_port.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    0.16861779027597165,
+    49.46410167648063,
+    0.1713822097240284,
+    49.46589830704916
+   ],
+   "gate1": true,
+   "osm_objects": 54,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.1243,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1416,
+    "sharp": 41.9803,
+    "bright": 0.2326,
+    "water": 0.0112,
+    "flat": 0.112,
+    "cast": 0.0198
+   }
+  },
+  {
+   "id": "marseille_marignane_airport",
+   "kind": "POI",
+   "file": "candidates/ign/marseille_marignane_airport.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    5.2137628801744516,
+    43.43580167804778,
+    5.216237119825548,
+    43.43759830861626
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.024,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0471,
+    "sharp": 10.904,
+    "bright": 0.0175,
+    "water": 0.2496,
+    "flat": 0.32,
+    "cast": 0.0073
+   }
+  },
+  {
+   "id": "random_0_44.164_1.953",
+   "kind": "random",
+   "file": "candidates/ign/random_0_44.164_1.953.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    1.952200468476235,
+    44.16298638478559,
+    1.9547050071175498,
+    44.164783015354075
+   ],
+   "gate1": true,
+   "osm_objects": 0,
+   "status": "rejected: gate 2",
+   "kept": false,
+   "reasons": [
+    "only 0 OSM objects"
+   ],
+   "interest": 0.0637,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0683,
+    "sharp": 23.034,
+    "bright": 0.0,
+    "water": 0.0176,
+    "flat": 0.0512,
+    "cast": 0.0267
+   }
+  },
+  {
+   "id": "random_1_46.779_0.530",
+   "kind": "random",
+   "file": "candidates/ign/random_1_46.779_0.530.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    0.5291540476624853,
+    46.77855576179051,
+    0.5317775995879617,
+    46.78035239235901
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0322,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0511,
+    "sharp": 15.1975,
+    "bright": 0.0033,
+    "water": 0.1728,
+    "flat": 0.2368,
+    "cast": 0.0221
+   }
+  },
+  {
+   "id": "random_2_45.094_-0.814",
+   "kind": "random",
+   "file": "candidates/ign/random_2_45.094_-0.814.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    -0.8155207025017335,
+    45.09270875642711,
+    -0.812975721924176,
+    45.094505386995614
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "water 0.40"
+   ],
+   "interest": 0.0293,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0493,
+    "sharp": 17.2295,
+    "bright": 0.0,
+    "water": 0.4016,
+    "flat": 0.0064,
+    "cast": 0.0223
+   }
+  },
+  {
+   "id": "random_3_46.997_3.549",
+   "kind": "random",
+   "file": "candidates/ign/random_3_46.997_3.549.png",
+   "gsd_m": 0.25,
+   "bbox": [
+    3.5478739530147436,
+    46.99627982048239,
+    3.5505081758985817,
+    46.99807645105093
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "water 0.53"
+   ],
+   "interest": 0.0259,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0549,
+    "sharp": 16.8226,
+    "bright": 0.0,
+    "water": 0.528,
+    "flat": 0.0016,
+    "cast": 0.0239
+   }
+  }
+ ],
+ "swisstopo": [
+  {
+   "id": "zurich_airport",
+   "kind": "POI",
+   "file": "candidates/swisstopo/zurich_airport.png",
+   "gsd_m": 0.202,
+   "bbox": [
+    8.554426477161401,
+    47.45747415624031,
+    8.556573522838601,
+    47.45892583373966
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.037,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0544,
+    "sharp": 31.9357,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.32,
+    "cast": 0.0439
+   }
+  },
+  {
+   "id": "basel_rhine_port",
+   "kind": "POI",
+   "file": "candidates/swisstopo/basel_rhine_port.png",
+   "gsd_m": 0.201,
+   "bbox": [
+    7.5909291657542335,
+    47.58627774952848,
+    7.593070834245766,
+    47.58772224050555
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.209,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2739,
+    "sharp": 198.7516,
+    "bright": 0.0113,
+    "water": 0.048,
+    "flat": 0.1984,
+    "cast": 0.0183
+   }
+  },
+  {
+   "id": "bern_centre",
+   "kind": "POI",
+   "file": "candidates/swisstopo/bern_centre.png",
+   "gsd_m": 0.204,
+   "bbox": [
+    7.446326224911476,
+    46.94726696970879,
+    7.448473775088523,
+    46.94873302025271
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2588,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2647,
+    "sharp": 185.8845,
+    "bright": 0.0047,
+    "water": 0.0,
+    "flat": 0.0224,
+    "cast": 0.026
+   }
+  },
+  {
+   "id": "geneva_airport",
+   "kind": "POI",
+   "file": "candidates/swisstopo/geneva_airport.png",
+   "gsd_m": 0.207,
+   "bbox": [
+    6.107924613607645,
+    46.237356189903366,
+    6.110075386392354,
+    46.23884380001408
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "few edges 0.034"
+   ],
+   "interest": 0.0144,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0338,
+    "sharp": 25.0129,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.5744,
+    "cast": 0.0575
+   }
+  },
+  {
+   "id": "random_0_47.025_7.072",
+   "kind": "random",
+   "file": "candidates/swisstopo/random_0_47.025_7.072.png",
+   "gsd_m": 0.204,
+   "bbox": [
+    7.070466854752759,
+    47.02423892712153,
+    7.07261749953212,
+    47.02570497766542
+   ],
+   "gate1": true,
+   "osm_objects": 15,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3739,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3739,
+    "sharp": 244.4722,
+    "bright": 0.0055,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.06
+   }
+  },
+  {
+   "id": "random_1_46.209_9.133",
+   "kind": "random",
+   "file": "candidates/swisstopo/random_1_46.209_9.133.png",
+   "gsd_m": 0.207,
+   "bbox": [
+    9.131931779925067,
+    46.208354453457744,
+    9.13408141681972,
+    46.20984206356849
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1339,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1961,
+    "sharp": 48.1186,
+    "bright": 0.0002,
+    "water": 0.2096,
+    "flat": 0.136,
+    "cast": 0.0065
+   }
+  },
+  {
+   "id": "random_2_47.177_9.120",
+   "kind": "random",
+   "file": "candidates/swisstopo/random_2_47.177_9.120.png",
+   "gsd_m": 0.203,
+   "bbox": [
+    9.119294262340482,
+    47.176665715962486,
+    9.121440500489175,
+    47.17812457998412
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1976,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2018,
+    "sharp": 54.1248,
+    "bright": 0.0008,
+    "water": 0.0,
+    "flat": 0.0208,
+    "cast": 0.072
+   }
+  },
+  {
+   "id": "random_3_46.418_7.491",
+   "kind": "random",
+   "file": "candidates/swisstopo/random_3_46.418_7.491.png",
+   "gsd_m": 0.206,
+   "bbox": [
+    7.489803097460328,
+    46.41693108291817,
+    7.4919505181656145,
+    46.41841150650661
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0699,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0888,
+    "sharp": 17.4553,
+    "bright": 0.0051,
+    "water": 0.0992,
+    "flat": 0.1264,
+    "cast": 0.0356
+   }
+  }
+ ],
+ "gsi_japan": [
+  {
+   "id": "tokyo_haneda_airport",
+   "kind": "POI",
+   "file": "candidates/gsi_japan/tokyo_haneda_airport.png",
+   "gsd_m": 0.486,
+   "bbox": [
+    139.7776536213022,
+    35.54765365606989,
+    139.78194637869777,
+    35.55114630589476
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0356,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0593,
+    "sharp": 24.6456,
+    "bright": 0.0041,
+    "water": 0.024,
+    "flat": 0.3856,
+    "cast": 0.0248
+   }
+  },
+  {
+   "id": "tokyo_oi_container_port",
+   "kind": "POI",
+   "file": "candidates/gsi_japan/tokyo_oi_container_port.png",
+   "gsd_m": 0.486,
+   "bbox": [
+    139.7628521577048,
+    35.602253656031564,
+    139.76714784229517,
+    35.605746305856464
+   ],
+   "gate1": true,
+   "osm_objects": 8,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3198,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3601,
+    "sharp": 239.5417,
+    "bright": 0.0795,
+    "water": 0.0656,
+    "flat": 0.0496,
+    "cast": 0.0053
+   }
+  },
+  {
+   "id": "osaka_kansai_airport",
+   "kind": "POI",
+   "file": "candidates/gsi_japan/osaka_kansai_airport.png",
+   "gsd_m": 0.493,
+   "bbox": [
+    135.24185215855056,
+    34.43292850348409,
+    135.24614784144944,
+    34.43647145896484
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1687,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2427,
+    "sharp": 287.4856,
+    "bright": 0.2954,
+    "water": 0.1344,
+    "flat": 0.1968,
+    "cast": 0.0162
+   }
+  },
+  {
+   "id": "nagoya_port",
+   "kind": "POI",
+   "file": "candidates/gsi_japan/nagoya_port.png",
+   "gsd_m": 0.489,
+   "bbox": [
+    136.84785365890636,
+    35.04824287640353,
+    136.85214634109366,
+    35.05175708579522
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2675,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.271,
+    "sharp": 109.8968,
+    "bright": 0.0258,
+    "water": 0.0016,
+    "flat": 0.0112,
+    "cast": 0.0104
+   }
+  },
+  {
+   "id": "random_0_35.520_140.136",
+   "kind": "random",
+   "file": "candidates/gsi_japan/random_0_35.520_140.136.png",
+   "gsd_m": 0.486,
+   "bbox": [
+    140.1341655330853,
+    35.517820926766596,
+    140.13845669442995,
+    35.52131357659149
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2602,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2666,
+    "sharp": 86.1216,
+    "bright": 0.0173,
+    "water": 0.0016,
+    "flat": 0.0224,
+    "cast": 0.0223
+   }
+  },
+  {
+   "id": "random_1_34.080_132.788",
+   "kind": "random",
+   "file": "candidates/gsi_japan/random_1_34.080_132.788.png",
+   "gsd_m": 0.495,
+   "bbox": [
+    132.78619217983754,
+    34.07851957805995,
+    132.79048715762497,
+    34.082076906585264
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "random_2_37.122_139.204",
+   "kind": "random",
+   "file": "candidates/gsi_japan/random_2_37.122_139.204.png",
+   "gsd_m": 0.476,
+   "bbox": [
+    139.20155701391886,
+    37.12064577657694,
+    139.20584721398797,
+    37.124066561179134
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "water 0.75",
+    "flat 0.73"
+   ],
+   "interest": 0.0065,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0943,
+    "sharp": 33.4698,
+    "bright": 0.0,
+    "water": 0.7472,
+    "flat": 0.728,
+    "cast": 0.0187
+   }
+  },
+  {
+   "id": "random_3_37.878_138.861",
+   "kind": "random",
+   "file": "candidates/gsi_japan/random_3_37.878_138.861.png",
+   "gsd_m": 0.471,
+   "bbox": [
+    138.8584461541836,
+    37.87669827472396,
+    138.86273449148084,
+    37.88008312671481
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  }
+ ],
+ "naip": [
+  {
+   "id": "los_angeles_lax",
+   "kind": "POI",
+   "file": "candidates/naip/los_angeles_lax.png",
+   "gsd_m": 0.6,
+   "bbox": [
+    -118.4107331059588,
+    33.940309505253346,
+    -118.40546916704234,
+    33.94469671552637
+   ],
+   "gate1": true,
+   "osm_objects": 69,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.1597,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1764,
+    "sharp": 79.2131,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0944,
+    "cast": 0.0067
+   }
+  },
+  {
+   "id": "seattle_port_terminal18",
+   "kind": "POI",
+   "file": "candidates/naip/seattle_port_terminal18.png",
+   "gsd_m": 0.6,
+   "bbox": [
+    -122.35122472979151,
+    47.56782738326911,
+    -122.3447896889841,
+    47.57218235331728
+   ],
+   "gate1": true,
+   "osm_objects": 40,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.0995,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1645,
+    "sharp": 96.2967,
+    "bright": 0.1536,
+    "water": 0.2304,
+    "flat": 0.2144,
+    "cast": 0.0712
+   }
+  },
+  {
+   "id": "chicago_ohare",
+   "kind": "POI",
+   "file": "candidates/naip/chicago_ohare.png",
+   "gsd_m": 0.3,
+   "bbox": [
+    -87.90626702216143,
+    41.97750878212931,
+    -87.9033398229228,
+    41.979692951202715
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1849,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2447,
+    "sharp": 308.6116,
+    "bright": 0.1205,
+    "water": 0.0016,
+    "flat": 0.2432,
+    "cast": 0.0176
+   }
+  },
+  {
+   "id": "atlanta_airport",
+   "kind": "POI",
+   "file": "candidates/naip/atlanta_airport.png",
+   "gsd_m": 0.6,
+   "bbox": [
+    -84.43035585712344,
+    33.63848867554897,
+    -84.42505634904053,
+    33.64292127289376
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0461,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0829,
+    "sharp": 23.2627,
+    "bright": 0.216,
+    "water": 0.0,
+    "flat": 0.4432,
+    "cast": 0.0214
+   }
+  },
+  {
+   "id": "random_0_45.597_-97.478",
+   "kind": "random",
+   "file": "candidates/naip/random_0_45.597_-97.478.png",
+   "gsd_m": 0.6,
+   "bbox": [
+    -97.48155651828466,
+    45.5945373997178,
+    -97.4752875324083,
+    45.59893830761942
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "few edges 0.017"
+   ],
+   "interest": 0.0095,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0166,
+    "sharp": 9.1029,
+    "bright": 0.0,
+    "water": 0.0032,
+    "flat": 0.4256,
+    "cast": 0.068
+   }
+  },
+  {
+   "id": "random_1_39.281_-104.102",
+   "kind": "random",
+   "file": "candidates/naip/random_1_39.281_-104.102.png",
+   "gsd_m": 0.3,
+   "bbox": [
+    -104.1029626705443,
+    39.279518995818435,
+    -104.10015273780523,
+    39.28170281981046
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.3268,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3274,
+    "sharp": 135.4162,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0016,
+    "cast": 0.0913
+   }
+  },
+  {
+   "id": "random_2_40.278_-85.165",
+   "kind": "random",
+   "file": "candidates/naip/random_2_40.278_-85.165.png",
+   "gsd_m": 0.6,
+   "bbox": [
+    -85.16788505114845,
+    40.275592071793106,
+    -85.16212485836728,
+    40.280003870241764
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0219,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0461,
+    "sharp": 17.704,
+    "bright": 0.0004,
+    "water": 0.2032,
+    "flat": 0.4048,
+    "cast": 0.009
+   }
+  },
+  {
+   "id": "random_3_39.660_-83.808",
+   "kind": "random",
+   "file": "candidates/naip/random_3_39.660_-83.808.png",
+   "gsd_m": 0.3,
+   "bbox": [
+    -83.8097537506869,
+    39.65917010878558,
+    -83.80687181451088,
+    39.66139760642176
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "water 0.73"
+   ],
+   "interest": 0.0181,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.089,
+    "sharp": 48.7453,
+    "bright": 0.0025,
+    "water": 0.7264,
+    "flat": 0.2544,
+    "cast": 0.0509
+   }
+  }
+ ],
+ "linz": [
+  {
+   "id": "auckland_BB32_2000_0301",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BB32_2000_0301.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.760912146392,
+    -36.979490141678866,
+    174.76146118601412,
+    -36.97904965322742
+   ],
+   "gate1": true,
+   "osm_objects": 0,
+   "status": "rejected: gate 2",
+   "kept": false,
+   "reasons": [
+    "only 0 OSM objects"
+   ],
+   "interest": 0.7385,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.7385,
+    "sharp": 614.1219,
+    "bright": 0.0006,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.1106
+   }
+  },
+  {
+   "id": "auckland_BA31_2000_2024",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BA31_2000_2024.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.7328016905891,
+    -36.87178057510981,
+    174.73334978314293,
+    -36.87134021947358
+   ],
+   "gate1": true,
+   "osm_objects": 3,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.427,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.427,
+    "sharp": 526.2993,
+    "bright": 0.0087,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.039
+   }
+  },
+  {
+   "id": "auckland_BA31_2000_1925",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BA31_2000_1925.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.74711392524648,
+    -36.85557228269993,
+    174.7476619749077,
+    -36.85513186731308
+   ],
+   "gate1": true,
+   "osm_objects": 10,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3975,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3975,
+    "sharp": 579.5902,
+    "bright": 0.0544,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.0599
+   }
+  },
+  {
+   "id": "auckland_BB32_2000_0203",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BB32_2000_0203.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.77781223800295,
+    -36.96422083706729,
+    174.77836125510052,
+    -36.96378027755579
+   ],
+   "gate1": true,
+   "osm_objects": 0,
+   "status": "rejected: gate 2",
+   "kept": false,
+   "reasons": [
+    "only 0 OSM objects"
+   ],
+   "interest": 0.2228,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2292,
+    "sharp": 263.1624,
+    "bright": 0.0243,
+    "water": 0.0,
+    "flat": 0.0278,
+    "cast": 0.0277
+   }
+  },
+  {
+   "id": "auckland_BA31_2000_2524",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BA31_2000_2524.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.7370973472869,
+    -36.93900420078678,
+    174.73764595924254,
+    -36.93856381936287
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "auckland_BB32_2000_0402",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BB32_2000_0402.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.76517586084572,
+    -36.990002063398116,
+    174.76572500134304,
+    -36.9895615554083
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.6131,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.6131,
+    "sharp": 661.2551,
+    "bright": 0.0078,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.0073
+   }
+  },
+  {
+   "id": "auckland_BA32_2000_1803",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BA32_2000_1803.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.77654167812722,
+    -36.843010030165075,
+    174.77708979244647,
+    -36.842569489814856
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "few edges 0.003",
+    "water 0.97",
+    "flat 0.97",
+    "colour cast 0.21"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0034,
+    "sharp": 12.5772,
+    "bright": 0.0004,
+    "water": 0.9722,
+    "flat": 0.9722,
+    "cast": 0.2122
+   }
+  },
+  {
+   "id": "auckland_BA31_2000_2121",
+   "kind": "scene window",
+   "file": "candidates/linz/auckland_BA31_2000_2121.png",
+   "gsd_m": 0.06,
+   "bbox": [
+    174.7014551001079,
+    -36.88330776267895,
+    174.70200310972342,
+    -36.88286754069743
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  }
+ ],
+ "maxar": [
+  {
+   "id": "Morocco-Earthquake-Sept-2023_0",
+   "kind": "scene window",
+   "file": "candidates/maxar/Morocco-Earthquake-Sept-2023_0.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    -9.018956723246257,
+    30.313905789563215,
+    -9.016416942376098,
+    30.31610930103574
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "Morocco-Earthquake-Sept-2023_1",
+   "kind": "scene window",
+   "file": "candidates/maxar/Morocco-Earthquake-Sept-2023_1.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    -9.116215036663666,
+    30.382759219130772,
+    -9.11367129951146,
+    30.384964595247375
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1431,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.155,
+    "sharp": 73.8103,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0768,
+    "cast": 0.0761
+   }
+  },
+  {
+   "id": "Libya-Floods-Sept-2023_0",
+   "kind": "scene window",
+   "file": "candidates/maxar/Libya-Floods-Sept-2023_0.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    20.826085574691486,
+    32.56247718632015,
+    20.82869053396056,
+    32.56468314195364
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "Libya-Floods-Sept-2023_1",
+   "kind": "scene window",
+   "file": "candidates/maxar/Libya-Floods-Sept-2023_1.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    20.852488172544444,
+    32.54173959814861,
+    20.85509188929138,
+    32.54394501595088
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "few edges 0.027"
+   ],
+   "interest": 0.0193,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0271,
+    "sharp": 12.4588,
+    "bright": 0.0,
+    "water": 0.0048,
+    "flat": 0.2816,
+    "cast": 0.1095
+   }
+  },
+  {
+   "id": "Kahramanmaras-turkey-earthquake-23_0",
+   "kind": "scene window",
+   "file": "candidates/maxar/Kahramanmaras-turkey-earthquake-23_0.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    38.29879175378184,
+    37.52027523458924,
+    38.3015749698762,
+    37.522492034265
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0732,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.085,
+    "sharp": 25.2843,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.1392,
+    "cast": 0.066
+   }
+  },
+  {
+   "id": "Kahramanmaras-turkey-earthquake-23_1",
+   "kind": "scene window",
+   "file": "candidates/maxar/Kahramanmaras-turkey-earthquake-23_1.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    38.346266234453225,
+    37.48048901279366,
+    38.3490465904418,
+    37.482704724764794
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "flat 0.94"
+   ],
+   "interest": 0.0024,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0425,
+    "sharp": 28.7919,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.944,
+    "cast": 0.015
+   }
+  },
+  {
+   "id": "Nepal-Earthquake-Nov-2023_0",
+   "kind": "scene window",
+   "file": "candidates/maxar/Nepal-Earthquake-Nov-2023_0.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    82.3552582440702,
+    28.500389998970498,
+    82.35778042773244,
+    28.502618042228097
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0517,
+   "scores": {
+    "nodata": 0.0005,
+    "grey": 0.0,
+    "edges": 0.0522,
+    "sharp": 10.6503,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0096,
+    "cast": 0.064
+   }
+  },
+  {
+   "id": "Nepal-Earthquake-Nov-2023_1",
+   "kind": "scene window",
+   "file": "candidates/maxar/Nepal-Earthquake-Nov-2023_1.png",
+   "gsd_m": 0.305,
+   "bbox": [
+    82.29936643383193,
+    28.57888373715065,
+    82.30188945082337,
+    28.58111083935202
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0562,
+   "scores": {
+    "nodata": 0.0016,
+    "grey": 0.0,
+    "edges": 0.0562,
+    "sharp": 10.7608,
+    "bright": 0.0,
+    "water": 0.0016,
+    "flat": 0.0,
+    "cast": 0.0308
+   }
+  }
+ ],
+ "spacenet": [
+  {
+   "id": "dar_es_salaam_0",
+   "kind": "scene window",
+   "file": "candidates/spacenet/dar_es_salaam_0.png",
+   "gsd_m": 0.342,
+   "bbox": [
+    39.2369011884074,
+    -6.86298629838002,
+    39.2393733520693,
+    -6.860514134718123
+   ],
+   "gate1": true,
+   "osm_objects": 351,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.1923,
+   "scores": {
+    "nodata": 0.0001,
+    "grey": 0.0,
+    "edges": 0.2047,
+    "sharp": 97.4615,
+    "bright": 0.0013,
+    "water": 0.0,
+    "flat": 0.0608,
+    "cast": 0.0409
+   }
+  },
+  {
+   "id": "dar_es_salaam_1",
+   "kind": "scene window",
+   "file": "candidates/spacenet/dar_es_salaam_1.png",
+   "gsd_m": 0.342,
+   "bbox": [
+    39.22276041226135,
+    -6.763997775153089,
+    39.22523257592325,
+    -6.761525611491193
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "few edges 0.011",
+    "flat 0.73"
+   ],
+   "interest": 0.0029,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.0108,
+    "sharp": 13.6478,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.7312,
+    "cast": 0.025
+   }
+  },
+  {
+   "id": "mumbai_0",
+   "kind": "scene window",
+   "file": "candidates/spacenet/mumbai_0.png",
+   "gsd_m": 0.295,
+   "bbox": [
+    72.79466162593842,
+    19.409178873444695,
+    72.79690998076381,
+    19.41142722827009
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0265,
+   "scores": {
+    "nodata": 0.0058,
+    "grey": 0.0,
+    "edges": 0.0402,
+    "sharp": 31.1548,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.3408,
+    "cast": 0.03
+   }
+  },
+  {
+   "id": "mumbai_1",
+   "kind": "scene window",
+   "file": "candidates/spacenet/mumbai_1.png",
+   "gsd_m": 0.295,
+   "bbox": [
+    72.83990414591243,
+    19.28457785946482,
+    72.84215250073782,
+    19.286826214290215
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.0571,
+   "scores": {
+    "nodata": 0.002,
+    "grey": 0.0,
+    "edges": 0.0626,
+    "sharp": 44.0219,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.088,
+    "cast": 0.0489
+   }
+  },
+  {
+   "id": "shanghai_0",
+   "kind": "scene window",
+   "file": "candidates/spacenet/shanghai_0.png",
+   "gsd_m": 0.258,
+   "bbox": [
+    121.6089261001272,
+    30.994409700003636,
+    121.61108610014186,
+    30.996569700003015
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.5223,
+   "scores": {
+    "nodata": 0.0196,
+    "grey": 0.0,
+    "edges": 0.5248,
+    "sharp": 776.5133,
+    "bright": 0.0272,
+    "water": 0.0,
+    "flat": 0.0048,
+    "cast": 0.0155
+   }
+  },
+  {
+   "id": "shanghai_1",
+   "kind": "scene window",
+   "file": "candidates/spacenet/shanghai_1.png",
+   "gsd_m": 0.257,
+   "bbox": [
+    121.7171231999568,
+    31.047804900001,
+    121.7192831999511,
+    31.049964900000383
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.4427,
+   "scores": {
+    "nodata": 0.0194,
+    "grey": 0.0,
+    "edges": 0.455,
+    "sharp": 285.2084,
+    "bright": 0.0296,
+    "water": 0.0272,
+    "flat": 0.0,
+    "cast": 0.0139
+   }
+  },
+  {
+   "id": "khartoum_0",
+   "kind": "scene window",
+   "file": "candidates/spacenet/khartoum_0.png",
+   "gsd_m": 0.289,
+   "bbox": [
+    32.45445899996515,
+    15.770721599988603,
+    32.45661899995944,
+    15.772881599990528
+   ],
+   "gate1": true,
+   "osm_objects": 3,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.7605,
+   "scores": {
+    "nodata": 0.0164,
+    "grey": 0.0,
+    "edges": 0.7605,
+    "sharp": 1028.275,
+    "bright": 0.024,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.0993
+   }
+  },
+  {
+   "id": "khartoum_1",
+   "kind": "scene window",
+   "file": "candidates/spacenet/khartoum_1.png",
+   "gsd_m": 0.289,
+   "bbox": [
+    32.54447159999578,
+    15.663612599991707,
+    32.54663159999516,
+    15.665772599993632
+   ],
+   "gate1": true,
+   "osm_objects": 216,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3627,
+   "scores": {
+    "nodata": 0.0237,
+    "grey": 0.0,
+    "edges": 0.3633,
+    "sharp": 228.395,
+    "bright": 0.0292,
+    "water": 0.0,
+    "flat": 0.0016,
+    "cast": 0.0546
+   }
+  }
+ ],
+ "opencities": [
+  {
+   "id": "accra_GH_0",
+   "kind": "scene window",
+   "file": "candidates/opencities/accra_GH_0.png",
+   "gsd_m": 0.052,
+   "bbox": [
+    -0.20239605262040583,
+    5.5885474851829535,
+    -0.20202054776351058,
+    5.588923705236238
+   ],
+   "gate1": true,
+   "osm_objects": 19,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3709,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3709,
+    "sharp": 382.7164,
+    "bright": 0.0031,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.1131
+   }
+  },
+  {
+   "id": "accra_GH_1",
+   "kind": "scene window",
+   "file": "candidates/opencities/accra_GH_1.png",
+   "gsd_m": 0.052,
+   "bbox": [
+    -0.20687213122497727,
+    5.579547894863331,
+    -0.20649663635573337,
+    5.579924110764408
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "dar_es_salaam_TZ_0",
+   "kind": "scene window",
+   "file": "candidates/opencities/dar_es_salaam_TZ_0.png",
+   "gsd_m": 0.048,
+   "bbox": [
+    39.21940794532351,
+    -6.806629270444914,
+    39.219758087505426,
+    -6.806279285768912
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "dar_es_salaam_TZ_1",
+   "kind": "scene window",
+   "file": "candidates/opencities/dar_es_salaam_TZ_1.png",
+   "gsd_m": 0.048,
+   "bbox": [
+    39.22018752068853,
+    -6.796994710665208,
+    39.220537656215576,
+    -6.79664472552916
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 0.99",
+    "greyscale",
+    "few edges 0.005",
+    "flat 0.94",
+    "blurry 1.8"
+   ],
+   "interest": 0.0003,
+   "scores": {
+    "nodata": 0.9905,
+    "grey": 1.0,
+    "edges": 0.0048,
+    "sharp": 1.8126,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.9375,
+    "cast": 0.0003
+   }
+  },
+  {
+   "id": "kampala_UG_0",
+   "kind": "scene window",
+   "file": "candidates/opencities/kampala_UG_0.png",
+   "gsd_m": 0.035,
+   "bbox": [
+    32.62836102472725,
+    0.2542627032578638,
+    32.628615065347816,
+    0.25451845397880424
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 1.00",
+    "greyscale",
+    "few edges 0.000",
+    "flat 1.00",
+    "blurry 0.0"
+   ],
+   "interest": 0.0,
+   "scores": {
+    "nodata": 1.0,
+    "grey": 1.0,
+    "edges": 0.0,
+    "sharp": 0.0,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 1.0,
+    "cast": 0.0
+   }
+  },
+  {
+   "id": "kampala_UG_1",
+   "kind": "scene window",
+   "file": "candidates/opencities/kampala_UG_1.png",
+   "gsd_m": 0.035,
+   "bbox": [
+    32.635695570531155,
+    0.2554671462223335,
+    32.63594961127508,
+    0.2557228970432111
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.1921,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.1921,
+    "sharp": 118.3355,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.1021
+   }
+  },
+  {
+   "id": "zanzibar_TZ_0",
+   "kind": "scene window",
+   "file": "candidates/opencities/zanzibar_TZ_0.png",
+   "gsd_m": 0.072,
+   "bbox": [
+    39.37050692335694,
+    -5.944081912916708,
+    39.37102840026051,
+    -5.943559781407253
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.3043,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.3043,
+    "sharp": 137.8612,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.0,
+    "cast": 0.0743
+   }
+  },
+  {
+   "id": "zanzibar_TZ_1",
+   "kind": "scene window",
+   "file": "candidates/opencities/zanzibar_TZ_1.png",
+   "gsd_m": 0.072,
+   "bbox": [
+    39.3701876872286,
+    -5.956674031004331,
+    39.370709176452785,
+    -5.956151899277166
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2415,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2818,
+    "sharp": 150.8512,
+    "bright": 0.0,
+    "water": 0.0,
+    "flat": 0.1429,
+    "cast": 0.0961
+   }
+  }
+ ],
+ "openaerialmap": [
+  {
+   "id": "dar_es_salaam_TZ_0",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/dar_es_salaam_TZ_0.png",
+   "gsd_m": 0.296,
+   "bbox": [
+    39.23631366764136,
+    -6.808458048238588,
+    39.23845598107514,
+    -6.806330837645614
+   ],
+   "gate1": true,
+   "osm_objects": 379,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.3904,
+   "scores": {
+    "nodata": 0.0001,
+    "grey": 0.0,
+    "edges": 0.4033,
+    "sharp": 313.3176,
+    "bright": 0.0107,
+    "water": 0.0016,
+    "flat": 0.0304,
+    "cast": 0.0257
+   }
+  },
+  {
+   "id": "dar_es_salaam_TZ_1",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/dar_es_salaam_TZ_1.png",
+   "gsd_m": 0.296,
+   "bbox": [
+    39.239929272737186,
+    -6.773450132059011,
+    39.24207143032674,
+    -6.771322921466037
+   ],
+   "gate1": true,
+   "osm_objects": 16,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.4618,
+   "scores": {
+    "nodata": 0.0002,
+    "grey": 0.0,
+    "edges": 0.467,
+    "sharp": 508.6987,
+    "bright": 0.0118,
+    "water": 0.0,
+    "flat": 0.0112,
+    "cast": 0.0767
+   }
+  },
+  {
+   "id": "kathmandu_NP_0",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/kathmandu_NP_0.png",
+   "gsd_m": 0.264,
+   "bbox": [
+    85.31978701187417,
+    27.67945729417039,
+    85.32192945039925,
+    27.681354536050655
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 0.85",
+    "flat 0.81"
+   ],
+   "interest": 0.0184,
+   "scores": {
+    "nodata": 0.8496,
+    "grey": 0.0,
+    "edges": 0.0973,
+    "sharp": 184.7919,
+    "bright": 0.0053,
+    "water": 0.0,
+    "flat": 0.8112,
+    "cast": 0.0065
+   }
+  },
+  {
+   "id": "kathmandu_NP_1",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/kathmandu_NP_1.png",
+   "gsd_m": 0.264,
+   "bbox": [
+    85.33440756479108,
+    27.689474245929002,
+    85.33655019985191,
+    27.691371487809263
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 0.83",
+    "flat 0.79"
+   ],
+   "interest": 0.014,
+   "scores": {
+    "nodata": 0.8334,
+    "grey": 0.0,
+    "edges": 0.0668,
+    "sharp": 72.5838,
+    "bright": 0.0048,
+    "water": 0.0,
+    "flat": 0.7904,
+    "cast": 0.0032
+   }
+  },
+  {
+   "id": "kampala_UG_0",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/kampala_UG_0.png",
+   "gsd_m": 0.299,
+   "bbox": [
+    32.63010198239644,
+    0.2532578473928561,
+    32.63225077372636,
+    0.2554066175526279
+   ],
+   "gate1": true,
+   "osm_objects": 569,
+   "status": "kept",
+   "kept": true,
+   "reasons": [],
+   "interest": 0.4373,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.4395,
+    "sharp": 475.5584,
+    "bright": 0.0098,
+    "water": 0.0,
+    "flat": 0.0048,
+    "cast": 0.0898
+   }
+  },
+  {
+   "id": "kampala_UG_1",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/kampala_UG_1.png",
+   "gsd_m": 0.299,
+   "bbox": [
+    32.560437088306536,
+    0.35642294086843174,
+    32.56258590029447,
+    0.3585717110282163
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.2767,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.2854,
+    "sharp": 251.9689,
+    "bright": 0.0015,
+    "water": 0.0,
+    "flat": 0.0304,
+    "cast": 0.0495
+   }
+  },
+  {
+   "id": "manila_PH_0",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/manila_PH_0.png",
+   "gsd_m": 0.289,
+   "bbox": [
+    121.06133332146938,
+    14.654559160557623,
+    121.0634800728596,
+    14.656636065494691
+   ],
+   "gate1": false,
+   "osm_objects": null,
+   "status": "rejected: gate 1",
+   "kept": false,
+   "reasons": [
+    "nodata 0.57"
+   ],
+   "interest": 0.0622,
+   "scores": {
+    "nodata": 0.5714,
+    "grey": 0.0,
+    "edges": 0.1314,
+    "sharp": 96.0734,
+    "bright": 0.0027,
+    "water": 0.0,
+    "flat": 0.5264,
+    "cast": 0.0366
+   }
+  },
+  {
+   "id": "manila_PH_1",
+   "kind": "scene window",
+   "file": "candidates/openaerialmap/manila_PH_1.png",
+   "gsd_m": 0.289,
+   "bbox": [
+    121.07208037931085,
+    14.648778878688617,
+    121.0742270740755,
+    14.650855783625687
+   ],
+   "gate1": true,
+   "osm_objects": -1,
+   "status": "gate 2 not checked",
+   "kept": false,
+   "reasons": [],
+   "interest": 0.4224,
+   "scores": {
+    "nodata": 0.0,
+    "grey": 0.0,
+    "edges": 0.4406,
+    "sharp": 451.0054,
+    "bright": 0.2809,
+    "water": 0.0192,
+    "flat": 0.0224,
+    "cast": 0.0784
+   }
+  }
+ ]
+}

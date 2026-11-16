@@ -1,0 +1,312 @@
+{
+ "xview": {
+  "vehicle": {
+   "tp": 10675,
+   "n_pred": 13868,
+   "n_gt": 15686,
+   "fp": {
+    "duplicate": 3,
+    "loose_box": 1184,
+    "wrong_label": 64,
+    "background": 1942
+   },
+   "fn": {
+    "loose_box": 1448,
+    "below_threshold": 1681,
+    "other_label": 3,
+    "missed": 1879
+   }
+  },
+  "ship": {
+   "tp": 464,
+   "n_pred": 715,
+   "n_gt": 755,
+   "fp": {
+    "duplicate": 2,
+    "loose_box": 157,
+    "wrong_label": 0,
+    "background": 92
+   },
+   "fn": {
+    "loose_box": 197,
+    "below_threshold": 5,
+    "other_label": 2,
+    "missed": 87
+   }
+  },
+  "train": {
+   "tp": 37,
+   "n_pred": 183,
+   "n_gt": 220,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 15,
+    "wrong_label": 49,
+    "background": 82
+   },
+   "fn": {
+    "loose_box": 37,
+    "below_threshold": 22,
+    "other_label": 9,
+    "missed": 115
+   }
+  },
+  "storage tank": {
+   "tp": 69,
+   "n_pred": 94,
+   "n_gt": 106,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 7,
+    "wrong_label": 0,
+    "background": 18
+   },
+   "fn": {
+    "loose_box": 5,
+    "below_threshold": 27,
+    "other_label": 0,
+    "missed": 5
+   }
+  },
+  "shipping container": {
+   "tp": 17,
+   "n_pred": 221,
+   "n_gt": 93,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 1,
+    "wrong_label": 56,
+    "background": 147
+   },
+   "fn": {
+    "loose_box": 4,
+    "below_threshold": 40,
+    "other_label": 2,
+    "missed": 30
+   }
+  },
+  "excavator": {
+   "tp": 30,
+   "n_pred": 56,
+   "n_gt": 71,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 1,
+    "wrong_label": 11,
+    "background": 14
+   },
+   "fn": {
+    "loose_box": 1,
+    "below_threshold": 21,
+    "other_label": 2,
+    "missed": 17
+   }
+  },
+  "airplane": {
+   "tp": 42,
+   "n_pred": 47,
+   "n_gt": 46,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 1,
+    "wrong_label": 0,
+    "background": 4
+   },
+   "fn": {
+    "loose_box": 3,
+    "below_threshold": 1,
+    "other_label": 0,
+    "missed": 0
+   }
+  },
+  "crane": {
+   "tp": 22,
+   "n_pred": 81,
+   "n_gt": 45,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 6,
+    "wrong_label": 23,
+    "background": 30
+   },
+   "fn": {
+    "loose_box": 6,
+    "below_threshold": 7,
+    "other_label": 0,
+    "missed": 10
+   }
+  },
+  "transmission tower": {
+   "tp": 1,
+   "n_pred": 98,
+   "n_gt": 44,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 0,
+    "wrong_label": 1,
+    "background": 96
+   },
+   "fn": {
+    "loose_box": 0,
+    "below_threshold": 0,
+    "other_label": 1,
+    "missed": 42
+   }
+  }
+ },
+ "fair1m": {
+  "vehicle": {
+   "tp": 11385,
+   "n_pred": 13401,
+   "n_gt": 13555,
+   "fp": {
+    "duplicate": 1,
+    "loose_box": 438,
+    "wrong_label": 26,
+    "background": 1551
+   },
+   "fn": {
+    "loose_box": 450,
+    "below_threshold": 1165,
+    "other_label": 1,
+    "missed": 554
+   }
+  },
+  "ship": {
+   "tp": 602,
+   "n_pred": 939,
+   "n_gt": 1313,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 137,
+    "wrong_label": 1,
+    "background": 199
+   },
+   "fn": {
+    "loose_box": 223,
+    "below_threshold": 83,
+    "other_label": 4,
+    "missed": 401
+   }
+  },
+  "airplane": {
+   "tp": 242,
+   "n_pred": 270,
+   "n_gt": 264,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 13,
+    "wrong_label": 0,
+    "background": 15
+   },
+   "fn": {
+    "loose_box": 13,
+    "below_threshold": 5,
+    "other_label": 0,
+    "missed": 4
+   }
+  },
+  "excavator": {
+   "tp": 6,
+   "n_pred": 42,
+   "n_gt": 69,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 4,
+    "wrong_label": 0,
+    "background": 32
+   },
+   "fn": {
+    "loose_box": 8,
+    "below_threshold": 20,
+    "other_label": 1,
+    "missed": 34
+   }
+  },
+  "tennis court": {
+   "tp": 36,
+   "n_pred": 64,
+   "n_gt": 65,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 1,
+    "wrong_label": 8,
+    "background": 19
+   },
+   "fn": {
+    "loose_box": 2,
+    "below_threshold": 10,
+    "other_label": 0,
+    "missed": 17
+   }
+  },
+  "bridge": {
+   "tp": 4,
+   "n_pred": 13,
+   "n_gt": 33,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 0,
+    "wrong_label": 0,
+    "background": 9
+   },
+   "fn": {
+    "loose_box": 0,
+    "below_threshold": 3,
+    "other_label": 0,
+    "missed": 26
+   }
+  },
+  "basketball court": {
+   "tp": 3,
+   "n_pred": 10,
+   "n_gt": 26,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 2,
+    "wrong_label": 3,
+    "background": 2
+   },
+   "fn": {
+    "loose_box": 4,
+    "below_threshold": 4,
+    "other_label": 0,
+    "missed": 15
+   }
+  },
+  "soccer field": {
+   "tp": 13,
+   "n_pred": 33,
+   "n_gt": 24,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 4,
+    "wrong_label": 0,
+    "background": 16
+   },
+   "fn": {
+    "loose_box": 4,
+    "below_threshold": 3,
+    "other_label": 0,
+    "missed": 4
+   }
+  },
+  "baseball field": {
+   "tp": 0,
+   "n_pred": 301,
+   "n_gt": 20,
+   "fp": {
+    "duplicate": 0,
+    "loose_box": 8,
+    "wrong_label": 14,
+    "background": 279
+   },
+   "fn": {
+    "loose_box": 8,
+    "below_threshold": 0,
+    "other_label": 4,
+    "missed": 8
+   }
+  }
+ }
+}

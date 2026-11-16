@@ -1,0 +1,9484 @@
+{
+ "meta": {
+  "source": "pdok",
+  "region": "groningen",
+  "pbf": "groningen.osm.pbf",
+  "gsd_m": 0.25,
+  "cell_m": 334.3,
+  "spacing_cells": 3,
+  "min_objects": 3,
+  "cells_total": 21046,
+  "cells_eligible": 3138,
+  "cat_cells": {
+   "vehicle": 1609,
+   "soccer field": 313,
+   "bridge": 303,
+   "storage tank": 263,
+   "substation": 253,
+   "roundabout": 203,
+   "solar panel": 130,
+   "wind turbine": 118,
+   "tennis court": 102,
+   "greenhouse": 77,
+   "windmill": 74,
+   "basketball court": 73,
+   "harbor": 73,
+   "construction site": 69,
+   "swimming pool": 52,
+   "train station": 33,
+   "chimney": 22,
+   "silo": 19,
+   "wastewater plant": 16,
+   "overpass": 16,
+   "service area": 10,
+   "crane": 9,
+   "ground track field": 6,
+   "water tower": 5,
+   "dam": 4,
+   "baseball field": 4,
+   "helipad": 3,
+   "airplane": 3,
+   "lighthouse": 1,
+   "stadium": 1,
+   "airport": 1
+  },
+  "seed": 42,
+  "created": "2026-10-13 13:58:55"
+ },
+ "locations": [
+  {
+   "id": "pdok_groningen_0000",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.17486,
+   "lat": 53.335263,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.173359,
+    53.334367,
+    7.176361,
+    53.33616
+   ],
+   "cell": [
+    2389,
+    21077
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0001",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.865586,
+   "lat": 53.108749,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.864085,
+    53.107847,
+    6.867087,
+    53.10965
+   ],
+   "cell": [
+    2286,
+    20951
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0002",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.024727,
+   "lat": 52.996849,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.023226,
+    52.995945,
+    7.026228,
+    52.997752
+   ],
+   "cell": [
+    2339,
+    20889
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0003",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.814541,
+   "lat": 53.460588,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.813039,
+    53.459694,
+    6.816042,
+    53.461482
+   ],
+   "cell": [
+    2269,
+    21147
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1,
+    "airplane": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0004",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.03974,
+   "lat": 53.207771,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.038239,
+    53.206872,
+    7.041242,
+    53.208671
+   ],
+   "cell": [
+    2344,
+    21006
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0005",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.856578,
+   "lat": 53.079899,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.855077,
+    53.078997,
+    6.858079,
+    53.080801
+   ],
+   "cell": [
+    2283,
+    20935
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0006",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.547304,
+   "lat": 53.211368,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.545803,
+    53.210469,
+    6.548805,
+    53.212267
+   ],
+   "cell": [
+    2180,
+    21008
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1,
+    "vehicle": 1,
+    "overpass": 1
+   },
+   "osm_objects": 47,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0007",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.21856,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.217661,
+    6.551808,
+    53.219459
+   ],
+   "cell": [
+    2181,
+    21012
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 191,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0008",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.541299,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.539797,
+    53.196081,
+    6.5428,
+    53.197879
+   ],
+   "cell": [
+    2178,
+    21000
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 5,
+    "soccer field": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0009",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.934647,
+   "lat": 53.328091,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.933146,
+    53.327194,
+    6.936149,
+    53.328987
+   ],
+   "cell": [
+    2309,
+    21073
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0010",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.538296,
+   "lat": 53.21856,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.536795,
+    53.217661,
+    6.539797,
+    53.219459
+   ],
+   "cell": [
+    2177,
+    21012
+   ],
+   "seed": "service area",
+   "cats": {
+    "soccer field": 1,
+    "service area": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0011",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.502264,
+   "lat": 53.33347,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.500763,
+    53.332574,
+    6.503765,
+    53.334367
+   ],
+   "cell": [
+    2165,
+    21076
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 7,
+    "storage tank": 3,
+    "wind turbine": 1,
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0012",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.054754,
+   "lat": 53.155588,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.053252,
+    53.154688,
+    7.056255,
+    53.156488
+   ],
+   "cell": [
+    2349,
+    20977
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 10,
+    "bridge": 4,
+    "overpass": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0013",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.676418,
+   "lat": 53.399762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.674917,
+    53.398867,
+    6.67792,
+    53.400657
+   ],
+   "cell": [
+    2223,
+    21113
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 7,
+    "roundabout": 6
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0014",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.955666,
+   "lat": 53.319123,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.954165,
+    53.318227,
+    6.957167,
+    53.32002
+   ],
+   "cell": [
+    2316,
+    21068
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "substation": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0015",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.619368,
+   "lat": 53.175389,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.617866,
+    53.174489,
+    6.620869,
+    53.176289
+   ],
+   "cell": [
+    2204,
+    20988
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 4,
+    "train station": 1,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0016",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.033735,
+   "lat": 53.036588,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.032234,
+    53.035686,
+    7.035236,
+    53.037491
+   ],
+   "cell": [
+    2342,
+    20911
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "tennis court": 3,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0017",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.676418,
+   "lat": 53.405132,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.674917,
+    53.404237,
+    6.67792,
+    53.406027
+   ],
+   "cell": [
+    2223,
+    21116
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 4,
+    "substation": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 82,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0018",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.535293,
+   "lat": 53.231143,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.533792,
+    53.230245,
+    6.536795,
+    53.232042
+   ],
+   "cell": [
+    2176,
+    21019
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "soccer field": 2,
+    "basketball court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 239,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0019",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.298083,
+   "lat": 53.337056,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.296582,
+    53.33616,
+    6.299584,
+    53.337953
+   ],
+   "cell": [
+    2097,
+    21078
+   ],
+   "seed": "harbor",
+   "cats": {
+    "bridge": 2,
+    "harbor": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0020",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.024727,
+   "lat": 53.148385,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.023226,
+    53.147485,
+    7.026228,
+    53.149286
+   ],
+   "cell": [
+    2339,
+    20973
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2,
+    "roundabout": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0021",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.850573,
+   "lat": 53.159189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.849071,
+    53.158289,
+    6.852074,
+    53.160089
+   ],
+   "cell": [
+    2281,
+    20979
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 6
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0022",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.586338,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.584837,
+    53.196081,
+    6.58784,
+    53.197879
+   ],
+   "cell": [
+    2193,
+    21000
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 12
+   },
+   "osm_objects": 150,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0023",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.886605,
+   "lat": 53.184387,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.885103,
+    53.183487,
+    6.888106,
+    53.185286
+   ],
+   "cell": [
+    2293,
+    20993
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 4
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0024",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.961671,
+   "lat": 53.301183,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.96017,
+    53.300286,
+    6.963172,
+    53.30208
+   ],
+   "cell": [
+    2318,
+    21058
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 36,
+    "substation": 6
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0025",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.52028,
+   "lat": 53.236535,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.518779,
+    53.235637,
+    6.521781,
+    53.237434
+   ],
+   "cell": [
+    2171,
+    21022
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "bridge": 1,
+    "vehicle": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0026",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.370147,
+   "lat": 53.17179,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.368645,
+    53.17089,
+    6.371648,
+    53.172689
+   ],
+   "cell": [
+    2121,
+    20986
+   ],
+   "seed": "substation",
+   "cats": {
+    "vehicle": 3,
+    "substation": 2
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0027",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.967676,
+   "lat": 53.311948,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.966175,
+    53.311051,
+    6.969178,
+    53.312845
+   ],
+   "cell": [
+    2320,
+    21064
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 42
+   },
+   "osm_objects": 65,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0028",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.415187,
+   "lat": 53.249113,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.413685,
+    53.248215,
+    6.416688,
+    53.250012
+   ],
+   "cell": [
+    2136,
+    21029
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 8
+   },
+   "osm_objects": 120,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0029",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.775506,
+   "lat": 53.195181,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.774005,
+    53.194282,
+    6.777007,
+    53.196081
+   ],
+   "cell": [
+    2256,
+    20999
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 4
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0030",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.601352,
+   "lat": 53.173589,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.59985,
+    53.172689,
+    6.602853,
+    53.174489
+   ],
+   "cell": [
+    2198,
+    20987
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 12,
+    "roundabout": 3,
+    "windmill": 1
+   },
+   "osm_objects": 108,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0031",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.57733,
+   "lat": 53.222156,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.575829,
+    53.221257,
+    6.578832,
+    53.223055
+   ],
+   "cell": [
+    2190,
+    21014
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0032",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.235027,
+   "lat": 53.240129,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.233526,
+    53.239231,
+    6.236528,
+    53.241028
+   ],
+   "cell": [
+    2076,
+    21024
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0033",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.853575,
+   "lat": 53.110551,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.852074,
+    53.10965,
+    6.855077,
+    53.111452
+   ],
+   "cell": [
+    2282,
+    20952
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0034",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.559314,
+   "lat": 53.225751,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.557813,
+    53.224852,
+    6.560816,
+    53.22665
+   ],
+   "cell": [
+    2184,
+    21016
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 91,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0035",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.970679,
+   "lat": 52.991427,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.969178,
+    52.990523,
+    6.97218,
+    52.992331
+   ],
+   "cell": [
+    2321,
+    20886
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0036",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.853575,
+   "lat": 53.440918,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.852074,
+    53.440024,
+    6.855077,
+    53.441813
+   ],
+   "cell": [
+    2282,
+    21136
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0037",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.931645,
+   "lat": 53.182587,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.930143,
+    53.181688,
+    6.933146,
+    53.183487
+   ],
+   "cell": [
+    2308,
+    20992
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0038",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.952663,
+   "lat": 53.306566,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.951162,
+    53.305669,
+    6.954165,
+    53.307463
+   ],
+   "cell": [
+    2315,
+    21061
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 4,
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0039",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.562317,
+   "lat": 53.202376,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.560816,
+    53.201477,
+    6.563818,
+    53.203275
+   ],
+   "cell": [
+    2185,
+    21003
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 4,
+    "overpass": 3,
+    "soccer field": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0040",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.988695,
+   "lat": 53.302977,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.987194,
+    53.30208,
+    6.990196,
+    53.303875
+   ],
+   "cell": [
+    2327,
+    21059
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 6
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0041",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.877597,
+   "lat": 53.433764,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.876095,
+    53.432869,
+    6.879098,
+    53.434658
+   ],
+   "cell": [
+    2290,
+    21132
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0042",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.907623,
+   "lat": 53.331677,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.906122,
+    53.330781,
+    6.909125,
+    53.332574
+   ],
+   "cell": [
+    2300,
+    21075
+   ],
+   "seed": "train station",
+   "cats": {
+    "roundabout": 9,
+    "train station": 1,
+    "bridge": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0043",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.135826,
+   "lat": 52.946218,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.134324,
+    52.945314,
+    7.137327,
+    52.947123
+   ],
+   "cell": [
+    2376,
+    20861
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "tennis court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0044",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.568322,
+   "lat": 53.223953,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.566821,
+    53.223055,
+    6.569824,
+    53.224852
+   ],
+   "cell": [
+    2187,
+    21015
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2,
+    "substation": 1
+   },
+   "osm_objects": 83,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0045",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.009714,
+   "lat": 53.103341,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.008212,
+    53.102439,
+    7.011215,
+    53.104242
+   ],
+   "cell": [
+    2334,
+    20948
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 2,
+    "windmill": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 61,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0046",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.517277,
+   "lat": 53.363941,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.515776,
+    53.363046,
+    6.518779,
+    53.364837
+   ],
+   "cell": [
+    2170,
+    21093
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "greenhouse": 1
+   },
+   "osm_objects": 84,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0047",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.397171,
+   "lat": 53.259892,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.395669,
+    53.258993,
+    6.398672,
+    53.26079
+   ],
+   "cell": [
+    2130,
+    21035
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 73,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0048",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.595346,
+   "lat": 53.26528,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.593845,
+    53.264382,
+    6.596848,
+    53.266178
+   ],
+   "cell": [
+    2196,
+    21038
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 4,
+    "tennis court": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0049",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.196081,
+    6.551808,
+    53.197879
+   ],
+   "cell": [
+    2181,
+    21000
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 11
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0050",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.880599,
+   "lat": 53.21856,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.879098,
+    53.217661,
+    6.882101,
+    53.219459
+   ],
+   "cell": [
+    2291,
+    21012
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0051",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.790519,
+   "lat": 53.16999,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.789018,
+    53.16909,
+    6.792021,
+    53.17089
+   ],
+   "cell": [
+    2261,
+    20985
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 18,
+    "tennis court": 2,
+    "soccer field": 2
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0052",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.511272,
+   "lat": 53.200577,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.509771,
+    53.199678,
+    6.512773,
+    53.201477
+   ],
+   "cell": [
+    2168,
+    21002
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 14,
+    "bridge": 3
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0053",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.814541,
+   "lat": 53.286825,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.813039,
+    53.285928,
+    6.816042,
+    53.287723
+   ],
+   "cell": [
+    2269,
+    21050
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0054",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.985692,
+   "lat": 53.30836,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.984191,
+    53.307463,
+    6.987194,
+    53.309257
+   ],
+   "cell": [
+    2326,
+    21062
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 9,
+    "vehicle": 3
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0055",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.613362,
+   "lat": 53.225751,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.611861,
+    53.224852,
+    6.614864,
+    53.22665
+   ],
+   "cell": [
+    2202,
+    21016
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 5,
+    "overpass": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0056",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.307091,
+   "lat": 53.340642,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.30559,
+    53.339746,
+    6.308592,
+    53.341538
+   ],
+   "cell": [
+    2100,
+    21080
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0057",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.628376,
+   "lat": 53.234738,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.626874,
+    53.233839,
+    6.629877,
+    53.235637
+   ],
+   "cell": [
+    2207,
+    21021
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 14,
+    "roundabout": 2
+   },
+   "osm_objects": 102,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0058",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.781511,
+   "lat": 53.187985,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.78001,
+    53.187086,
+    6.783013,
+    53.188885
+   ],
+   "cell": [
+    2258,
+    20995
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0059",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.508269,
+   "lat": 53.256299,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.506768,
+    53.255401,
+    6.509771,
+    53.257197
+   ],
+   "cell": [
+    2167,
+    21033
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0060",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.973682,
+   "lat": 52.971541,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.97218,
+    52.970637,
+    6.975183,
+    52.972445
+   ],
+   "cell": [
+    2322,
+    20875
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0061",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.865586,
+   "lat": 53.088917,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.864085,
+    53.088015,
+    6.867087,
+    53.089818
+   ],
+   "cell": [
+    2286,
+    20940
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0062",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.33347,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.332574,
+    6.551808,
+    53.334367
+   ],
+   "cell": [
+    2181,
+    21076
+   ],
+   "seed": "crane",
+   "cats": {
+    "wind turbine": 2,
+    "crane": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0063",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.70044,
+   "lat": 53.193382,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.698938,
+    53.192483,
+    6.701941,
+    53.194282
+   ],
+   "cell": [
+    2231,
+    20998
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0064",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.478243,
+   "lat": 53.302977,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.476741,
+    53.30208,
+    6.479744,
+    53.303875
+   ],
+   "cell": [
+    2157,
+    21059
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 9,
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0065",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.553309,
+   "lat": 53.202376,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.551808,
+    53.201477,
+    6.554811,
+    53.203275
+   ],
+   "cell": [
+    2182,
+    21003
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 3,
+    "overpass": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0066",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.499261,
+   "lat": 53.214964,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.49776,
+    53.214065,
+    6.500763,
+    53.215863
+   ],
+   "cell": [
+    2164,
+    21010
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0067",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.628376,
+   "lat": 53.378273,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.626874,
+    53.377378,
+    6.629877,
+    53.379169
+   ],
+   "cell": [
+    2207,
+    21101
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0068",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.922637,
+   "lat": 53.33347,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.921135,
+    53.332574,
+    6.924138,
+    53.334367
+   ],
+   "cell": [
+    2305,
+    21076
+   ],
+   "seed": "train station",
+   "cats": {
+    "roundabout": 6,
+    "vehicle": 4,
+    "train station": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0069",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.70044,
+   "lat": 53.277849,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.698938,
+    53.276952,
+    6.701941,
+    53.278747
+   ],
+   "cell": [
+    2231,
+    21045
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "vehicle": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0070",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.559314,
+   "lat": 53.20957,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.557813,
+    53.208671,
+    6.560816,
+    53.210469
+   ],
+   "cell": [
+    2184,
+    21007
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2,
+    "bridge": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0071",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.874594,
+   "lat": 53.324504,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.873093,
+    53.323607,
+    6.876095,
+    53.325401
+   ],
+   "cell": [
+    2289,
+    21071
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0072",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.706445,
+   "lat": 53.141181,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.704944,
+    53.140281,
+    6.707946,
+    53.142082
+   ],
+   "cell": [
+    2233,
+    20969
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0073",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.949661,
+   "lat": 53.198779,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.948159,
+    53.197879,
+    6.951162,
+    53.199678
+   ],
+   "cell": [
+    2314,
+    21001
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0074",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.376152,
+   "lat": 53.385437,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.374651,
+    53.384542,
+    6.377653,
+    53.386333
+   ],
+   "cell": [
+    2123,
+    21105
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 3
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0075",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.532291,
+   "lat": 53.236535,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.530789,
+    53.235637,
+    6.533792,
+    53.237434
+   ],
+   "cell": [
+    2175,
+    21022
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 10
+   },
+   "osm_objects": 15,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0076",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.472237,
+   "lat": 53.254503,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.470736,
+    53.253605,
+    6.473739,
+    53.255401
+   ],
+   "cell": [
+    2155,
+    21032
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 3
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0077",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.051751,
+   "lat": 53.137579,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.05025,
+    53.136678,
+    7.053252,
+    53.138479
+   ],
+   "cell": [
+    2348,
+    20967
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 21,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0078",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.526285,
+   "lat": 53.225751,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.524784,
+    53.224852,
+    6.527787,
+    53.22665
+   ],
+   "cell": [
+    2173,
+    21016
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 16
+   },
+   "osm_objects": 88,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0079",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.024727,
+   "lat": 52.873786,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.023226,
+    52.87288,
+    7.026228,
+    52.874692
+   ],
+   "cell": [
+    2339,
+    20821
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 2
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0080",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.946658,
+   "lat": 53.319123,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.945157,
+    53.318227,
+    6.948159,
+    53.32002
+   ],
+   "cell": [
+    2313,
+    21068
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 10
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0081",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.595346,
+   "lat": 53.304772,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.593845,
+    53.303875,
+    6.596848,
+    53.305669
+   ],
+   "cell": [
+    2196,
+    21060
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 6
+   },
+   "osm_objects": 107,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0082",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.024727,
+   "lat": 52.924501,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.023226,
+    52.923596,
+    7.026228,
+    52.925406
+   ],
+   "cell": [
+    2339,
+    20849
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0083",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.616365,
+   "lat": 53.216762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.614864,
+    53.215863,
+    6.617866,
+    53.217661
+   ],
+   "cell": [
+    2203,
+    21011
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 15
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0084",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.874594,
+   "lat": 53.094326,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.873093,
+    53.093425,
+    6.876095,
+    53.095228
+   ],
+   "cell": [
+    2289,
+    20943
+   ],
+   "seed": "dam",
+   "cats": {
+    "solar panel": 13,
+    "dam": 1
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0085",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.021724,
+   "lat": 53.112353,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.020223,
+    53.111452,
+    7.023226,
+    53.113255
+   ],
+   "cell": [
+    2338,
+    20953
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0086",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.730466,
+   "lat": 53.16819,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.728965,
+    53.16729,
+    6.731968,
+    53.16909
+   ],
+   "cell": [
+    2241,
+    20984
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0087",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.604354,
+   "lat": 53.148385,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.602853,
+    53.147485,
+    6.605856,
+    53.149286
+   ],
+   "cell": [
+    2199,
+    20973
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0088",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.415187,
+   "lat": 53.367525,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.413685,
+    53.366629,
+    6.416688,
+    53.368421
+   ],
+   "cell": [
+    2136,
+    21095
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 5,
+    "wastewater plant": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0089",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.89261,
+   "lat": 53.096129,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.891109,
+    53.095228,
+    6.894111,
+    53.097031
+   ],
+   "cell": [
+    2295,
+    20944
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 2,
+    "overpass": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0090",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.171857,
+   "lat": 53.141181,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.170356,
+    53.140281,
+    7.173359,
+    53.142082
+   ],
+   "cell": [
+    2388,
+    20969
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0091",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.853575,
+   "lat": 53.44986,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.852074,
+    53.448966,
+    6.855077,
+    53.450754
+   ],
+   "cell": [
+    2282,
+    21141
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0092",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.673416,
+   "lat": 53.410502,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.671914,
+    53.409607,
+    6.674917,
+    53.411397
+   ],
+   "cell": [
+    2222,
+    21119
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1
+   },
+   "osm_objects": 75,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0093",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.694434,
+   "lat": 53.412292,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.692933,
+    53.411397,
+    6.695936,
+    53.413187
+   ],
+   "cell": [
+    2229,
+    21120
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "tennis court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0094",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.559314,
+   "lat": 53.232941,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.557813,
+    53.232042,
+    6.560816,
+    53.233839
+   ],
+   "cell": [
+    2184,
+    21020
+   ],
+   "seed": "construction site",
+   "cats": {
+    "bridge": 3,
+    "construction site": 2
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0095",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.580333,
+   "lat": 53.232941,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.578832,
+    53.232042,
+    6.581834,
+    53.233839
+   ],
+   "cell": [
+    2191,
+    21020
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 171,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0096",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.595346,
+   "lat": 53.214964,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.593845,
+    53.214065,
+    6.596848,
+    53.215863
+   ],
+   "cell": [
+    2196,
+    21010
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0097",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.697437,
+   "lat": 53.272463,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.695936,
+    53.271565,
+    6.698938,
+    53.273361
+   ],
+   "cell": [
+    2230,
+    21042
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 46,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0098",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.808535,
+   "lat": 53.16819,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.807034,
+    53.16729,
+    6.810037,
+    53.16909
+   ],
+   "cell": [
+    2267,
+    20984
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "bridge": 2,
+    "greenhouse": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0099",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.259048,
+   "lat": 53.142982,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.257547,
+    53.142082,
+    6.26055,
+    53.143883
+   ],
+   "cell": [
+    2084,
+    20970
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 4,
+    "vehicle": 3,
+    "soccer field": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0100",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.850573,
+   "lat": 53.365733,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.849071,
+    53.364837,
+    6.852074,
+    53.366629
+   ],
+   "cell": [
+    2281,
+    21094
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0101",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.514275,
+   "lat": 53.227549,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.512773,
+    53.22665,
+    6.515776,
+    53.228447
+   ],
+   "cell": [
+    2169,
+    21017
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 26
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0102",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.643389,
+   "lat": 53.227549,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.641888,
+    53.22665,
+    6.64489,
+    53.228447
+   ],
+   "cell": [
+    2212,
+    21017
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 15
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0103",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.490253,
+   "lat": 53.214964,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.488752,
+    53.214065,
+    6.491755,
+    53.215863
+   ],
+   "cell": [
+    2161,
+    21010
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 2,
+    "bridge": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0104",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.562317,
+   "lat": 53.240129,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.560816,
+    53.239231,
+    6.563818,
+    53.241028
+   ],
+   "cell": [
+    2185,
+    21024
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 9
+   },
+   "osm_objects": 24,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0105",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.195879,
+   "lat": 53.177189,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.194377,
+    53.176289,
+    7.19738,
+    53.178089
+   ],
+   "cell": [
+    2396,
+    20989
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 6
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0106",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.457224,
+   "lat": 53.360358,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.455723,
+    53.359462,
+    6.458725,
+    53.361254
+   ],
+   "cell": [
+    2150,
+    21091
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "tennis court": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0107",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.607357,
+   "lat": 53.213166,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.605856,
+    53.212267,
+    6.608858,
+    53.214065
+   ],
+   "cell": [
+    2200,
+    21009
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 14
+   },
+   "osm_objects": 49,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0108",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.973682,
+   "lat": 53.304772,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.97218,
+    53.303875,
+    6.975183,
+    53.305669
+   ],
+   "cell": [
+    2322,
+    21060
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0109",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.916631,
+   "lat": 53.31733,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.91513,
+    53.316433,
+    6.918133,
+    53.318227
+   ],
+   "cell": [
+    2303,
+    21067
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0110",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.715453,
+   "lat": 53.187985,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.713952,
+    53.187086,
+    6.716954,
+    53.188885
+   ],
+   "cell": [
+    2236,
+    20995
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 2,
+    "service area": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0111",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.126818,
+   "lat": 53.061858,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.125316,
+    53.060956,
+    7.128319,
+    53.06276
+   ],
+   "cell": [
+    2373,
+    20925
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0112",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.562317,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.560816,
+    53.196081,
+    6.563818,
+    53.197879
+   ],
+   "cell": [
+    2185,
+    21000
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 4,
+    "overpass": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0113",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.036738,
+   "lat": 53.238332,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.035236,
+    53.237434,
+    7.038239,
+    53.239231
+   ],
+   "cell": [
+    2343,
+    21023
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0114",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.862583,
+   "lat": 53.442707,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.861082,
+    53.441813,
+    6.864085,
+    53.443601
+   ],
+   "cell": [
+    2285,
+    21137
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0115",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.886605,
+   "lat": 53.105143,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.885103,
+    53.104242,
+    6.888106,
+    53.106045
+   ],
+   "cell": [
+    2293,
+    20949
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0116",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.060759,
+   "lat": 52.884658,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.059258,
+    52.883752,
+    7.06226,
+    52.885564
+   ],
+   "cell": [
+    2351,
+    20827
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0117",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.664408,
+   "lat": 53.406922,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.662906,
+    53.406027,
+    6.665909,
+    53.407817
+   ],
+   "cell": [
+    2219,
+    21117
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2
+   },
+   "osm_objects": 101,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0118",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.874594,
+   "lat": 53.114156,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.873093,
+    53.113255,
+    6.876095,
+    53.115057
+   ],
+   "cell": [
+    2289,
+    20954
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 226,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0119",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.57733,
+   "lat": 53.216762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.575829,
+    53.215863,
+    6.578832,
+    53.217661
+   ],
+   "cell": [
+    2190,
+    21011
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 141,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0120",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.11781,
+   "lat": 53.204175,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.116308,
+    53.203275,
+    7.119311,
+    53.205074
+   ],
+   "cell": [
+    2370,
+    21004
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0121",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.838562,
+   "lat": 53.159189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.837061,
+    53.158289,
+    6.840063,
+    53.160089
+   ],
+   "cell": [
+    2277,
+    20979
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2,
+    "storage tank": 2
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0122",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.042743,
+   "lat": 53.155588,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.041242,
+    53.154688,
+    7.044244,
+    53.156488
+   ],
+   "cell": [
+    2345,
+    20977
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0123",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.547304,
+   "lat": 53.272463,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.545803,
+    53.271565,
+    6.548805,
+    53.273361
+   ],
+   "cell": [
+    2180,
+    21042
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0124",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.964674,
+   "lat": 52.973349,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.963172,
+    52.972445,
+    6.966175,
+    52.974253
+   ],
+   "cell": [
+    2319,
+    20876
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 26
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0125",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.271059,
+   "lat": 53.153787,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.269558,
+    53.152887,
+    6.27256,
+    53.154688
+   ],
+   "cell": [
+    2088,
+    20976
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0126",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.859581,
+   "lat": 53.424818,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.858079,
+    53.423924,
+    6.861082,
+    53.425713
+   ],
+   "cell": [
+    2284,
+    21127
+   ],
+   "seed": "substation",
+   "cats": {
+    "vehicle": 2,
+    "wind turbine": 1,
+    "roundabout": 1,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0127",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.898615,
+   "lat": 53.119562,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.897114,
+    53.118661,
+    6.900117,
+    53.120463
+   ],
+   "cell": [
+    2297,
+    20957
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 8
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0128",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.754488,
+   "lat": 53.16999,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.752986,
+    53.16909,
+    6.755989,
+    53.17089
+   ],
+   "cell": [
+    2249,
+    20985
+   ],
+   "seed": "bridge",
+   "cats": {
+    "roundabout": 7,
+    "bridge": 4
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0129",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.592344,
+   "lat": 53.186186,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.590842,
+    53.185286,
+    6.593845,
+    53.187086
+   ],
+   "cell": [
+    2195,
+    20994
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0130",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.958669,
+   "lat": 52.987812,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.957167,
+    52.986908,
+    6.96017,
+    52.988716
+   ],
+   "cell": [
+    2317,
+    20884
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 13
+   },
+   "osm_objects": 64,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0131",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.688429,
+   "lat": 53.175389,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.686928,
+    53.174489,
+    6.68993,
+    53.176289
+   ],
+   "cell": [
+    2227,
+    20988
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0132",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.216897,
+   "lat": 53.178988,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.215396,
+    53.178089,
+    7.218399,
+    53.179888
+   ],
+   "cell": [
+    2403,
+    20990
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 2,
+    "service area": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0133",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.099794,
+   "lat": 52.879222,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.098292,
+    52.878316,
+    7.101295,
+    52.880128
+   ],
+   "cell": [
+    2364,
+    20824
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0134",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.9947,
+   "lat": 53.16999,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.993199,
+    53.16909,
+    6.996202,
+    53.17089
+   ],
+   "cell": [
+    2329,
+    20985
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 2,
+    "chimney": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0135",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.511272,
+   "lat": 53.213166,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.509771,
+    53.212267,
+    6.512773,
+    53.214065
+   ],
+   "cell": [
+    2168,
+    21009
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0136",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.688429,
+   "lat": 53.326298,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.686928,
+    53.325401,
+    6.68993,
+    53.327194
+   ],
+   "cell": [
+    2227,
+    21072
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0137",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.541299,
+   "lat": 53.385437,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.539797,
+    53.384542,
+    6.5428,
+    53.386333
+   ],
+   "cell": [
+    2178,
+    21105
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2,
+    "tennis court": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0138",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.307091,
+   "lat": 53.263484,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.30559,
+    53.262586,
+    6.308592,
+    53.264382
+   ],
+   "cell": [
+    2100,
+    21037
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 4,
+    "construction site": 1
+   },
+   "osm_objects": 108,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0139",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.445213,
+   "lat": 53.310154,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.443712,
+    53.309257,
+    6.446715,
+    53.311051
+   ],
+   "cell": [
+    2146,
+    21063
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 148,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0140",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.207889,
+   "lat": 53.232941,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.206388,
+    53.232042,
+    7.209391,
+    53.233839
+   ],
+   "cell": [
+    2400,
+    21020
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0141",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.652397,
+   "lat": 53.324504,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.650896,
+    53.323607,
+    6.653898,
+    53.325401
+   ],
+   "cell": [
+    2215,
+    21071
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0142",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.685426,
+   "lat": 53.383646,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.683925,
+    53.382751,
+    6.686928,
+    53.384542
+   ],
+   "cell": [
+    2226,
+    21104
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0143",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.367144,
+   "lat": 53.157388,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.365643,
+    53.156488,
+    6.368645,
+    53.158289
+   ],
+   "cell": [
+    2120,
+    20978
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 110,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0144",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.346126,
+   "lat": 53.301183,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.344624,
+    53.300286,
+    6.347627,
+    53.30208
+   ],
+   "cell": [
+    2113,
+    21058
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0145",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.844567,
+   "lat": 53.272463,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.843066,
+    53.271565,
+    6.846069,
+    53.273361
+   ],
+   "cell": [
+    2279,
+    21042
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 19,
+    "vehicle": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0146",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.568322,
+   "lat": 53.229346,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.566821,
+    53.228447,
+    6.569824,
+    53.230245
+   ],
+   "cell": [
+    2187,
+    21018
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "soccer field": 1
+   },
+   "osm_objects": 228,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0147",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.694434,
+   "lat": 53.150186,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.692933,
+    53.149286,
+    6.695936,
+    53.151086
+   ],
+   "cell": [
+    2229,
+    20974
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 2
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0148",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.868589,
+   "lat": 53.159189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.867087,
+    53.158289,
+    6.87009,
+    53.160089
+   ],
+   "cell": [
+    2287,
+    20979
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 8
+   },
+   "osm_objects": 27,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0149",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.448216,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.446715,
+    53.196081,
+    6.449717,
+    53.197879
+   ],
+   "cell": [
+    2147,
+    21000
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0150",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.38516,
+   "lat": 53.358566,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.383659,
+    53.35767,
+    6.386661,
+    53.359462
+   ],
+   "cell": [
+    2126,
+    21090
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0151",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.604354,
+   "lat": 53.299389,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.602853,
+    53.298491,
+    6.605856,
+    53.300286
+   ],
+   "cell": [
+    2199,
+    21057
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 10
+   },
+   "osm_objects": 89,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0152",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.201998,
+   "lat": 53.405132,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.200496,
+    53.404237,
+    6.203499,
+    53.406027
+   ],
+   "cell": [
+    2065,
+    21116
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0153",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.955666,
+   "lat": 53.088917,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.954165,
+    53.088015,
+    6.957167,
+    53.089818
+   ],
+   "cell": [
+    2316,
+    20940
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0154",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.955666,
+   "lat": 53.011304,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.954165,
+    53.010401,
+    6.957167,
+    53.012207
+   ],
+   "cell": [
+    2316,
+    20897
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 4,
+    "wastewater plant": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0155",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.754488,
+   "lat": 53.115958,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.752986,
+    53.115057,
+    6.755989,
+    53.116859
+   ],
+   "cell": [
+    2249,
+    20955
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0156",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.634381,
+   "lat": 53.347812,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.63288,
+    53.346916,
+    6.635882,
+    53.348709
+   ],
+   "cell": [
+    2209,
+    21084
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0157",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.310094,
+   "lat": 53.256299,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.308592,
+    53.255401,
+    6.311595,
+    53.257197
+   ],
+   "cell": [
+    2101,
+    21033
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0158",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.262051,
+   "lat": 53.205973,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.26055,
+    53.205074,
+    6.263552,
+    53.206872
+   ],
+   "cell": [
+    2085,
+    21005
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0159",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.03974,
+   "lat": 53.142982,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.038239,
+    53.142082,
+    7.041242,
+    53.143883
+   ],
+   "cell": [
+    2344,
+    20970
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 3,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0160",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.02773,
+   "lat": 52.884658,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.026228,
+    52.883752,
+    7.029231,
+    52.885564
+   ],
+   "cell": [
+    2340,
+    20827
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0161",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.496259,
+   "lat": 53.304772,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.494757,
+    53.303875,
+    6.49776,
+    53.305669
+   ],
+   "cell": [
+    2163,
+    21060
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0162",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.223016,
+   "lat": 53.16459,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.221515,
+    53.163689,
+    6.224518,
+    53.16549
+   ],
+   "cell": [
+    2072,
+    20982
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0163",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.373149,
+   "lat": 53.378273,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.371648,
+    53.377378,
+    6.374651,
+    53.379169
+   ],
+   "cell": [
+    2122,
+    21101
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0164",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.766498,
+   "lat": 53.155588,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.764997,
+    53.154688,
+    6.767999,
+    53.156488
+   ],
+   "cell": [
+    2253,
+    20977
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0165",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.71245,
+   "lat": 53.329884,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.710949,
+    53.328987,
+    6.713952,
+    53.330781
+   ],
+   "cell": [
+    2235,
+    21074
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0166",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.93765,
+   "lat": 53.005884,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.936149,
+    53.00498,
+    6.939151,
+    53.006787
+   ],
+   "cell": [
+    2310,
+    20894
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 17,
+    "storage tank": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0167",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.514275,
+   "lat": 53.222156,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.512773,
+    53.221257,
+    6.515776,
+    53.223055
+   ],
+   "cell": [
+    2169,
+    21014
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0168",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.871591,
+   "lat": 53.410502,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.87009,
+    53.409607,
+    6.873093,
+    53.411397
+   ],
+   "cell": [
+    2288,
+    21119
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0169",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.640386,
+   "lat": 53.234738,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.638885,
+    53.233839,
+    6.641888,
+    53.235637
+   ],
+   "cell": [
+    2211,
+    21021
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 6
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0170",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.754488,
+   "lat": 53.160989,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.752986,
+    53.160089,
+    6.755989,
+    53.161889
+   ],
+   "cell": [
+    2249,
+    20980
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 4
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0171",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.955666,
+   "lat": 52.978773,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.954165,
+    52.977869,
+    6.957167,
+    52.979677
+   ],
+   "cell": [
+    2316,
+    20879
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0172",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.964674,
+   "lat": 52.998656,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.963172,
+    52.997752,
+    6.966175,
+    52.99956
+   ],
+   "cell": [
+    2319,
+    20890
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 10
+   },
+   "osm_objects": 182,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0173",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.388163,
+   "lat": 53.178988,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.386661,
+    53.178089,
+    6.389664,
+    53.179888
+   ],
+   "cell": [
+    2127,
+    20990
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0174",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.673416,
+   "lat": 53.247317,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.671914,
+    53.246418,
+    6.674917,
+    53.248215
+   ],
+   "cell": [
+    2222,
+    21028
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0175",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.649394,
+   "lat": 53.220358,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.647893,
+    53.219459,
+    6.650896,
+    53.221257
+   ],
+   "cell": [
+    2214,
+    21013
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 2,
+    "substation": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0176",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.030732,
+   "lat": 53.141181,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.029231,
+    53.140281,
+    7.032234,
+    53.142082
+   ],
+   "cell": [
+    2341,
+    20969
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 83,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0177",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.397171,
+   "lat": 53.16819,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.395669,
+    53.16729,
+    6.398672,
+    53.16909
+   ],
+   "cell": [
+    2130,
+    20984
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0178",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.970679,
+   "lat": 53.16999,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.969178,
+    53.16909,
+    6.97218,
+    53.17089
+   ],
+   "cell": [
+    2321,
+    20985
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2,
+    "tennis court": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 78,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0179",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.409181,
+   "lat": 53.243723,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.40768,
+    53.242825,
+    6.410683,
+    53.244622
+   ],
+   "cell": [
+    2134,
+    21026
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 57,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0180",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.721458,
+   "lat": 53.16819,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.719957,
+    53.16729,
+    6.72296,
+    53.16909
+   ],
+   "cell": [
+    2238,
+    20984
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 3,
+    "soccer field": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 104,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0181",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.183868,
+   "lat": 53.009497,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.182367,
+    53.008594,
+    7.185369,
+    53.010401
+   ],
+   "cell": [
+    2392,
+    20896
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0182",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.289075,
+   "lat": 53.360358,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.287574,
+    53.359462,
+    6.290576,
+    53.361254
+   ],
+   "cell": [
+    2094,
+    21091
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 53,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0183",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.787517,
+   "lat": 53.177189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.786015,
+    53.176289,
+    6.789018,
+    53.178089
+   ],
+   "cell": [
+    2260,
+    20989
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0184",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.538296,
+   "lat": 53.295799,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.536795,
+    53.294902,
+    6.539797,
+    53.296697
+   ],
+   "cell": [
+    2177,
+    21055
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3,
+    "vehicle": 3,
+    "soccer field": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0185",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.397171,
+   "lat": 53.229346,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.395669,
+    53.228447,
+    6.398672,
+    53.230245
+   ],
+   "cell": [
+    2130,
+    21018
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0186",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.997703,
+   "lat": 53.058249,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.996202,
+    53.057347,
+    6.999204,
+    53.059151
+   ],
+   "cell": [
+    2330,
+    20923
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 20
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0187",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.379155,
+   "lat": 53.184387,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.377653,
+    53.183487,
+    6.380656,
+    53.185286
+   ],
+   "cell": [
+    2124,
+    20993
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 9,
+    "bridge": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0188",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.808535,
+   "lat": 53.444495,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.807034,
+    53.443601,
+    6.810037,
+    53.445389
+   ],
+   "cell": [
+    2267,
+    21138
+   ],
+   "seed": "substation",
+   "cats": {
+    "vehicle": 3,
+    "substation": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0189",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.964674,
+   "lat": 53.31733,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.963172,
+    53.316433,
+    6.966175,
+    53.318227
+   ],
+   "cell": [
+    2319,
+    21067
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 5
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0190",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.583336,
+   "lat": 53.205973,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.581834,
+    53.205074,
+    6.584837,
+    53.206872
+   ],
+   "cell": [
+    2192,
+    21005
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 4
+   },
+   "osm_objects": 30,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0191",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.171857,
+   "lat": 53.097932,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.170356,
+    53.097031,
+    7.173359,
+    53.098834
+   ],
+   "cell": [
+    2388,
+    20945
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0192",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.586338,
+   "lat": 53.249113,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.584837,
+    53.248215,
+    6.58784,
+    53.250012
+   ],
+   "cell": [
+    2193,
+    21029
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 8,
+    "soccer field": 1
+   },
+   "osm_objects": 211,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0193",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.736472,
+   "lat": 53.408712,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.73497,
+    53.407817,
+    6.737973,
+    53.409607
+   ],
+   "cell": [
+    2243,
+    21118
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "storage tank": 2,
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0194",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.985692,
+   "lat": 53.029366,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.984191,
+    53.028463,
+    6.987194,
+    53.030269
+   ],
+   "cell": [
+    2326,
+    20907
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0195",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.538296,
+   "lat": 53.211368,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.536795,
+    53.210469,
+    6.539797,
+    53.212267
+   ],
+   "cell": [
+    2177,
+    21008
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1,
+    "construction site": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0196",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.201884,
+   "lat": 53.184387,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.200383,
+    53.183487,
+    7.203385,
+    53.185286
+   ],
+   "cell": [
+    2398,
+    20993
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0197",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.373149,
+   "lat": 53.36215,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.371648,
+    53.361254,
+    6.374651,
+    53.363046
+   ],
+   "cell": [
+    2122,
+    21092
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "roundabout": 6,
+    "swimming pool": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0198",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.568322,
+   "lat": 53.211368,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.566821,
+    53.210469,
+    6.569824,
+    53.212267
+   ],
+   "cell": [
+    2187,
+    21008
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0199",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.862583,
+   "lat": 53.132175,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.861082,
+    53.131274,
+    6.864085,
+    53.133075
+   ],
+   "cell": [
+    2285,
+    20964
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 78,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0200",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.331112,
+   "lat": 53.356774,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.329611,
+    53.355878,
+    6.332614,
+    53.35767
+   ],
+   "cell": [
+    2108,
+    21089
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0201",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.424195,
+   "lat": 53.211368,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.422693,
+    53.210469,
+    6.425696,
+    53.212267
+   ],
+   "cell": [
+    2139,
+    21008
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "wind turbine": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0202",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.778509,
+   "lat": 53.115958,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.777007,
+    53.115057,
+    6.78001,
+    53.116859
+   ],
+   "cell": [
+    2257,
+    20955
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0203",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.724461,
+   "lat": 53.160989,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.72296,
+    53.160089,
+    6.725962,
+    53.161889
+   ],
+   "cell": [
+    2239,
+    20980
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3,
+    "solar panel": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0204",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.370147,
+   "lat": 53.223953,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.368645,
+    53.223055,
+    6.371648,
+    53.224852
+   ],
+   "cell": [
+    2121,
+    21015
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0205",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.631378,
+   "lat": 53.132175,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.629877,
+    53.131274,
+    6.63288,
+    53.133075
+   ],
+   "cell": [
+    2208,
+    20964
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 13,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0206",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.604354,
+   "lat": 53.234738,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.602853,
+    53.233839,
+    6.605856,
+    53.235637
+   ],
+   "cell": [
+    2199,
+    21021
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 6,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0207",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.526285,
+   "lat": 53.324504,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.524784,
+    53.323607,
+    6.527787,
+    53.325401
+   ],
+   "cell": [
+    2173,
+    21071
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 1,
+    "vehicle": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 209,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0208",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.62237,
+   "lat": 53.198779,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.620869,
+    53.197879,
+    6.623872,
+    53.199678
+   ],
+   "cell": [
+    2205,
+    21001
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 5
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0209",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.192876,
+   "lat": 53.007691,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.191375,
+    53.006787,
+    7.194377,
+    53.008594
+   ],
+   "cell": [
+    2395,
+    20895
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 2,
+    "vehicle": 1,
+    "windmill": 1,
+    "substation": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0210",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.628376,
+   "lat": 53.142982,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.626874,
+    53.142082,
+    6.629877,
+    53.143883
+   ],
+   "cell": [
+    2207,
+    20970
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "vehicle": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0211",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.012716,
+   "lat": 53.108749,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.011215,
+    53.107847,
+    7.014218,
+    53.10965
+   ],
+   "cell": [
+    2335,
+    20951
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 9
+   },
+   "osm_objects": 288,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0212",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.006711,
+   "lat": 53.16459,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.00521,
+    53.163689,
+    7.008212,
+    53.16549
+   ],
+   "cell": [
+    2333,
+    20982
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0213",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.991698,
+   "lat": 53.205973,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.990196,
+    53.205074,
+    6.993199,
+    53.206872
+   ],
+   "cell": [
+    2328,
+    21005
+   ],
+   "seed": "silo",
+   "cats": {
+    "storage tank": 1,
+    "silo": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0214",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.835559,
+   "lat": 53.319123,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.834058,
+    53.318227,
+    6.837061,
+    53.32002
+   ],
+   "cell": [
+    2276,
+    21068
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0215",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.52028,
+   "lat": 53.329884,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.518779,
+    53.328987,
+    6.521781,
+    53.330781
+   ],
+   "cell": [
+    2171,
+    21074
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0216",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.352131,
+   "lat": 53.313742,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.35063,
+    53.312845,
+    6.353632,
+    53.314639
+   ],
+   "cell": [
+    2115,
+    21065
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2,
+    "harbor": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0217",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.652397,
+   "lat": 53.232941,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.650896,
+    53.232042,
+    6.653898,
+    53.233839
+   ],
+   "cell": [
+    2215,
+    21020
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0218",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.214008,
+   "lat": 53.389019,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.212507,
+    53.388124,
+    6.21551,
+    53.389914
+   ],
+   "cell": [
+    2069,
+    21107
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "swimming pool": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0219",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.036738,
+   "lat": 53.16819,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.035236,
+    53.16729,
+    7.038239,
+    53.16909
+   ],
+   "cell": [
+    2343,
+    20984
+   ],
+   "seed": "harbor",
+   "cats": {
+    "bridge": 1,
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0220",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.727464,
+   "lat": 53.299389,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.725962,
+    53.298491,
+    6.728965,
+    53.300286
+   ],
+   "cell": [
+    2240,
+    21057
+   ],
+   "seed": "windmill",
+   "cats": {
+    "roundabout": 4,
+    "vehicle": 2,
+    "windmill": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0221",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.865586,
+   "lat": 53.193382,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.864085,
+    53.192483,
+    6.867087,
+    53.194282
+   ],
+   "cell": [
+    2286,
+    20998
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 2
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0222",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.811538,
+   "lat": 53.231143,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.810037,
+    53.230245,
+    6.813039,
+    53.232042
+   ],
+   "cell": [
+    2268,
+    21019
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0223",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.997703,
+   "lat": 53.25091,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.996202,
+    53.250012,
+    6.999204,
+    53.251808
+   ],
+   "cell": [
+    2330,
+    21030
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0224",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.529288,
+   "lat": 53.249113,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.527787,
+    53.248215,
+    6.530789,
+    53.250012
+   ],
+   "cell": [
+    2174,
+    21029
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 12,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0225",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.586338,
+   "lat": 53.241926,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.584837,
+    53.241028,
+    6.58784,
+    53.242825
+   ],
+   "cell": [
+    2193,
+    21025
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 7,
+    "bridge": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0226",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.535293,
+   "lat": 53.241926,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.533792,
+    53.241028,
+    6.536795,
+    53.242825
+   ],
+   "cell": [
+    2176,
+    21025
+   ],
+   "seed": "substation",
+   "cats": {
+    "solar panel": 2,
+    "vehicle": 2,
+    "swimming pool": 1,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0227",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.93765,
+   "lat": 53.322711,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.936149,
+    53.321814,
+    6.939151,
+    53.323607
+   ],
+   "cell": [
+    2310,
+    21070
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 5
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0228",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.247038,
+   "lat": 53.241926,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.245536,
+    53.241028,
+    6.248539,
+    53.242825
+   ],
+   "cell": [
+    2080,
+    21025
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0229",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.081778,
+   "lat": 53.08531,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.080276,
+    53.084408,
+    7.083279,
+    53.086212
+   ],
+   "cell": [
+    2358,
+    20938
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0230",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.583336,
+   "lat": 53.211368,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.581834,
+    53.210469,
+    6.584837,
+    53.212267
+   ],
+   "cell": [
+    2192,
+    21008
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 8
+   },
+   "osm_objects": 67,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0231",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.343123,
+   "lat": 53.351397,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.341622,
+    53.350501,
+    6.344624,
+    53.352293
+   ],
+   "cell": [
+    2112,
+    21086
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0232",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.568322,
+   "lat": 53.36215,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.566821,
+    53.361254,
+    6.569824,
+    53.363046
+   ],
+   "cell": [
+    2187,
+    21092
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0233",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.592344,
+   "lat": 53.222156,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.590842,
+    53.221257,
+    6.593845,
+    53.223055
+   ],
+   "cell": [
+    2195,
+    21014
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0234",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.739474,
+   "lat": 53.160989,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.737973,
+    53.160089,
+    6.740976,
+    53.161889
+   ],
+   "cell": [
+    2244,
+    20980
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 2,
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0235",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.511272,
+   "lat": 53.329884,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.509771,
+    53.328987,
+    6.512773,
+    53.330781
+   ],
+   "cell": [
+    2168,
+    21074
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0236",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.319102,
+   "lat": 53.263484,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.3176,
+    53.262586,
+    6.320603,
+    53.264382
+   ],
+   "cell": [
+    2104,
+    21037
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0237",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.535293,
+   "lat": 53.223953,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.533792,
+    53.223055,
+    6.536795,
+    53.224852
+   ],
+   "cell": [
+    2176,
+    21015
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 1,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 66,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0238",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.805533,
+   "lat": 53.216762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.804031,
+    53.215863,
+    6.807034,
+    53.217661
+   ],
+   "cell": [
+    2266,
+    21011
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "substation": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0239",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.460227,
+   "lat": 53.399762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.458725,
+    53.398867,
+    6.461728,
+    53.400657
+   ],
+   "cell": [
+    2151,
+    21113
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0240",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.52028,
+   "lat": 53.337056,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.518779,
+    53.33616,
+    6.521781,
+    53.337953
+   ],
+   "cell": [
+    2171,
+    21078
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "vehicle": 2,
+    "greenhouse": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0241",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.841565,
+   "lat": 53.385437,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.840063,
+    53.384542,
+    6.843066,
+    53.386333
+   ],
+   "cell": [
+    2278,
+    21105
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3,
+    "soccer field": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0242",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.74548,
+   "lat": 53.276054,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.743978,
+    53.275156,
+    6.746981,
+    53.276952
+   ],
+   "cell": [
+    2246,
+    21044
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0243",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.907623,
+   "lat": 53.016723,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.906122,
+    53.01582,
+    6.909125,
+    53.017626
+   ],
+   "cell": [
+    2300,
+    20900
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 14
+   },
+   "osm_objects": 44,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0244",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.889607,
+   "lat": 53.322711,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.888106,
+    53.321814,
+    6.891109,
+    53.323607
+   ],
+   "cell": [
+    2294,
+    21070
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 8
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0245",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.048748,
+   "lat": 52.913639,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.047247,
+    52.912733,
+    7.05025,
+    52.914544
+   ],
+   "cell": [
+    2347,
+    20843
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0246",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.895613,
+   "lat": 53.112353,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.894111,
+    53.111452,
+    6.897114,
+    53.113255
+   ],
+   "cell": [
+    2296,
+    20953
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 4
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0247",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.625373,
+   "lat": 53.20957,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.623872,
+    53.208671,
+    6.626874,
+    53.210469
+   ],
+   "cell": [
+    2206,
+    21007
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 3
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0248",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.32811,
+   "lat": 53.186186,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.326608,
+    53.185286,
+    6.329611,
+    53.187086
+   ],
+   "cell": [
+    2107,
+    20994
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0249",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.80253,
+   "lat": 53.20957,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.801029,
+    53.208671,
+    6.804031,
+    53.210469
+   ],
+   "cell": [
+    2265,
+    21007
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 8
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0250",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.71245,
+   "lat": 53.16639,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.710949,
+    53.16549,
+    6.713952,
+    53.16729
+   ],
+   "cell": [
+    2235,
+    20983
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0251",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.07277,
+   "lat": 53.258095,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.071268,
+    53.257197,
+    7.074271,
+    53.258993
+   ],
+   "cell": [
+    2355,
+    21034
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0252",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.090786,
+   "lat": 52.868348,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.089284,
+    52.867442,
+    7.092287,
+    52.869255
+   ],
+   "cell": [
+    2361,
+    20818
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0253",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.75749,
+   "lat": 53.42124,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.755989,
+    53.420345,
+    6.758991,
+    53.422134
+   ],
+   "cell": [
+    2250,
+    21125
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0254",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.928642,
+   "lat": 53.135777,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.927141,
+    53.134877,
+    6.930143,
+    53.136678
+   ],
+   "cell": [
+    2307,
+    20966
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2,
+    "soccer field": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0255",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.388163,
+   "lat": 53.243723,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.386661,
+    53.242825,
+    6.389664,
+    53.244622
+   ],
+   "cell": [
+    2127,
+    21026
+   ],
+   "seed": "construction site",
+   "cats": {
+    "harbor": 1,
+    "construction site": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0256",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.598349,
+   "lat": 53.243723,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.596848,
+    53.242825,
+    6.59985,
+    53.244622
+   ],
+   "cell": [
+    2197,
+    21026
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0257",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.069767,
+   "lat": 53.069075,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.068266,
+    53.068173,
+    7.071268,
+    53.069978
+   ],
+   "cell": [
+    2354,
+    20929
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0258",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.562317,
+   "lat": 53.3926,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.560816,
+    53.391705,
+    6.563818,
+    53.393496
+   ],
+   "cell": [
+    2185,
+    21109
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 2,
+    "windmill": 1
+   },
+   "osm_objects": 81,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0259",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.334115,
+   "lat": 53.272463,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.332614,
+    53.271565,
+    6.335616,
+    53.273361
+   ],
+   "cell": [
+    2109,
+    21042
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0260",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.57733,
+   "lat": 53.238332,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.575829,
+    53.237434,
+    6.578832,
+    53.239231
+   ],
+   "cell": [
+    2190,
+    21023
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 3
+   },
+   "osm_objects": 73,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0261",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.364141,
+   "lat": 53.29221,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.36264,
+    53.291313,
+    6.365643,
+    53.293107
+   ],
+   "cell": [
+    2119,
+    21053
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0262",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.364141,
+   "lat": 53.13938,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.36264,
+    53.138479,
+    6.365643,
+    53.140281
+   ],
+   "cell": [
+    2119,
+    20968
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 14
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0263",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.466232,
+   "lat": 53.353189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.464731,
+    53.352293,
+    6.467733,
+    53.354086
+   ],
+   "cell": [
+    2153,
+    21087
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 8
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0264",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.760493,
+   "lat": 53.205973,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.758991,
+    53.205074,
+    6.761994,
+    53.206872
+   ],
+   "cell": [
+    2251,
+    21005
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0265",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.80253,
+   "lat": 53.44986,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.801029,
+    53.448966,
+    6.804031,
+    53.450754
+   ],
+   "cell": [
+    2265,
+    21141
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 4
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0266",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.204887,
+   "lat": 53.177189,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.203385,
+    53.176289,
+    7.206388,
+    53.178089
+   ],
+   "cell": [
+    2399,
+    20989
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 3
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0267",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.619368,
+   "lat": 53.16459,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.617866,
+    53.163689,
+    6.620869,
+    53.16549
+   ],
+   "cell": [
+    2204,
+    20982
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0268",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.862583,
+   "lat": 53.096129,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.861082,
+    53.095228,
+    6.864085,
+    53.097031
+   ],
+   "cell": [
+    2285,
+    20944
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 8
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0269",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.367144,
+   "lat": 53.151987,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.365643,
+    53.151086,
+    6.368645,
+    53.152887
+   ],
+   "cell": [
+    2120,
+    20975
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0270",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.496259,
+   "lat": 53.205973,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.494757,
+    53.205074,
+    6.49776,
+    53.206872
+   ],
+   "cell": [
+    2163,
+    21005
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0271",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.934647,
+   "lat": 52.996849,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.933146,
+    52.995945,
+    6.936149,
+    52.997752
+   ],
+   "cell": [
+    2309,
+    20889
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0272",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.919634,
+   "lat": 53.009497,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.918133,
+    53.008594,
+    6.921135,
+    53.010401
+   ],
+   "cell": [
+    2304,
+    20896
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0273",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.571325,
+   "lat": 53.195181,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.569824,
+    53.194282,
+    6.572826,
+    53.196081
+   ],
+   "cell": [
+    2188,
+    20999
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 1
+   },
+   "osm_objects": 82,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0274",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.955666,
+   "lat": 52.998656,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.954165,
+    52.997752,
+    6.957167,
+    52.99956
+   ],
+   "cell": [
+    2316,
+    20890
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "roundabout": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0275",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.033735,
+   "lat": 53.302977,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.032234,
+    53.30208,
+    7.035236,
+    53.303875
+   ],
+   "cell": [
+    2342,
+    21059
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0276",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.580333,
+   "lat": 53.340642,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.578832,
+    53.339746,
+    6.581834,
+    53.341538
+   ],
+   "cell": [
+    2191,
+    21080
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0277",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.676418,
+   "lat": 53.385437,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.674917,
+    53.384542,
+    6.67792,
+    53.386333
+   ],
+   "cell": [
+    2223,
+    21105
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0278",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.562317,
+   "lat": 53.160989,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.560816,
+    53.160089,
+    6.563818,
+    53.161889
+   ],
+   "cell": [
+    2185,
+    20980
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0279",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.364141,
+   "lat": 53.261688,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.36264,
+    53.26079,
+    6.365643,
+    53.262586
+   ],
+   "cell": [
+    2119,
+    21036
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0280",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.973682,
+   "lat": 53.28503,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.97218,
+    53.284133,
+    6.975183,
+    53.285928
+   ],
+   "cell": [
+    2322,
+    21049
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 13
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0281",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.907623,
+   "lat": 53.326298,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.906122,
+    53.325401,
+    6.909125,
+    53.327194
+   ],
+   "cell": [
+    2300,
+    21072
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 6,
+    "construction site": 1
+   },
+   "osm_objects": 97,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0282",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.595346,
+   "lat": 53.20957,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.593845,
+    53.208671,
+    6.596848,
+    53.210469
+   ],
+   "cell": [
+    2196,
+    21007
+   ],
+   "seed": "substation",
+   "cats": {
+    "vehicle": 3,
+    "substation": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0283",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.901618,
+   "lat": 53.105143,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.900117,
+    53.104242,
+    6.903119,
+    53.106045
+   ],
+   "cell": [
+    2298,
+    20949
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 4
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0284",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.57733,
+   "lat": 53.247317,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.575829,
+    53.246418,
+    6.578832,
+    53.248215
+   ],
+   "cell": [
+    2190,
+    21028
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 3
+   },
+   "osm_objects": 74,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0285",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.135826,
+   "lat": 53.04381,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.134324,
+    53.042907,
+    7.137327,
+    53.044713
+   ],
+   "cell": [
+    2376,
+    20915
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0286",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.601352,
+   "lat": 53.182587,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.59985,
+    53.181688,
+    6.602853,
+    53.183487
+   ],
+   "cell": [
+    2198,
+    20992
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 8
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0287",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.721458,
+   "lat": 53.414082,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.719957,
+    53.413187,
+    6.72296,
+    53.414977
+   ],
+   "cell": [
+    2238,
+    21121
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0288",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.643389,
+   "lat": 53.342435,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.641888,
+    53.341538,
+    6.64489,
+    53.343331
+   ],
+   "cell": [
+    2212,
+    21081
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 1,
+    "vehicle": 1,
+    "tennis court": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0289",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.376152,
+   "lat": 53.150186,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.374651,
+    53.149286,
+    6.377653,
+    53.151086
+   ],
+   "cell": [
+    2123,
+    20974
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 1
+   },
+   "osm_objects": 71,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0290",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.772503,
+   "lat": 53.369316,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.771002,
+    53.368421,
+    6.774005,
+    53.370212
+   ],
+   "cell": [
+    2255,
+    21096
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0291",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.220014,
+   "lat": 53.399762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.218512,
+    53.398867,
+    6.221515,
+    53.400657
+   ],
+   "cell": [
+    2071,
+    21113
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0292",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.997703,
+   "lat": 53.162789,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.996202,
+    53.161889,
+    6.999204,
+    53.163689
+   ],
+   "cell": [
+    2330,
+    20981
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0293",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.706445,
+   "lat": 53.410502,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.704944,
+    53.409607,
+    6.707946,
+    53.411397
+   ],
+   "cell": [
+    2233,
+    21119
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0294",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.066764,
+   "lat": 52.879222,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.065263,
+    52.878316,
+    7.068266,
+    52.880128
+   ],
+   "cell": [
+    2353,
+    20824
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "vehicle": 5,
+    "tennis court": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0295",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.838562,
+   "lat": 53.301183,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.837061,
+    53.300286,
+    6.840063,
+    53.30208
+   ],
+   "cell": [
+    2277,
+    21058
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0296",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.877597,
+   "lat": 53.099735,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.876095,
+    53.098834,
+    6.879098,
+    53.100637
+   ],
+   "cell": [
+    2290,
+    20946
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 12
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0297",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.189784,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.188885,
+    6.551808,
+    53.190684
+   ],
+   "cell": [
+    2181,
+    20996
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 6,
+    "vehicle": 2
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0298",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.081778,
+   "lat": 52.850219,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.080276,
+    52.849312,
+    7.083279,
+    52.851126
+   ],
+   "cell": [
+    2358,
+    20808
+   ],
+   "seed": "substation",
+   "cats": {
+    "bridge": 2,
+    "substation": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0299",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.832557,
+   "lat": 53.121364,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.831055,
+    53.120463,
+    6.834058,
+    53.122265
+   ],
+   "cell": [
+    2275,
+    20958
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0300",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.228908,
+   "lat": 53.180788,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.227407,
+    53.179888,
+    7.230409,
+    53.181688
+   ],
+   "cell": [
+    2407,
+    20991
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0301",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.463229,
+   "lat": 53.306566,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.461728,
+    53.305669,
+    6.464731,
+    53.307463
+   ],
+   "cell": [
+    2152,
+    21061
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0302",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.012716,
+   "lat": 52.931741,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.011215,
+    52.930836,
+    7.014218,
+    52.932646
+   ],
+   "cell": [
+    2335,
+    20853
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 6
+   },
+   "osm_objects": 55,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0303",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.61036,
+   "lat": 53.401552,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.608858,
+    53.400657,
+    6.611861,
+    53.402447
+   ],
+   "cell": [
+    2201,
+    21114
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1
+   },
+   "osm_objects": 69,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0304",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.631378,
+   "lat": 53.150186,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.629877,
+    53.149286,
+    6.63288,
+    53.151086
+   ],
+   "cell": [
+    2208,
+    20974
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "solar panel": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0305",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.379155,
+   "lat": 53.16639,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.377653,
+    53.16549,
+    6.380656,
+    53.16729
+   ],
+   "cell": [
+    2124,
+    20983
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0306",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.751485,
+   "lat": 53.153787,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.749984,
+    53.152887,
+    6.752986,
+    53.154688
+   ],
+   "cell": [
+    2248,
+    20976
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 200,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0307",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.424195,
+   "lat": 53.328091,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.422693,
+    53.327194,
+    6.425696,
+    53.328987
+   ],
+   "cell": [
+    2139,
+    21073
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0308",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.739474,
+   "lat": 53.331677,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.737973,
+    53.330781,
+    6.740976,
+    53.332574
+   ],
+   "cell": [
+    2244,
+    21075
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "substation": 1
+   },
+   "osm_objects": 124,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0309",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.29508,
+   "lat": 53.294005,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.293579,
+    53.293107,
+    6.296582,
+    53.294902
+   ],
+   "cell": [
+    2096,
+    21054
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0310",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.000706,
+   "lat": 53.106946,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.999204,
+    53.106045,
+    7.002207,
+    53.107847
+   ],
+   "cell": [
+    2331,
+    20950
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 2,
+    "vehicle": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0311",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.826551,
+   "lat": 53.304772,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.82505,
+    53.303875,
+    6.828053,
+    53.305669
+   ],
+   "cell": [
+    2273,
+    21060
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0312",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.877597,
+   "lat": 53.088917,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.876095,
+    53.088015,
+    6.879098,
+    53.089818
+   ],
+   "cell": [
+    2290,
+    20940
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 12
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0313",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.406179,
+   "lat": 53.249113,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.404677,
+    53.248215,
+    6.40768,
+    53.250012
+   ],
+   "cell": [
+    2133,
+    21029
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 5,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0314",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.70044,
+   "lat": 53.214964,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.698938,
+    53.214065,
+    6.701941,
+    53.215863
+   ],
+   "cell": [
+    2231,
+    21010
+   ],
+   "seed": "substation",
+   "cats": {
+    "windmill": 1,
+    "substation": 1
+   },
+   "osm_objects": 123,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0315",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.349128,
+   "lat": 53.227549,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.347627,
+    53.22665,
+    6.35063,
+    53.228447
+   ],
+   "cell": [
+    2114,
+    21017
+   ],
+   "seed": "random",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0316",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.499261,
+   "lat": 53.328091,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.49776,
+    53.327194,
+    6.500763,
+    53.328987
+   ],
+   "cell": [
+    2164,
+    21073
+   ],
+   "seed": "random",
+   "cats": {
+    "storage tank": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0317",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.382157,
+   "lat": 53.214964,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.380656,
+    53.214065,
+    6.383659,
+    53.215863
+   ],
+   "cell": [
+    2125,
+    21010
+   ],
+   "seed": "random",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0318",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.808535,
+   "lat": 53.31733,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.807034,
+    53.316433,
+    6.810037,
+    53.318227
+   ],
+   "cell": [
+    2267,
+    21067
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0319",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.102796,
+   "lat": 52.964307,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.101295,
+    52.963403,
+    7.104298,
+    52.965212
+   ],
+   "cell": [
+    2365,
+    20871
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0320",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.526285,
+   "lat": 53.295799,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.524784,
+    53.294902,
+    6.527787,
+    53.296697
+   ],
+   "cell": [
+    2173,
+    21055
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0321",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.646392,
+   "lat": 53.353189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.64489,
+    53.352293,
+    6.647893,
+    53.354086
+   ],
+   "cell": [
+    2213,
+    21087
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0322",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.225751,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.224852,
+    6.551808,
+    53.22665
+   ],
+   "cell": [
+    2181,
+    21016
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2
+   },
+   "osm_objects": 177,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0323",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.84757,
+   "lat": 53.05464,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.846069,
+    53.053737,
+    6.849071,
+    53.055542
+   ],
+   "cell": [
+    2280,
+    20921
+   ],
+   "seed": "random",
+   "cats": {
+    "roundabout": 4,
+    "bridge": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0324",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.060759,
+   "lat": 52.868348,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.059258,
+    52.867442,
+    7.06226,
+    52.869255
+   ],
+   "cell": [
+    2351,
+    20818
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0325",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.298083,
+   "lat": 53.259892,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.296582,
+    53.258993,
+    6.299584,
+    53.26079
+   ],
+   "cell": [
+    2097,
+    21035
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0326",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.265054,
+   "lat": 53.236535,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.263552,
+    53.235637,
+    6.266555,
+    53.237434
+   ],
+   "cell": [
+    2086,
+    21022
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0327",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.021724,
+   "lat": 53.135777,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.020223,
+    53.134877,
+    7.023226,
+    53.136678
+   ],
+   "cell": [
+    2338,
+    20966
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0328",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.682424,
+   "lat": 53.412292,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.680922,
+    53.411397,
+    6.683925,
+    53.413187
+   ],
+   "cell": [
+    2225,
+    21120
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0329",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.811538,
+   "lat": 53.236535,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.810037,
+    53.235637,
+    6.813039,
+    53.237434
+   ],
+   "cell": [
+    2268,
+    21022
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 57,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0330",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.70044,
+   "lat": 53.283235,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.698938,
+    53.282338,
+    6.701941,
+    53.284133
+   ],
+   "cell": [
+    2231,
+    21048
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3
+   },
+   "osm_objects": 44,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0331",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.979687,
+   "lat": 53.175389,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.978186,
+    53.174489,
+    6.981188,
+    53.176289
+   ],
+   "cell": [
+    2324,
+    20988
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0332",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.796525,
+   "lat": 53.159189,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.795023,
+    53.158289,
+    6.798026,
+    53.160089
+   ],
+   "cell": [
+    2263,
+    20979
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0333",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.34012,
+   "lat": 53.358566,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.338619,
+    53.35767,
+    6.341622,
+    53.359462
+   ],
+   "cell": [
+    2111,
+    21090
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2
+   },
+   "osm_objects": 87,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0334",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.775506,
+   "lat": 53.162789,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.774005,
+    53.161889,
+    6.777007,
+    53.163689
+   ],
+   "cell": [
+    2256,
+    20981
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 1
+   },
+   "osm_objects": 172,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0335",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.868589,
+   "lat": 53.358566,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.867087,
+    53.35767,
+    6.87009,
+    53.359462
+   ],
+   "cell": [
+    2287,
+    21090
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 51,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0336",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.589341,
+   "lat": 53.254503,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.58784,
+    53.253605,
+    6.590842,
+    53.255401
+   ],
+   "cell": [
+    2194,
+    21032
+   ],
+   "seed": "random",
+   "cats": {
+    "basketball court": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0337",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.607357,
+   "lat": 53.157388,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.605856,
+    53.156488,
+    6.608858,
+    53.158289
+   ],
+   "cell": [
+    2200,
+    20978
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0338",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.277064,
+   "lat": 53.216762,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.275563,
+    53.215863,
+    6.278566,
+    53.217661
+   ],
+   "cell": [
+    2090,
+    21011
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0339",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.550307,
+   "lat": 53.231143,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.548805,
+    53.230245,
+    6.551808,
+    53.232042
+   ],
+   "cell": [
+    2181,
+    21019
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2,
+    "substation": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0340",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.211006,
+   "lat": 53.13938,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.209504,
+    53.138479,
+    6.212507,
+    53.140281
+   ],
+   "cell": [
+    2068,
+    20968
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0341",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.586338,
+   "lat": 53.270667,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.584837,
+    53.269769,
+    6.58784,
+    53.271565
+   ],
+   "cell": [
+    2193,
+    21041
+   ],
+   "seed": "random",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0342",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.29508,
+   "lat": 53.225751,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.293579,
+    53.224852,
+    6.296582,
+    53.22665
+   ],
+   "cell": [
+    2096,
+    21016
+   ],
+   "seed": "random",
+   "cats": {
+    "windmill": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0343",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.25004,
+   "lat": 53.11776,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.248539,
+    53.116859,
+    6.251542,
+    53.118661
+   ],
+   "cell": [
+    2081,
+    20956
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0344",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.601352,
+   "lat": 53.249113,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.59985,
+    53.248215,
+    6.602853,
+    53.250012
+   ],
+   "cell": [
+    2198,
+    21029
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3
+   },
+   "osm_objects": 43,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0345",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.598349,
+   "lat": 53.19698,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.596848,
+    53.196081,
+    6.59985,
+    53.197879
+   ],
+   "cell": [
+    2197,
+    21000
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 2
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0346",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.613362,
+   "lat": 53.200577,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.611861,
+    53.199678,
+    6.614864,
+    53.201477
+   ],
+   "cell": [
+    2202,
+    21002
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0347",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 7.036738,
+   "lat": 52.884658,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.035236,
+    52.883752,
+    7.038239,
+    52.885564
+   ],
+   "cell": [
+    2343,
+    20827
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0348",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.859581,
+   "lat": 53.115958,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.858079,
+    53.115057,
+    6.861082,
+    53.116859
+   ],
+   "cell": [
+    2284,
+    20955
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 1
+   },
+   "osm_objects": 104,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_groningen_0349",
+   "source": "pdok",
+   "region": "groningen",
+   "lon": 6.481245,
+   "lat": 53.310154,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.479744,
+    53.309257,
+    6.482747,
+    53.311051
+   ],
+   "cell": [
+    2158,
+    21063
+   ],
+   "seed": "random",
+   "cats": {
+    "storage tank": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "airplane": {
+  "tiles": 101,
+  "expected_if_uniform": 9.6925,
+  "instances": 619,
+  "level": "seen"
+ },
+ "ship": {
+  "tiles": 290,
+  "expected_if_uniform": 203.5425,
+  "instances": 7266,
+  "level": "seen"
+ },
+ "vehicle": {
+  "tiles": 3545,
+  "expected_if_uniform": 3566.84,
+  "instances": 120344,
+  "level": "seen"
+ },
+ "storage tank": {
+  "tiles": 354,
+  "expected_if_uniform": 164.7725,
+  "instances": 2576,
+  "level": "seen"
+ },
+ "tennis court": {
+  "tiles": 496,
+  "expected_if_uniform": 300.4675,
+  "instances": 1384,
+  "level": "seen"
+ },
+ "basketball court": {
+  "tiles": 427,
+  "expected_if_uniform": 184.1575,
+  "instances": 895,
+  "level": "seen"
+ },
+ "baseball field": {
+  "tiles": 246,
+  "expected_if_uniform": 193.85000000000002,
+  "instances": 444,
+  "level": "seen"
+ },
+ "ground track field": {
+  "tiles": 266,
+  "expected_if_uniform": 67.84750000000001,
+  "instances": 321,
+  "level": "seen"
+ },
+ "bridge": {
+  "tiles": 232,
+  "expected_if_uniform": 106.6175,
+  "instances": 367,
+  "level": "seen"
+ },
+ "chimney": {
+  "tiles": 302,
+  "expected_if_uniform": 465.24,
+  "instances": 1021,
+  "level": "seen"
+ },
+ "windmill": {
+  "tiles": 103,
+  "expected_if_uniform": 96.92500000000001,
+  "instances": 148,
+  "level": "seen"
+ },
+ "stadium": {
+  "tiles": 169,
+  "expected_if_uniform": 87.2325,
+  "instances": 214,
+  "level": "seen"
+ },
+ "wind turbine": {
+  "tiles": 26,
+  "expected_if_uniform": 0.0,
+  "instances": 36,
+  "level": "novel"
+ },
+ "solar panel": {
+  "tiles": 1470,
+  "expected_if_uniform": 1560.4925,
+  "instances": 9911,
+  "level": "novel"
+ },
+ "roundabout": {
+  "tiles": 497,
+  "expected_if_uniform": 271.39000000000004,
+  "instances": 795,
+  "level": "novel"
+ },
+ "swimming pool": {
+  "tiles": 510,
+  "expected_if_uniform": 833.555,
+  "instances": 1797,
+  "level": "novel"
+ },
+ "water tower": {
+  "tiles": 90,
+  "expected_if_uniform": 77.54,
+  "instances": 125,
+  "level": "novel"
+ },
+ "silo": {
+  "tiles": 146,
+  "expected_if_uniform": 67.84750000000001,
+  "instances": 2288,
+  "level": "novel"
+ },
+ "greenhouse": {
+  "tiles": 54,
+  "expected_if_uniform": 38.77,
+  "instances": 568,
+  "level": "novel"
+ },
+ "cooling tower": {
+  "tiles": 7,
+  "expected_if_uniform": 0.0,
+  "instances": 8,
+  "level": "novel"
+ },
+ "crane": {
+  "tiles": 143,
+  "expected_if_uniform": 77.54,
+  "instances": 245,
+  "level": "novel"
+ },
+ "excavator": {
+  "tiles": 95,
+  "expected_if_uniform": 48.462500000000006,
+  "instances": 153,
+  "level": "novel"
+ },
+ "tractor": {
+  "tiles": 1,
+  "expected_if_uniform": 9.6925,
+  "instances": 1,
+  "level": "novel"
+ },
+ "shipping container": {
+  "tiles": 170,
+  "expected_if_uniform": 58.155,
+  "instances": 2271,
+  "level": "novel"
+ },
+ "soccer field": {
+  "tiles": 1449,
+  "expected_if_uniform": 1366.6425,
+  "instances": 2682,
+  "level": "novel"
+ },
+ "helipad": {
+  "tiles": 142,
+  "expected_if_uniform": 38.77,
+  "instances": 169,
+  "level": "novel"
+ },
+ "train": {
+  "tiles": 107,
+  "expected_if_uniform": 29.0775,
+  "instances": 254,
+  "level": "novel"
+ },
+ "transmission tower": {
+  "tiles": 86,
+  "expected_if_uniform": 38.77,
+  "instances": 193,
+  "level": "novel"
+ },
+ "clarifier tank": {
+  "tiles": 611,
+  "expected_if_uniform": 833.555,
+  "instances": 1342,
+  "level": "novel"
+ }
+}

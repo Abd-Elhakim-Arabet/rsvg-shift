@@ -1,0 +1,9 @@
+{
+ "how": "Labels for the crops in analysis/figures/keyaudit_<ds>_<cat>_<band>.jpg (48 random SAM 3 detections per sheet that overlap no answer-key object of any class, seed 0). real = a whole object of that category is clearly inside the red box; unsure = too blurry or ambiguous; the rest = no such object (road marking, roof detail, trees, quay, part of a larger object, or an object of another category). Labelled by the AI assistant (Claude) on 2026-10-20 and to be re-checked by a human.",
+ "xview|vehicle|high": {"real": [2,3,4,5,6,8,10,12,13,14,17,21,23,24,25,27,28,31,32,33,34,36,37,38,39,41,42,44,46,47], "unsure": [0,1,9,18,29,45]},
+ "xview|vehicle|band": {"real": [2,8,9,13,15,16,17,18,22,25,28,29,31,32,38,44,45], "unsure": [1,3,4,6,12,14,19,33,34,37,40,42]},
+ "fair1m|vehicle|high": {"real": [0,2,3,4,5,6,9,11,14,15,19,21,24,25,26,27,28,31,32,33,34,36,37,38,40,42,43,44,45,46], "unsure": [1,8,16,17,18,35,39,41,47]},
+ "fair1m|vehicle|band": {"real": [2,4,5,6,7,8,10,11,13,16,18,19,20,22,24,26,28,30,33,35,37,40,43,46], "unsure": [0,1,9,12,15,21,25,27,29,31,36,38,39,41,44]},
+ "fair1m|ship|high": {"real": [0,2,4,5,7,8,10,11,12,13,15,17,19,20,23,24,25,26,27,30,34,36,37,39,41,42,44,45,46], "unsure": [1,3,9,14,16,21,22,28,31,32,47]},
+ "fair1m|ship|band": {"real": [0,3,5,6,7,8,13,14,17,18,19,22,23,32,37,39,42,45], "unsure": [1,11,15,16,21,26,33,34,40,44]}
+}

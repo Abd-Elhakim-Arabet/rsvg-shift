@@ -1,0 +1,105 @@
+{
+ "n": 38320,
+ "words": {
+  "mean": 7.452974947807933,
+  "median": 6.0,
+  "q90": 13,
+  "max": 22
+ },
+ "vocabulary": 104,
+ "vocabulary_ge5": 87,
+ "share_only_top50": 0.7602035490605428,
+ "share_ge15_words": 0.06012526096033403,
+ "examples": [
+  "A green and brown golf field",
+  "The small slender train station in the middle",
+  "The chimney in the left",
+  "The chimney on the right",
+  "A white storage tank in the middle",
+  "The vehicle is on the lower left of the small rounded storage tank in the middle",
+  "The ship on the top",
+  "A ship at the bottom"
+ ],
+ "top20": [
+  [
+   "the",
+   62626
+  ],
+  [
+   "on",
+   23003
+  ],
+  [
+   "a",
+   20122
+  ],
+  [
+   "right",
+   10139
+  ],
+  [
+   "vehicle",
+   9885
+  ],
+  [
+   "left",
+   9855
+  ],
+  [
+   "is",
+   9764
+  ],
+  [
+   "field",
+   9252
+  ],
+  [
+   "in",
+   8167
+  ],
+  [
+   "middle",
+   7216
+  ],
+  [
+   "of",
+   6048
+  ],
+  [
+   "upper",
+   5515
+  ],
+  [
+   "lower",
+   5513
+  ],
+  [
+   "gray",
+   5192
+  ],
+  [
+   "baseball",
+   4625
+  ],
+  [
+   "large",
+   3907
+  ],
+  [
+   "court",
+   3526
+  ],
+  [
+   "ground",
+   3417
+  ],
+  [
+   "track",
+   3417
+  ],
+  [
+   "bridge",
+   3271
+  ]
+ ]
+}

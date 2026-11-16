@@ -1,0 +1,179 @@
+{
+ "dior_rsvg": [
+  {
+   "file": "existing/dior_rsvg/16378.png",
+   "caption": "groundtrackfield: \"A tiny oval ground track field in the middle\"",
+   "greyscale": false,
+   "size": [
+    800,
+    800
+   ],
+   "category": "groundtrackfield"
+  },
+  {
+   "file": "existing/dior_rsvg/18091.png",
+   "caption": "overpass: \"The overpass is below the expressway service area on the top\"",
+   "greyscale": false,
+   "size": [
+    800,
+    800
+   ],
+   "category": "overpass"
+  },
+  {
+   "file": "existing/dior_rsvg/01640.png",
+   "caption": "tenniscourt: \"The tennis court on the lower right\"",
+   "greyscale": false,
+   "size": [
+    800,
+    800
+   ],
+   "category": "tenniscourt"
+  },
+  {
+   "file": "existing/dior_rsvg/10491.png",
+   "caption": "windmill: \"A windmill on the lower left\"",
+   "greyscale": false,
+   "size": [
+    800,
+    800
+   ],
+   "category": "windmill"
+  }
+ ],
+ "fair1m": [
+  {
+   "file": "existing/fair1m/1169.png",
+   "caption": "Van \u00d7166, Small Car \u00d721, other-vehicle \u00d715, Dry Cargo Ship \u00d715, Cargo Truck \u00d73",
+   "greyscale": false,
+   "size": [
+    1000,
+    1000
+   ],
+   "n_objects": 228,
+   "classes": [
+    "Bridge",
+    "Bus",
+    "Cargo Truck",
+    "Dry Cargo Ship",
+    "Dump Truck",
+    "Engineering Ship",
+    "Small Car",
+    "Tractor",
+    "Trailer",
+    "Van",
+    "other-vehicle"
+   ]
+  },
+  {
+   "file": "existing/fair1m/230.png",
+   "caption": "Motorboat \u00d745, Tugboat \u00d724, Fishing Boat \u00d712, Passenger Ship \u00d710, Dry Cargo Ship \u00d76",
+   "greyscale": false,
+   "size": [
+    1500,
+    1500
+   ],
+   "n_objects": 108,
+   "classes": [
+    "Bridge",
+    "Dry Cargo Ship",
+    "Engineering Ship",
+    "Fishing Boat",
+    "Intersection",
+    "Liquid Cargo Ship",
+    "Motorboat",
+    "Passenger Ship",
+    "Tugboat",
+    "Warship",
+    "other-ship"
+   ]
+  },
+  {
+   "file": "existing/fair1m/593.png",
+   "caption": "Fishing Boat \u00d754, other-ship \u00d712, Dry Cargo Ship \u00d79, Warship \u00d75, Engineering Ship \u00d75",
+   "greyscale": false,
+   "size": [
+    1500,
+    1500
+   ],
+   "n_objects": 99,
+   "classes": [
+    "Bridge",
+    "Dry Cargo Ship",
+    "Engineering Ship",
+    "Fishing Boat",
+    "Intersection",
+    "Motorboat",
+    "Passenger Ship",
+    "Roundabout",
+    "Tugboat",
+    "Warship",
+    "other-ship"
+   ]
+  },
+  {
+   "file": "existing/fair1m/1388.png",
+   "caption": "Small Car \u00d7114, Dump Truck \u00d758, Van \u00d739, Cargo Truck \u00d74, Excavator \u00d72",
+   "greyscale": false,
+   "size": [
+    1000,
+    1000
+   ],
+   "n_objects": 222,
+   "classes": [
+    "Baseball Field",
+    "Cargo Truck",
+    "Dump Truck",
+    "Excavator",
+    "Football Field",
+    "Motorboat",
+    "Small Car",
+    "Tennis Court",
+    "Van",
+    "other-vehicle"
+   ]
+  }
+ ],
+ "xview": [
+  {
+   "file": "existing/xview/tile_21272.png",
+   "caption": "Building \u00d718, Utility Truck \u00d710, Excavator \u00d78, Small Car \u00d74, Crane Truck \u00d73",
+   "greyscale": false,
+   "size": [
+    512,
+    512
+   ],
+   "n_objects": 56
+  },
+  {
+   "file": "existing/xview/tile_21009.png",
+   "caption": "Small Car \u00d7110, Utility Truck \u00d713, Cargo Truck \u00d77, Vehicle Lot \u00d73, Truck w/Flatbed \u00d72",
+   "greyscale": false,
+   "size": [
+    512,
+    512
+   ],
+   "n_objects": 141
+  },
+  {
+   "file": "existing/xview/tile_21251.png",
+   "caption": "Truck \u00d713, Utility Truck \u00d710, Vehicle Lot \u00d76, Excavator \u00d76, Building \u00d75",
+   "greyscale": false,
+   "size": [
+    512,
+    512
+   ],
+   "n_objects": 49
+  },
+  {
+   "file": "existing/xview/tile_21252.png",
+   "caption": "Shipping Container \u00d710, Construction Site \u00d78, Excavator \u00d77, Building \u00d72, Truck w/Flatbed \u00d71",
+   "greyscale": false,
+   "size": [
+    512,
+    512
+   ],
+   "n_objects": 33
+  }
+ ]
+}

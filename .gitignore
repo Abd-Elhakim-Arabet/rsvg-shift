@@ -1,0 +1,19 @@
+# environments
+.venv/
+.venv-sam3/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data is never committed
+# third-party datasets (xView, FAIR1M, DIOR, DOTA, OPT-RSVG, VRSBench, ...): download separately, see validation/README.md
+/dataset/
+# our tiles, raw box output, reviews, caches, logs, archived runs
+/data/
+samples/**/*.tif
+samples/**/*.png
+samples/**/*.jpg
+
+# crops of third-party answer keys (xView, FAIR1M) are not redistributed
+analysis/figures/keyaudit_*.jpg
+analysis/figures/ex_keyaudit_*.jpg

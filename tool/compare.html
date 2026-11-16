@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writer Test</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efeff2;--panel:#fff;--panel2:#f5f5f7;--line:#e3e3e8;--text:#17181d;--mid:#5c5f6b;--dim:#8b8e99;--acc:#2f4cff;
+  --ok:#1f9d55;--okbg:#e2f4e9;--bad:#e5484d;--badbg:#fde8e9;--r:12px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:500 13.5px/1.45 "Outfit",system-ui,sans-serif}
+header{height:52px;display:flex;align-items:center;gap:18px;padding:0 22px;background:#fff;border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0;font-weight:700}
+header a{color:var(--acc);text-decoration:none;font-size:12.5px}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);height:calc(100% - 52px)}
+.list{overflow:auto;border-right:1px solid var(--line);background:#fff;padding:10px}
+.list div{padding:7px 10px;border-radius:10px;cursor:pointer;display:flex;justify-content:space-between;gap:6px;font-size:12.5px}
+.list div:hover{background:var(--panel2)} .list div.on{background:var(--text);color:#fff}
+.list small{color:var(--dim)} .list div.on small{color:#ccc}
+.main{overflow:auto;padding:18px 22px}
+.sum{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.card{background:#fff;border-radius:var(--r);padding:14px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+table{border-collapse:collapse;font-size:12.5px} td,th{padding:4px 10px;text-align:right} th{color:var(--dim);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+.big{font-size:22px;font-weight:700}
+.tile{display:grid;grid-template-columns:minmax(300px,520px) minmax(0,1fr);gap:18px;align-items:start}
+canvas{width:100%;border-radius:var(--r);background:#ddd;display:block;cursor:grab;touch-action:none}
+.tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.tools button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font:inherit;font-weight:600;cursor:pointer}
+.tools button.on{background:var(--text);color:#fff;border-color:var(--text)}
+#legend{margin-top:4px;line-height:1.7}
+.pair{background:#fff;border-radius:var(--r);margin-bottom:10px;padding:10px 12px;cursor:pointer;border:2px solid transparent}
+.pair:hover,.pair.on{border-color:var(--acc)}
+.pair .k{font-size:11px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.s{border-radius:10px;padding:8px 10px;background:var(--panel2)}
+.s.pass{background:var(--okbg)} .s.fail{background:var(--badbg)}
+.s b{font-size:11px;color:var(--mid);display:block;margin-bottom:3px}
+.s p{margin:0 0 6px}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:600;background:#fff;color:var(--mid);margin-right:4px}
+.chip.y{color:var(--ok)} .chip.n{color:var(--bad)}
+.note{color:var(--dim);font-size:11.5px}
+.lead{color:var(--mid);max-width:900px;margin:0 0 14px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}.list{display:none}.tile{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>Writer test: Qwen vs Sonnet</h1><a href="/">← back to review</a><span class="note" id="created"></span></header>
+<div class="wrap">
+  <div class="list" id="list"></div>
+  <div class="main">
+    <p class="lead">Same 20 benchmark tiles, same targets, same instructions. A sentence <b>passes</b> when it follows the writer's
+      rules and both blind checkers (Qwen and Gemma) find the right target without knowing it. Qwen had up to 2 repair tries after a
+      failed check; Sonnet had one try (stricter prompt). Hover a pair to see its target on the tile (red; no-target sentences show the object they were made from); click it to keep it while you zoom.</p>
+    <div class="sum" id="sum"></div>
+    <div id="tile"></div>
+  </div>
+</div>
+<script>
+let D, cur, img = new Image(), hi = null;
+const yn = (v, label) => v === true ? `<span class="chip y">✓ ${label}</span>` : v === false ? `<span class="chip n">✗ ${label}</span>` : `<span class="chip">– ${label}</span>`;
+const pct = (a, n) => n ? Math.round(100 * a / n) + "%" : "–";
+const esc = s => (s || "").replace(/[&<>]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"}[c]));
+const NAME = {qwen: "Qwen", sonnet: "Sonnet"};
+fetch("/api/compare").then(r => r.json()).then(d => {
+  D = d;
+  D.order = ["qwen", "sonnet"].filter(w => d.writers.includes(w));
+  document.getElementById("created").textContent = "built " + d.created;
+  const W = D.order, S = d.summary;
+  const allQ = W.every(w => S[w].qwen_checked === S[w].n);
+  const kinds = [...new Set(W.flatMap(w => Object.keys(S[w].by_kind)))];
+  const head = `<tr><th></th>${W.map(w => `<th>${NAME[w]}</th>`).join("")}</tr>`;
+  const row = (label, f) => `<tr><td>${label}</td>${W.map(w => `<td>${f(S[w])}</td>`).join("")}</tr>`;
+  const key = allQ ? "pass_all" : "rules_gemma";
+  document.getElementById("sum").innerHTML = `
+   <div class="card"><div class="note">${allQ ? "passes everything (rules + Qwen + Gemma)" : "rules + Gemma found it"}</div>
+     <div class="big">${W.map(w => `${NAME[w]} ${pct(S[w][key], S[w].n)}`).join(" · ")}</div>
+     <div class="note">${d.total_pairs} sentences per writer${allQ ? "" : " · Qwen's check of the Claude sentences runs after the SAM training (needs both GPUs)"}</div></div>
+   <div class="card"><table>${head}
+     ${row("follows the rules", s => pct(s.rules, s.n))}
+     ${row("Qwen checker found it", s => s.qwen_checked ? pct(s.qwen_found, s.n) : "pending")}
+     ${row("Gemma checker found it", s => s.gemma_checked ? pct(s.gemma_found, s.n) : "pending")}
+     ${row("rules + Gemma", s => `${s.rules_gemma}/${s.n}`)}
+     ${row("<b>passes all</b>", s => s.qwen_checked ? `<b>${s.pass_all}/${s.n}</b>` : "pending")}
+     ${row("benchmark sentences only: passes all", s => s.benchmark ? (s.qwen_checked ? `${s.benchmark.pass_all}/${s.benchmark.n}` : `${s.benchmark.rules_gemma}/${s.benchmark.n} (rules+Gemma)`) : "–")}</table></div>
+   <div class="card"><table><tr><th>by type (${allQ ? "passes all" : "rules + Gemma"})</th>${W.map(w => `<th>${NAME[w]}</th>`).join("")}</tr>
+     ${kinds.map(k => `<tr><td>${k}</td>${W.map(w => { const b = S[w].by_kind[k] || {}; return `<td>${b[key] ?? 0}/${b.n ?? 0}</td>`; }).join("")}</tr>`).join("")}</table></div>`;
+  const ok = s => s && (allQ ? s.pass : s.rules && s.gemma);
+  document.getElementById("list").innerHTML = d.tiles.map((t, i) =>
+    `<div data-i="${i}" style="flex-direction:column;gap:1px"><span>${t.id}</span><small>${t.objects.length} objects · ${t.pairs.length} sentences</small>
+      <small>pass: ${W.map(w => NAME[w] + " " + t.pairs.filter(x => ok(x[w + "_s"])).length).join(" · ")}</small></div>`).join("");
+  document.querySelectorAll(".list div").forEach(el => el.onclick = () => show(+el.dataset.i));
+  show(0);
+});
+function side(s, who) {
+  if (!s) return `<div class="s"><b>${who}</b><p class="note">no sentence</p></div>`;
+  return `<div class="s ${s.pass ? "pass" : "fail"}"><b>${who}${s.repairs ? ` · after ${s.repairs} repair${s.repairs > 1 ? "s" : ""}` : ""}</b>
+    <p>${esc(s.text)}</p>${yn(s.rules, "rules")}${yn(s.qwen, "Qwen found it")}${yn(s.gemma, "Gemma found it")}
+    ${s.problems && s.problems.length ? `<div class="note">${esc(s.problems.join("; "))}</div>` : ""}
+    ${s.edited_from ? `<div class="note">made from: ${esc(s.edited_from)}</div>` : ""}</div>`;
+}
+let pin = null, allObj = false, V = null, drag = null, onlyB = false;
+try { allObj = localStorage.getItem("cmpAll") === "1"; } catch (e) {}
+const PAL = ["#ffd400", "#00e676", "#ff6d00", "#d500f9", "#00b0ff", "#76ff03", "#ff4081", "#18ffff", "#ffab40", "#b388ff"];
+const catColor = c => { let h = 0; for (const ch of c) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return PAL[h % PAL.length]; };
+function show(i) {
+  cur = D.tiles[i]; pin = null; hi = null; V = null;
+  document.querySelectorAll(".list div").forEach(el => el.classList.toggle("on", +el.dataset.i === i));
+  document.getElementById("tile").innerHTML = `<div class="tile"><div style="position:sticky;top:0">
+     <div class="tools"><button id="allBtn" title="A">All objects</button><button id="zin" title="+">＋</button><button id="zout" title="-">－</button>
+       <button id="zfit" title="0 or double-click">Fit</button><button id="benchBtn" title="B">Benchmark only</button><span class="note">scroll to zoom · drag to move · click a pair to keep it</span></div>
+     <canvas id="cv"></canvas>
+     <div class="note" style="margin-top:6px">${cur.id} · ${cur.source} · <b>${cur.objects.length} objects</b> · <b>${cur.pairs.length} sentences</b> per writer (${cur.pairs.filter(p => p.benchmark).length} can enter the benchmark)
+       (${cur.pairs.filter(p => p.kind === "simple" || p.kind === "complex").length} single-object, ${cur.pairs.filter(p => p.kind === "multi").length} group,
+       ${cur.pairs.filter(p => p.zero).length} no-target)${cur.qwen_total ? ` · Qwen wrote ${cur.qwen_total} for the whole tile` : ""}</div><div id="legend" class="note"></div></div>
+    <div>${cur.pairs.map((p, j) => `<div class="pair${p.benchmark ? "" : " extra"}" data-j="${j}"><div class="k">${p.kind}${p.expr_type ? " · " + p.expr_type : ""} · ${esc(p.category || "")} · object ${p.targets.join(", ") || "–"}${p.benchmark ? ' <span class="chip y">benchmark</span>' : ""}</div>
+      <div class="cols">${D.order.map(w => side(p[w + "_s"], NAME[w])).join("")}</div></div>`).join("")}</div></div>`;
+  document.querySelectorAll(".pair").forEach(el => {
+    const p = cur.pairs[+el.dataset.j];
+    el.onmouseenter = () => { hi = p; draw(); };
+    el.onmouseleave = () => { hi = pin; draw(); };
+    el.onclick = () => { pin = pin === p ? null : p; hi = pin;
+      document.querySelectorAll(".pair").forEach(x => x.classList.toggle("on", pin === cur.pairs[+x.dataset.j])); draw(); };
+  });
+  document.getElementById("allBtn").onclick = toggleAll;
+  document.getElementById("benchBtn").onclick = toggleBench; applyBench();
+  document.getElementById("zin").onclick = () => zoomAt(1.5);
+  document.getElementById("zout").onclick = () => zoomAt(1 / 1.5);
+  document.getElementById("zfit").onclick = fit;
+  const cv = document.getElementById("cv");
+  cv.onwheel = e => { e.preventDefault(); const r = cv.getBoundingClientRect(), k = cv.width / r.width;
+    zoomAt(e.deltaY < 0 ? 1.25 : 0.8, (e.clientX - r.left) * k, (e.clientY - r.top) * k); };
+  cv.onmousedown = e => { drag = {x: e.clientX, y: e.clientY, tx: V.tx, ty: V.ty}; cv.style.cursor = "grabbing"; };
+  cv.ondblclick = fit;
+  img = new Image(); img.onload = () => { fit(); }; img.src = "/img/" + cur.file;
+}
+window.onmousemove = e => { if (!drag) return; const cv = document.getElementById("cv"), k = cv.width / cv.getBoundingClientRect().width;
+  V.tx = drag.tx + (e.clientX - drag.x) * k; V.ty = drag.ty + (e.clientY - drag.y) * k; draw(); };
+window.onmouseup = () => { drag = null; const cv = document.getElementById("cv"); if (cv) cv.style.cursor = "grab"; };
+window.onkeydown = e => { if (e.target.tagName === "INPUT") return;
+  if (e.key === "a" || e.key === "A") toggleAll(); else if (e.key === "b" || e.key === "B") toggleBench(); else if (e.key === "+" || e.key === "=") zoomAt(1.5);
+  else if (e.key === "-") zoomAt(1 / 1.5); else if (e.key === "0") fit(); };
+function toggleBench() { onlyB = !onlyB; applyBench(); }
+function applyBench() { document.querySelectorAll(".pair.extra").forEach(x => x.style.display = onlyB ? "none" : "");
+  const b = document.getElementById("benchBtn"); if (b) b.classList.toggle("on", onlyB); }
+function toggleAll() { allObj = !allObj; try { localStorage.setItem("cmpAll", allObj ? "1" : "0"); } catch (e) {} draw(); }
+function fit() {
+  const cv = document.getElementById("cv"); if (!cv || !img.naturalWidth) return;
+  const w = cv.getBoundingClientRect().width * (window.devicePixelRatio || 1);
+  cv.width = Math.round(w); cv.height = Math.round(w * img.naturalHeight / img.naturalWidth);
+  V = {s: cv.width / img.naturalWidth, tx: 0, ty: 0}; V.min = V.s; draw();
+}
+function zoomAt(f, cx, cy) {
+  const cv = document.getElementById("cv"); if (!V) return;
+  if (cx === undefined) { cx = cv.width / 2; cy = cv.height / 2; }
+  const s = Math.min(Math.max(V.s * f, V.min), V.min * 16); f = s / V.s;
+  V.tx = cx - (cx - V.tx) * f; V.ty = cy - (cy - V.ty) * f; V.s = s; draw();
+}
+function draw() {
+  const cv = document.getElementById("cv"); if (!cv || !V || !img.complete) return;
+  // keep the image inside the view
+  const W = img.naturalWidth * V.s, H = img.naturalHeight * V.s;
+  V.tx = Math.min(0, Math.max(cv.width - W, V.tx)); V.ty = Math.min(0, Math.max(cv.height - H, V.ty));
+  const g = cv.getContext("2d");
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
+  g.setTransform(V.s, 0, 0, V.s, V.tx, V.ty); g.imageSmoothingEnabled = V.s < 2;
+  g.drawImage(img, 0, 0);
+  const tg = new Set(hi ? hi.targets : []), px = 1 / V.s * (window.devicePixelRatio || 1);
+  const cats = new Set();
+  const shape = o => { g.beginPath();
+    if (o.obb) { o.obb.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); } else g.rect(...o.hbb); };
+  for (const o of cur.objects) {          // others first, targets on top
+    if (tg.has(o.obj_id)) continue;
+    const same = hi && o.category === hi.category;
+    if (!allObj && !same) continue;
+    g.strokeStyle = same ? "rgba(0,230,255,.9)" : catColor(o.category); g.lineWidth = (same ? 2 : 1.5) * px;
+    if (!same) cats.add(o.category);
+    shape(o); g.stroke();
+  }
+  for (const o of cur.objects) if (tg.has(o.obj_id)) { g.strokeStyle = "#ff2020"; g.lineWidth = 3.5 * px; shape(o); g.stroke(); }
+  document.getElementById("allBtn").classList.toggle("on", allObj);
+  document.getElementById("legend").innerHTML = (hi ? `<span style="color:#ff2020">■</span> target · <span style="color:#00b8d4">■</span> same kind · ` : "") +
+    [...cats].sort().map(c => `<span style="color:${catColor(c)}">■</span> ${esc(c)}`).join(" · ");
+}
+window.onresize = () => { if (V) fit(); };
+</script>
+</body>
+</html>

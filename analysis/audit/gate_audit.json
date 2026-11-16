@@ -1,0 +1,11 @@
+{
+ "how": "Visual labels given from the contact sheets analysis/figures/rejected_*.jpg and gate2_fail_*.jpg (index = number under each thumbnail). Labelled by the AI assistant (Claude) on 2026-10-20 and to be re-checked by a human. useful = at least one clearly visible object of a benchmark category (boats, ships, storage tanks, vehicles in numbers, courts, fields, bridges, wind turbines...); junk = pixelated or blank; everything else = empty.",
+ "gate1_rejected": {
+  "useful": [0,2,10,11,16,17,20,21,22,25,29,34,38,39,40,42,46,48,49,50,51,52,57,58,59,64,68,69,70,72,73,76,81,87,90,94,98,99,102,103,106,112,114,117,119,122,125,127,129,133,136,141,142,144,145,157,158,159,160,161,163,165,166,168,170,172,173,175,177,178,179,180,184,185,187,188,189,193,194,195,196,198,200,201,206,207,209,212,214,216,218],
+  "junk": [3,7,12,15,18,26,31,37,80,84,111,113,115,118,121,126]
+ },
+ "gate2_failed": {
+  "missed_targets": [14,17,21,40,42,51,57,60,68,100,129,133,138,169],
+  "note": "tiles with clear target objects but fewer than 3 SAM 3 objects >= 0.5 (whole-tile production run): container yards (40, 42: 0 objects), storage tanks (169: 0), solar farms (17, 100), greenhouses (14, 51, 60), tennis courts (21, 57), a roundabout (68), dense towns at NAIP 0.6 m (129, 133), trains (138)"
+ }
+}

@@ -1,0 +1,9848 @@
+{
+ "meta": {
+  "source": "ign",
+  "region": "provence-alpes-cote-d-azur",
+  "pbf": "provence-alpes-cote-d-azur.osm.pbf",
+  "gsd_m": 0.25,
+  "cell_m": 276.7,
+  "spacing_cells": 3,
+  "min_objects": 3,
+  "cells_total": 207187,
+  "cells_eligible": 69486,
+  "cat_cells": {
+   "swimming pool": 49514,
+   "vehicle": 15528,
+   "substation": 9807,
+   "roundabout": 5061,
+   "tennis court": 3045,
+   "bridge": 2348,
+   "greenhouse": 2258,
+   "solar panel": 1688,
+   "soccer field": 1176,
+   "storage tank": 886,
+   "construction site": 531,
+   "basketball court": 522,
+   "wastewater plant": 433,
+   "ground track field": 345,
+   "harbor": 211,
+   "helipad": 203,
+   "train station": 172,
+   "water tower": 148,
+   "airplane": 131,
+   "chimney": 129,
+   "overpass": 108,
+   "service area": 104,
+   "silo": 95,
+   "toll station": 77,
+   "dam": 64,
+   "crane": 64,
+   "lighthouse": 62,
+   "windmill": 51,
+   "stadium": 49,
+   "golf field": 29,
+   "airport": 26,
+   "wind turbine": 9,
+   "baseball field": 7,
+   "cooling tower": 2
+  },
+  "seed": 42,
+  "created": "2026-10-13 14:06:39"
+ },
+ "locations": [
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0000",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.485352,
+   "lat": 43.468522,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.484109,
+    43.46762,
+    5.486595,
+    43.469424
+   ],
+   "cell": [
+    2206,
+    19453
+   ],
+   "seed": "cooling tower",
+   "cats": {
+    "storage tank": 2,
+    "cooling tower": 1,
+    "helipad": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0001",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.290186,
+   "lat": 43.724178,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.288943,
+    43.72328,
+    7.291429,
+    43.725077
+   ],
+   "cell": [
+    2932,
+    19595
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2,
+    "vehicle": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0002",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.378454,
+   "lat": 43.491973,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.377211,
+    43.491071,
+    5.379697,
+    43.492874
+   ],
+   "cell": [
+    2163,
+    19466
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "vehicle": 3,
+    "wind turbine": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0003",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.464835,
+   "lat": 43.865939,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.463592,
+    43.865043,
+    6.466078,
+    43.866835
+   ],
+   "cell": [
+    2600,
+    19674
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0004",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.756955,
+   "lat": 44.17342,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.755712,
+    44.172528,
+    4.758198,
+    44.174311
+   ],
+   "cell": [
+    1913,
+    19846
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 2,
+    "golf field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0005",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.426317,
+   "lat": 43.450478,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.425074,
+    43.449575,
+    4.42756,
+    43.45138
+   ],
+   "cell": [
+    1780,
+    19443
+   ],
+   "seed": "stadium",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1,
+    "stadium": 1,
+    "solar panel": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 211,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0006",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.48038,
+   "lat": 43.336671,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.479137,
+    43.335767,
+    5.481623,
+    43.337575
+   ],
+   "cell": [
+    2204,
+    19380
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 3,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 132,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0007",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.937804,
+   "lat": 43.106602,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.936561,
+    43.105694,
+    5.939047,
+    43.107509
+   ],
+   "cell": [
+    2388,
+    19253
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "vehicle": 2,
+    "harbor": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0008",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.383426,
+   "lat": 43.944749,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.382183,
+    43.943854,
+    5.384669,
+    43.945644
+   ],
+   "cell": [
+    2165,
+    19718
+   ],
+   "seed": "dam",
+   "cats": {
+    "vehicle": 4,
+    "dam": 2,
+    "swimming pool": 1
+   },
+   "osm_objects": 95,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0009",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.846451,
+   "lat": 43.41076,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.845208,
+    43.409857,
+    4.847694,
+    43.411663
+   ],
+   "cell": [
+    1949,
+    19421
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0010",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.813504,
+   "lat": 43.808558,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.812261,
+    43.807661,
+    5.814747,
+    43.809455
+   ],
+   "cell": [
+    2338,
+    19642
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 9,
+    "vehicle": 5,
+    "swimming pool": 2,
+    "substation": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0011",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.460492,
+   "lat": 43.452282,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.459249,
+    43.45138,
+    5.461735,
+    43.453185
+   ],
+   "cell": [
+    2196,
+    19444
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 28,
+    "storage tank": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0012",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.336192,
+   "lat": 43.356557,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.334949,
+    43.355654,
+    5.337435,
+    43.357461
+   ],
+   "cell": [
+    2146,
+    19391
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 10,
+    "service area": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0013",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.083848,
+   "lat": 43.603687,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.082605,
+    43.602787,
+    7.085091,
+    43.604587
+   ],
+   "cell": [
+    2849,
+    19528
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "bridge": 4,
+    "toll station": 2
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0014",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.189519,
+   "lat": 43.50099,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.188276,
+    43.500088,
+    5.190762,
+    43.501891
+   ],
+   "cell": [
+    2087,
+    19471
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 7,
+    "storage tank": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0015",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.786158,
+   "lat": 43.738549,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.784915,
+    43.737651,
+    5.787401,
+    43.739447
+   ],
+   "cell": [
+    2327,
+    19603
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 5,
+    "airport": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0016",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.385912,
+   "lat": 43.342095,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.384669,
+    43.341191,
+    5.387155,
+    43.342999
+   ],
+   "cell": [
+    2166,
+    19383
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "swimming pool": 2,
+    "substation": 1
+   },
+   "osm_objects": 83,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0017",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.41823,
+   "lat": 43.304116,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.416987,
+    43.303211,
+    5.419473,
+    43.30502
+   ],
+   "cell": [
+    2179,
+    19362
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 214,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0018",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.387769,
+   "lat": 43.381858,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.386526,
+    43.380954,
+    6.389012,
+    43.382761
+   ],
+   "cell": [
+    2569,
+    19405
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 17,
+    "airplane": 1
+   },
+   "osm_objects": 82,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0019",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.831535,
+   "lat": 43.376437,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.830292,
+    43.375534,
+    4.832778,
+    43.377341
+   ],
+   "cell": [
+    1943,
+    19402
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 4
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0020",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.092565,
+   "lat": 43.636082,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.091322,
+    43.635182,
+    5.093808,
+    43.636981
+   ],
+   "cell": [
+    2048,
+    19546
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 8,
+    "tennis court": 2,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0021",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.403314,
+   "lat": 43.220839,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.402071,
+    43.219933,
+    5.404557,
+    43.221745
+   ],
+   "cell": [
+    2173,
+    19316
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 10
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0022",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.925374,
+   "lat": 44.679397,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.924131,
+    44.678513,
+    5.926617,
+    44.680281
+   ],
+   "cell": [
+    2383,
+    20131
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 11,
+    "solar panel": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0023",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.437489,
+   "lat": 43.528032,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.436246,
+    43.527131,
+    6.438732,
+    43.528933
+   ],
+   "cell": [
+    2589,
+    19486
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 4,
+    "swimming pool": 3
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0024",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.196977,
+   "lat": 43.517217,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.195734,
+    43.516315,
+    5.19822,
+    43.518118
+   ],
+   "cell": [
+    2090,
+    19480
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 43,
+    "substation": 2,
+    "roundabout": 1
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0025",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.400828,
+   "lat": 43.430622,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.399585,
+    43.429719,
+    5.402071,
+    43.431525
+   ],
+   "cell": [
+    2172,
+    19432
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "basketball court": 2,
+    "roundabout": 1,
+    "ground track field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0026",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.465464,
+   "lat": 44.028816,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.464221,
+    44.027923,
+    5.466707,
+    44.02971
+   ],
+   "cell": [
+    2198,
+    19765
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 154,
+    "storage tank": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0027",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.968265,
+   "lat": 43.645077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.967022,
+    43.644178,
+    4.969508,
+    43.645977
+   ],
+   "cell": [
+    1998,
+    19551
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 34
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0028",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.000583,
+   "lat": 43.58028,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.99934,
+    43.57938,
+    5.001826,
+    43.581181
+   ],
+   "cell": [
+    2011,
+    19515
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 15,
+    "roundabout": 6,
+    "substation": 2,
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 117,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0029",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.061474,
+   "lat": 43.619887,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.060231,
+    43.618987,
+    7.062717,
+    43.620787
+   ],
+   "cell": [
+    2840,
+    19537
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 20,
+    "swimming pool": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0030",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.055275,
+   "lat": 43.919684,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.054032,
+    43.918789,
+    5.056518,
+    43.92058
+   ],
+   "cell": [
+    2033,
+    19704
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 15,
+    "vehicle": 4,
+    "swimming pool": 2,
+    "bridge": 1
+   },
+   "osm_objects": 125,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0031",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.204435,
+   "lat": 43.497383,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.203192,
+    43.496481,
+    5.205678,
+    43.498285
+   ],
+   "cell": [
+    2093,
+    19469
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 12
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0032",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.188889,
+   "lat": 44.077057,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.187646,
+    44.076164,
+    6.190132,
+    44.07795
+   ],
+   "cell": [
+    2489,
+    19792
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 34,
+    "roundabout": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0033",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.633883,
+   "lat": 43.459501,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.63264,
+    43.458598,
+    6.635126,
+    43.460403
+   ],
+   "cell": [
+    2668,
+    19448
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 59
+   },
+   "osm_objects": 123,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0034",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.193232,
+   "lat": 43.821114,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.191989,
+    43.820218,
+    7.194475,
+    43.822011
+   ],
+   "cell": [
+    2893,
+    19649
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 4,
+    "baseball field": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0035",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.33122,
+   "lat": 43.490169,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.329977,
+    43.489267,
+    5.332463,
+    43.491071
+   ],
+   "cell": [
+    2144,
+    19465
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "vehicle": 9,
+    "wind turbine": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0036",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.835878,
+   "lat": 43.853392,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.834635,
+    43.852495,
+    5.837121,
+    43.854288
+   ],
+   "cell": [
+    2347,
+    19667
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "solar panel": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0037",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.646313,
+   "lat": 43.334863,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.64507,
+    43.333959,
+    6.647556,
+    43.335767
+   ],
+   "cell": [
+    2673,
+    19379
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 13,
+    "golf field": 1,
+    "substation": 1
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0038",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.801703,
+   "lat": 43.394504,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.80046,
+    43.393601,
+    4.802946,
+    43.395407
+   ],
+   "cell": [
+    1931,
+    19412
+   ],
+   "seed": "stadium",
+   "cats": {
+    "tennis court": 4,
+    "swimming pool": 1,
+    "vehicle": 1,
+    "stadium": 1,
+    "ground track field": 1,
+    "substation": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0039",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.736438,
+   "lat": 43.493776,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.735195,
+    43.492874,
+    5.737681,
+    43.494678
+   ],
+   "cell": [
+    2307,
+    19467
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0040",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.686089,
+   "lat": 43.340287,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.684846,
+    43.339383,
+    6.687332,
+    43.341191
+   ],
+   "cell": [
+    2689,
+    19382
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0041",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.017355,
+   "lat": 43.139263,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.016112,
+    43.138356,
+    6.018598,
+    43.14017
+   ],
+   "cell": [
+    2420,
+    19271
+   ],
+   "seed": "dam",
+   "cats": {
+    "roundabout": 3,
+    "dam": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0042",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.607166,
+   "lat": 43.170093,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.605923,
+    43.169187,
+    5.608409,
+    43.171
+   ],
+   "cell": [
+    2255,
+    19288
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 3,
+    "roundabout": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0043",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.796731,
+   "lat": 44.135964,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.795488,
+    44.135072,
+    4.797974,
+    44.136856
+   ],
+   "cell": [
+    1929,
+    19825
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 9,
+    "roundabout": 5,
+    "vehicle": 3,
+    "swimming pool": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0044",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.013013,
+   "lat": 43.381858,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.01177,
+    43.380954,
+    5.014256,
+    43.382761
+   ],
+   "cell": [
+    2016,
+    19405
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 25,
+    "storage tank": 9
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0045",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.192005,
+   "lat": 43.589284,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.190762,
+    43.588384,
+    5.193248,
+    43.590184
+   ],
+   "cell": [
+    2088,
+    19520
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 5,
+    "service area": 2,
+    "solar panel": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0046",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.255382,
+   "lat": 43.729568,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.254139,
+    43.72867,
+    7.256625,
+    43.730466
+   ],
+   "cell": [
+    2918,
+    19598
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0047",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.174603,
+   "lat": 43.497383,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.17336,
+    43.496481,
+    5.175846,
+    43.498285
+   ],
+   "cell": [
+    2081,
+    19469
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 5,
+    "storage tank": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0048",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.129225,
+   "lat": 43.249818,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.127982,
+    43.248912,
+    6.130468,
+    43.250723
+   ],
+   "cell": [
+    2465,
+    19332
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0049",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.005555,
+   "lat": 43.573076,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.004312,
+    43.572176,
+    5.006798,
+    43.573977
+   ],
+   "cell": [
+    2013,
+    19511
+   ],
+   "seed": "water tower",
+   "cats": {
+    "swimming pool": 4,
+    "water tower": 2,
+    "roundabout": 2
+   },
+   "osm_objects": 76,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0050",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.786787,
+   "lat": 43.921475,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.785544,
+    43.92058,
+    4.78803,
+    43.92237
+   ],
+   "cell": [
+    1925,
+    19705
+   ],
+   "seed": "train station",
+   "cats": {
+    "solar panel": 4,
+    "train station": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0051",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.229294,
+   "lat": 43.432427,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.228051,
+    43.431525,
+    5.230537,
+    43.43333
+   ],
+   "cell": [
+    2103,
+    19433
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 13
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0052",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.372853,
+   "lat": 43.137449,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.37161,
+    43.136542,
+    6.374096,
+    43.138356
+   ],
+   "cell": [
+    2563,
+    19270
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 3,
+    "roundabout": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0053",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.414486,
+   "lat": 43.727771,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.413243,
+    43.726873,
+    7.415729,
+    43.72867
+   ],
+   "cell": [
+    2982,
+    19597
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "roundabout": 5,
+    "ground track field": 5,
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0054",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.164659,
+   "lat": 43.472131,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.163416,
+    43.471229,
+    5.165902,
+    43.473033
+   ],
+   "cell": [
+    2077,
+    19455
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "roundabout": 5,
+    "wastewater plant": 5,
+    "substation": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0055",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.861367,
+   "lat": 43.955487,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.860124,
+    43.954593,
+    4.86261,
+    43.956382
+   ],
+   "cell": [
+    1955,
+    19724
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 10,
+    "ground track field": 4
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0056",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.692319,
+   "lat": 44.305217,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.691076,
+    44.304328,
+    4.693562,
+    44.306107
+   ],
+   "cell": [
+    1887,
+    19920
+   ],
+   "seed": "construction site",
+   "cats": {
+    "swimming pool": 4,
+    "construction site": 4
+   },
+   "osm_objects": 57,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0057",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.341164,
+   "lat": 43.347519,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.339921,
+    43.346615,
+    5.342407,
+    43.348423
+   ],
+   "cell": [
+    2148,
+    19386
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 36,
+    "roundabout": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0058",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.484723,
+   "lat": 43.528032,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.48348,
+    43.527131,
+    6.485966,
+    43.528933
+   ],
+   "cell": [
+    2608,
+    19486
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "vehicle": 4,
+    "soccer field": 3,
+    "basketball court": 3,
+    "tennis court": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0059",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.440604,
+   "lat": 44.109195,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.439361,
+    44.108303,
+    5.441847,
+    44.110088
+   ],
+   "cell": [
+    2188,
+    19810
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 118
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0060",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.637627,
+   "lat": 43.618087,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.636384,
+    43.617187,
+    4.63887,
+    43.618987
+   ],
+   "cell": [
+    1865,
+    19536
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 31
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0061",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.400828,
+   "lat": 43.307734,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.399585,
+    43.306829,
+    5.402071,
+    43.308638
+   ],
+   "cell": [
+    2172,
+    19364
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 22,
+    "substation": 1
+   },
+   "osm_objects": 157,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0062",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.441832,
+   "lat": 43.752917,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.440589,
+    43.752019,
+    7.443075,
+    43.753814
+   ],
+   "cell": [
+    2993,
+    19611
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 19,
+    "vehicle": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0063",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.763155,
+   "lat": 43.425206,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.761912,
+    43.424303,
+    6.764398,
+    43.426108
+   ],
+   "cell": [
+    2720,
+    19429
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 16,
+    "bridge": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0064",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.23178,
+   "lat": 43.448673,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.230537,
+    43.44777,
+    5.233023,
+    43.449575
+   ],
+   "cell": [
+    2104,
+    19442
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "swimming pool": 3,
+    "roundabout": 3,
+    "vehicle": 1,
+    "silo": 1
+   },
+   "osm_objects": 55,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0065",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.850794,
+   "lat": 43.115676,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.849551,
+    43.114769,
+    5.852037,
+    43.116583
+   ],
+   "cell": [
+    2353,
+    19258
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 33,
+    "substation": 3
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0066",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.095051,
+   "lat": 43.334863,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.093808,
+    43.333959,
+    5.096294,
+    43.335767
+   ],
+   "cell": [
+    2049,
+    19379
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 33,
+    "solar panel": 3,
+    "roundabout": 2,
+    "substation": 1
+   },
+   "osm_objects": 137,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0067",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.408286,
+   "lat": 43.242574,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.407043,
+    43.241669,
+    5.409529,
+    43.24348
+   ],
+   "cell": [
+    2175,
+    19328
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "swimming pool": 2,
+    "baseball field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 55,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0068",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.122397,
+   "lat": 44.052048,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.121154,
+    44.051155,
+    5.12364,
+    44.052942
+   ],
+   "cell": [
+    2060,
+    19778
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0069",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.954576,
+   "lat": 43.547856,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.953333,
+    43.546955,
+    6.955819,
+    43.548757
+   ],
+   "cell": [
+    2797,
+    19497
+   ],
+   "seed": "airport",
+   "cats": {
+    "vehicle": 2,
+    "airport": 1,
+    "airplane": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0070",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.024813,
+   "lat": 43.128378,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.02357,
+    43.127471,
+    6.026056,
+    43.129285
+   ],
+   "cell": [
+    2423,
+    19265
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 5,
+    "golf field": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0071",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.776843,
+   "lat": 43.849806,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.7756,
+    43.84891,
+    4.778086,
+    43.850703
+   ],
+   "cell": [
+    1921,
+    19665
+   ],
+   "seed": "stadium",
+   "cats": {
+    "solar panel": 16,
+    "swimming pool": 7,
+    "roundabout": 2,
+    "substation": 1,
+    "stadium": 1
+   },
+   "osm_objects": 120,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0072",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.34365,
+   "lat": 43.663064,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.342407,
+    43.662165,
+    5.344893,
+    43.663963
+   ],
+   "cell": [
+    2149,
+    19561
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0073",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.201319,
+   "lat": 43.115676,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.200076,
+    43.114769,
+    6.202562,
+    43.116583
+   ],
+   "cell": [
+    2494,
+    19258
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0074",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.040359,
+   "lat": 43.921475,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.039116,
+    43.92058,
+    5.041602,
+    43.92237
+   ],
+   "cell": [
+    2027,
+    19705
+   ],
+   "seed": "dam",
+   "cats": {
+    "swimming pool": 3,
+    "dam": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0075",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.358566,
+   "lat": 43.302306,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.357323,
+    43.301402,
+    5.359809,
+    43.303211
+   ],
+   "cell": [
+    2155,
+    19361
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0076",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.029785,
+   "lat": 44.440269,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.028542,
+    44.439382,
+    6.031028,
+    44.441157
+   ],
+   "cell": [
+    2425,
+    19996
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 10
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0077",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.655029,
+   "lat": 43.781641,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.653786,
+    43.780744,
+    4.656272,
+    43.782538
+   ],
+   "cell": [
+    1872,
+    19627
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 23,
+    "storage tank": 10
+   },
+   "osm_objects": 43,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0078",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.104995,
+   "lat": 44.273185,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.103752,
+    44.272295,
+    5.106238,
+    44.274075
+   ],
+   "cell": [
+    2053,
+    19902
+   ],
+   "seed": "service area",
+   "cats": {
+    "swimming pool": 2,
+    "service area": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0079",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.640113,
+   "lat": 43.663064,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.63887,
+    43.662165,
+    4.641356,
+    43.663963
+   ],
+   "cell": [
+    1866,
+    19561
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 4,
+    "overpass": 3,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0080",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.104995,
+   "lat": 43.650474,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.103752,
+    43.649574,
+    5.106238,
+    43.651373
+   ],
+   "cell": [
+    2053,
+    19554
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 5,
+    "vehicle": 5
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0081",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.164029,
+   "lat": 43.869524,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.162786,
+    43.868628,
+    6.165272,
+    43.87042
+   ],
+   "cell": [
+    2479,
+    19676
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 4
+   },
+   "osm_objects": 24,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0082",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.917916,
+   "lat": 43.144705,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.916673,
+    43.143798,
+    5.919159,
+    43.145612
+   ],
+   "cell": [
+    2380,
+    19274
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0083",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.004296,
+   "lat": 43.946539,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.003053,
+    43.945644,
+    7.005539,
+    43.947434
+   ],
+   "cell": [
+    2817,
+    19719
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0084",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.363538,
+   "lat": 43.506399,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.362295,
+    43.505498,
+    5.364781,
+    43.507301
+   ],
+   "cell": [
+    2157,
+    19474
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 8,
+    "airplane": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0085",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.980695,
+   "lat": 43.398117,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.979452,
+    43.397214,
+    4.981938,
+    43.39902
+   ],
+   "cell": [
+    2003,
+    19414
+   ],
+   "seed": "harbor",
+   "cats": {
+    "roundabout": 4,
+    "harbor": 2,
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 54,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0086",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.43066,
+   "lat": 43.237141,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.429417,
+    43.236236,
+    5.431903,
+    43.238047
+   ],
+   "cell": [
+    2184,
+    19325
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "tennis court": 6,
+    "ground track field": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0087",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.91543,
+   "lat": 44.226887,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.914187,
+    44.225996,
+    5.916673,
+    44.227777
+   ],
+   "cell": [
+    2379,
+    19876
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 5,
+    "storage tank": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0088",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.995611,
+   "lat": 43.50099,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.994368,
+    43.500088,
+    4.996854,
+    43.501891
+   ],
+   "cell": [
+    2009,
+    19471
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "tennis court": 5,
+    "basketball court": 5,
+    "soccer field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0089",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.378454,
+   "lat": 43.311352,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.377211,
+    43.310447,
+    5.379697,
+    43.312256
+   ],
+   "cell": [
+    2163,
+    19366
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "swimming pool": 1,
+    "substation": 1
+   },
+   "osm_objects": 108,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0090",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.003069,
+   "lat": 43.399923,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.001826,
+    43.39902,
+    5.004312,
+    43.400826
+   ],
+   "cell": [
+    2012,
+    19415
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 40
+   },
+   "osm_objects": 40,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0091",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.420716,
+   "lat": 43.574878,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.419473,
+    43.573977,
+    5.421959,
+    43.575778
+   ],
+   "cell": [
+    2180,
+    19512
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "roundabout": 5,
+    "swimming pool": 4,
+    "soccer field": 4
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0092",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.31879,
+   "lat": 43.553261,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.317547,
+    43.55236,
+    5.320033,
+    43.554162
+   ],
+   "cell": [
+    2139,
+    19500
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 87
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0093",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.552474,
+   "lat": 43.282402,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.551231,
+    43.281497,
+    5.553717,
+    43.283307
+   ],
+   "cell": [
+    2233,
+    19350
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 25,
+    "swimming pool": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0094",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.255382,
+   "lat": 43.702616,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.254139,
+    43.701717,
+    7.256625,
+    43.703514
+   ],
+   "cell": [
+    2918,
+    19583
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 14,
+    "overpass": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0095",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.118652,
+   "lat": 43.591085,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.117409,
+    43.590184,
+    7.119895,
+    43.591985
+   ],
+   "cell": [
+    2863,
+    19521
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 15,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0096",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.33742,
+   "lat": 43.781641,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.336177,
+    43.780744,
+    7.338663,
+    43.782538
+   ],
+   "cell": [
+    2951,
+    19627
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "bridge": 5,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0097",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.993125,
+   "lat": 43.594686,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.991882,
+    43.593785,
+    4.994368,
+    43.595586
+   ],
+   "cell": [
+    2008,
+    19523
+   ],
+   "seed": "substation",
+   "cats": {
+    "solar panel": 8,
+    "substation": 6,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0098",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.042845,
+   "lat": 44.034178,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.041602,
+    44.033285,
+    5.044088,
+    44.035072
+   ],
+   "cell": [
+    2028,
+    19768
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 38
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0099",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.576705,
+   "lat": 43.267922,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.575462,
+    43.267017,
+    6.577948,
+    43.268828
+   ],
+   "cell": [
+    2645,
+    19342
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 34,
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 127,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0100",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.896171,
+   "lat": 43.901775,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.894928,
+    43.900879,
+    4.897414,
+    43.90267
+   ],
+   "cell": [
+    1969,
+    19694
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 4,
+    "solar panel": 2,
+    "baseball field": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0101",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.279014,
+   "lat": 43.380051,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.277771,
+    43.379148,
+    5.280257,
+    43.380954
+   ],
+   "cell": [
+    2123,
+    19404
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0102",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.313818,
+   "lat": 43.645077,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.312575,
+    43.644178,
+    5.315061,
+    43.645977
+   ],
+   "cell": [
+    2137,
+    19551
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "helipad": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0103",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.774357,
+   "lat": 43.908939,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.773114,
+    43.908044,
+    4.7756,
+    43.909835
+   ],
+   "cell": [
+    1920,
+    19698
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 1,
+    "greenhouse": 1,
+    "golf field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0104",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.660001,
+   "lat": 43.808558,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.658758,
+    43.807661,
+    4.661244,
+    43.809455
+   ],
+   "cell": [
+    1874,
+    19642
+   ],
+   "seed": "stadium",
+   "cats": {
+    "substation": 1,
+    "basketball court": 1,
+    "stadium": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0105",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.470436,
+   "lat": 43.457696,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.469193,
+    43.456794,
+    5.471679,
+    43.458598
+   ],
+   "cell": [
+    2200,
+    19447
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2,
+    "swimming pool": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0106",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.016726,
+   "lat": 43.544252,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.015483,
+    43.543351,
+    7.017969,
+    43.545153
+   ],
+   "cell": [
+    2822,
+    19495
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "helipad": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0107",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.35608,
+   "lat": 43.708007,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.354837,
+    43.707108,
+    5.357323,
+    43.708906
+   ],
+   "cell": [
+    2154,
+    19586
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "swimming pool": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0108",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.60468,
+   "lat": 43.284212,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.603437,
+    43.283307,
+    5.605923,
+    43.285117
+   ],
+   "cell": [
+    2254,
+    19351
+   ],
+   "seed": "crane",
+   "cats": {
+    "vehicle": 4,
+    "crane": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0109",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.955206,
+   "lat": 44.171637,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.953963,
+    44.170745,
+    5.956449,
+    44.172528
+   ],
+   "cell": [
+    2395,
+    19845
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0110",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.954576,
+   "lat": 43.650474,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.953333,
+    43.649574,
+    6.955819,
+    43.651373
+   ],
+   "cell": [
+    2797,
+    19554
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 17,
+    "swimming pool": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 44,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0111",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.958321,
+   "lat": 44.310554,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.957078,
+    44.309665,
+    4.959564,
+    44.311443
+   ],
+   "cell": [
+    1994,
+    19923
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0112",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.768756,
+   "lat": 43.144705,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.767513,
+    43.143798,
+    5.769999,
+    43.145612
+   ],
+   "cell": [
+    2320,
+    19274
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 4,
+    "toll station": 3,
+    "overpass": 3,
+    "bridge": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0113",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.015499,
+   "lat": 43.389085,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.014256,
+    43.388181,
+    5.016742,
+    43.389988
+   ],
+   "cell": [
+    2017,
+    19409
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 6
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0114",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.129225,
+   "lat": 43.244385,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.127982,
+    43.24348,
+    6.130468,
+    43.245291
+   ],
+   "cell": [
+    2465,
+    19329
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 4
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0115",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.290186,
+   "lat": 43.715195,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.288943,
+    43.714296,
+    7.291429,
+    43.716093
+   ],
+   "cell": [
+    2932,
+    19590
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 8,
+    "tennis court": 2,
+    "water tower": 1,
+    "vehicle": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0116",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.131711,
+   "lat": 43.342095,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.130468,
+    43.341191,
+    6.132954,
+    43.342999
+   ],
+   "cell": [
+    2466,
+    19383
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0117",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.459863,
+   "lat": 43.021238,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.45862,
+    43.020329,
+    6.461106,
+    43.022147
+   ],
+   "cell": [
+    2598,
+    19206
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 9,
+    "airport": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0118",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.159057,
+   "lat": 43.084818,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.157814,
+    43.08391,
+    6.1603,
+    43.085726
+   ],
+   "cell": [
+    2477,
+    19241
+   ],
+   "seed": "harbor",
+   "cats": {
+    "roundabout": 3,
+    "harbor": 2,
+    "substation": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0119",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.24421,
+   "lat": 43.446868,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.242967,
+    43.445965,
+    5.245453,
+    43.44777
+   ],
+   "cell": [
+    2109,
+    19441
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "vehicle": 5,
+    "swimming pool": 3,
+    "ground track field": 3,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0120",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.766899,
+   "lat": 43.828289,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.765656,
+    43.827392,
+    4.768142,
+    43.829185
+   ],
+   "cell": [
+    1917,
+    19653
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 5
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0121",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.118652,
+   "lat": 43.576679,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.117409,
+    43.575778,
+    7.119895,
+    43.577579
+   ],
+   "cell": [
+    2863,
+    19513
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 6,
+    "swimming pool": 3,
+    "roundabout": 1
+   },
+   "osm_objects": 64,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0122",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.710949,
+   "lat": 43.394504,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.709706,
+    43.393601,
+    6.712192,
+    43.395407
+   ],
+   "cell": [
+    2699,
+    19412
+   ],
+   "seed": "construction site",
+   "cats": {
+    "swimming pool": 3,
+    "construction site": 3
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0123",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.179575,
+   "lat": 43.491973,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.178332,
+    43.491071,
+    5.180818,
+    43.492874
+   ],
+   "cell": [
+    2083,
+    19466
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 34
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0124",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.044701,
+   "lat": 43.148332,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.043458,
+    43.147425,
+    6.045944,
+    43.149239
+   ],
+   "cell": [
+    2431,
+    19276
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "tennis court": 5,
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0125",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.193232,
+   "lat": 43.704413,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.191989,
+    43.703514,
+    7.194475,
+    43.705311
+   ],
+   "cell": [
+    2893,
+    19584
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 47,
+    "vehicle": 1,
+    "stadium": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0126",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.482866,
+   "lat": 43.445063,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.481623,
+    43.444161,
+    5.484109,
+    43.445965
+   ],
+   "cell": [
+    2205,
+    19440
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 18,
+    "roundabout": 4,
+    "substation": 3,
+    "swimming pool": 2
+   },
+   "osm_objects": 70,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0127",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.801703,
+   "lat": 43.941169,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.80046,
+    43.940274,
+    4.802946,
+    43.942064
+   ],
+   "cell": [
+    1931,
+    19716
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 14,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0128",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.366024,
+   "lat": 43.427011,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.364781,
+    43.426108,
+    5.367267,
+    43.427914
+   ],
+   "cell": [
+    2158,
+    19430
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 15,
+    "swimming pool": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0129",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.880626,
+   "lat": 43.128378,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.879383,
+    43.127471,
+    5.881869,
+    43.129285
+   ],
+   "cell": [
+    2365,
+    19265
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "vehicle": 5,
+    "swimming pool": 2,
+    "toll station": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0130",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.438118,
+   "lat": 43.52623,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.436875,
+    43.525329,
+    5.439361,
+    43.527131
+   ],
+   "cell": [
+    2187,
+    19485
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "roundabout": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0131",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.032271,
+   "lat": 43.108417,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.031028,
+    43.107509,
+    6.033514,
+    43.109324
+   ],
+   "cell": [
+    2426,
+    19254
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 18,
+    "solar panel": 7,
+    "swimming pool": 3,
+    "roundabout": 3,
+    "substation": 2
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0132",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.594107,
+   "lat": 43.286022,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.592864,
+    43.285117,
+    6.59535,
+    43.286926
+   ],
+   "cell": [
+    2652,
+    19352
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 39,
+    "substation": 1
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0133",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.607166,
+   "lat": 43.202721,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.605923,
+    43.201814,
+    5.608409,
+    43.203627
+   ],
+   "cell": [
+    2255,
+    19306
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "substation": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0134",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.574219,
+   "lat": 44.903456,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.572976,
+    44.902576,
+    6.575462,
+    44.904337
+   ],
+   "cell": [
+    2644,
+    20258
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0135",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.906115,
+   "lat": 44.337231,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.904872,
+    44.336342,
+    4.907358,
+    44.33812
+   ],
+   "cell": [
+    1973,
+    19938
+   ],
+   "seed": "airport",
+   "cats": {
+    "airplane": 2,
+    "airport": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0136",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.095051,
+   "lat": 43.923266,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.093808,
+    43.92237,
+    5.096294,
+    43.924161
+   ],
+   "cell": [
+    2049,
+    19706
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 1,
+    "golf field": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0137",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.146627,
+   "lat": 43.119305,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.145384,
+    43.118398,
+    6.14787,
+    43.120213
+   ],
+   "cell": [
+    2472,
+    19260
+   ],
+   "seed": "stadium",
+   "cats": {
+    "swimming pool": 18,
+    "substation": 2,
+    "vehicle": 2,
+    "stadium": 1
+   },
+   "osm_objects": 74,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0138",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.623939,
+   "lat": 43.251628,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.622696,
+    43.250723,
+    6.625182,
+    43.252534
+   ],
+   "cell": [
+    2664,
+    19333
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0139",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.673659,
+   "lat": 43.200908,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.672416,
+    43.200002,
+    6.674902,
+    43.201814
+   ],
+   "cell": [
+    2684,
+    19305
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0140",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.499639,
+   "lat": 44.836506,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.498396,
+    44.835625,
+    6.500882,
+    44.837388
+   ],
+   "cell": [
+    2614,
+    20220
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "wastewater plant": 1,
+    "substation": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0141",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.426916,
+   "lat": 43.73316,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.425673,
+    43.732262,
+    7.428159,
+    43.734059
+   ],
+   "cell": [
+    2987,
+    19600
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0142",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.962664,
+   "lat": 44.03954,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.961421,
+    44.038646,
+    5.963907,
+    44.040433
+   ],
+   "cell": [
+    2398,
+    19771
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0143",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.861367,
+   "lat": 43.421594,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.860124,
+    43.420692,
+    4.86261,
+    43.422497
+   ],
+   "cell": [
+    1955,
+    19427
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 24
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0144",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.097537,
+   "lat": 44.217979,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.096294,
+    44.217088,
+    5.09878,
+    44.21887
+   ],
+   "cell": [
+    2050,
+    19871
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 3,
+    "tennis court": 1,
+    "basketball court": 1,
+    "swimming pool": 1,
+    "roundabout": 1,
+    "service area": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0145",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.738924,
+   "lat": 43.700818,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.737681,
+    43.69992,
+    5.740167,
+    43.701717
+   ],
+   "cell": [
+    2308,
+    19582
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 5,
+    "overpass": 3,
+    "bridge": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0146",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.100023,
+   "lat": 43.394504,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.09878,
+    43.393601,
+    5.101266,
+    43.395407
+   ],
+   "cell": [
+    2051,
+    19412
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0147",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.216864,
+   "lat": 43.445063,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.215621,
+    43.444161,
+    5.218107,
+    43.445965
+   ],
+   "cell": [
+    2098,
+    19440
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3,
+    "roundabout": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0148",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.86571,
+   "lat": 43.146519,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.864467,
+    43.145612,
+    5.866953,
+    43.147425
+   ],
+   "cell": [
+    2359,
+    19275
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0149",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.047817,
+   "lat": 43.917894,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.046574,
+    43.916998,
+    5.04906,
+    43.918789
+   ],
+   "cell": [
+    2030,
+    19703
+   ],
+   "seed": "train station",
+   "cats": {
+    "roundabout": 10,
+    "vehicle": 3,
+    "bridge": 2,
+    "swimming pool": 2,
+    "train station": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0150",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.853909,
+   "lat": 44.141316,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.852666,
+    44.140424,
+    4.855152,
+    44.142208
+   ],
+   "cell": [
+    1952,
+    19828
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 7,
+    "vehicle": 1,
+    "airplane": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0151",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.353594,
+   "lat": 43.231708,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.352351,
+    43.230802,
+    5.354837,
+    43.232613
+   ],
+   "cell": [
+    2153,
+    19322
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "swimming pool": 1,
+    "substation": 1
+   },
+   "osm_objects": 168,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0152",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.460492,
+   "lat": 43.52623,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.459249,
+    43.525329,
+    5.461735,
+    43.527131
+   ],
+   "cell": [
+    2196,
+    19485
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "roundabout": 6,
+    "swimming pool": 4,
+    "vehicle": 3,
+    "ground track field": 3,
+    "substation": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0153",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.7787,
+   "lat": 43.785231,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.777457,
+    43.784333,
+    5.779943,
+    43.786128
+   ],
+   "cell": [
+    2324,
+    19629
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 4
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0154",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.378454,
+   "lat": 43.734957,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.377211,
+    43.734059,
+    5.379697,
+    43.735855
+   ],
+   "cell": [
+    2163,
+    19601
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "vehicle": 2,
+    "soccer field": 1,
+    "tennis court": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0155",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.536929,
+   "lat": 43.248007,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.535686,
+    43.247102,
+    6.538172,
+    43.248912
+   ],
+   "cell": [
+    2629,
+    19331
+   ],
+   "seed": "construction site",
+   "cats": {
+    "solar panel": 14,
+    "substation": 3,
+    "vehicle": 2,
+    "construction site": 2,
+    "roundabout": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0156",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.930975,
+   "lat": 44.285644,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.929732,
+    44.284754,
+    4.932218,
+    44.286534
+   ],
+   "cell": [
+    1983,
+    19909
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 20,
+    "vehicle": 6,
+    "swimming pool": 1
+   },
+   "osm_objects": 124,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0157",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.390884,
+   "lat": 43.504596,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.389641,
+    43.503694,
+    5.392127,
+    43.505498
+   ],
+   "cell": [
+    2168,
+    19473
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "tennis court": 3,
+    "basketball court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0158",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.025443,
+   "lat": 43.394504,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.0242,
+    43.393601,
+    5.026686,
+    43.395407
+   ],
+   "cell": [
+    2021,
+    19412
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 62
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0159",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.082621,
+   "lat": 43.657668,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.081378,
+    43.656769,
+    5.083864,
+    43.658568
+   ],
+   "cell": [
+    2044,
+    19558
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 24,
+    "swimming pool": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0160",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.572362,
+   "lat": 43.304116,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.571119,
+    43.303211,
+    5.573605,
+    43.30502
+   ],
+   "cell": [
+    2241,
+    19362
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 9,
+    "roundabout": 9,
+    "swimming pool": 1,
+    "overpass": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0161",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.390884,
+   "lat": 43.266112,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.389641,
+    43.265207,
+    5.392127,
+    43.267017
+   ],
+   "cell": [
+    2168,
+    19341
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 14,
+    "swimming pool": 2
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0162",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.470436,
+   "lat": 43.305925,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.469193,
+    43.30502,
+    5.471679,
+    43.306829
+   ],
+   "cell": [
+    2200,
+    19363
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 18,
+    "vehicle": 3
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0163",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.54253,
+   "lat": 43.213592,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.541287,
+    43.212686,
+    5.543773,
+    43.214498
+   ],
+   "cell": [
+    2229,
+    19312
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "swimming pool": 2,
+    "roundabout": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 121,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0164",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.114939,
+   "lat": 44.060981,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.113696,
+    44.060088,
+    5.116182,
+    44.061874
+   ],
+   "cell": [
+    2057,
+    19783
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 23,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0165",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.11368,
+   "lat": 43.634283,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.112437,
+    43.633383,
+    7.114923,
+    43.635182
+   ],
+   "cell": [
+    2861,
+    19545
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 36,
+    "vehicle": 1
+   },
+   "osm_objects": 107,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0166",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.193232,
+   "lat": 43.690034,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.191989,
+    43.689135,
+    7.194475,
+    43.690933
+   ],
+   "cell": [
+    2893,
+    19576
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0167",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.015499,
+   "lat": 43.987692,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.014256,
+    43.986797,
+    5.016742,
+    43.988586
+   ],
+   "cell": [
+    2017,
+    19742
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0168",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.923517,
+   "lat": 44.180551,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.922274,
+    44.17966,
+    4.92476,
+    44.181443
+   ],
+   "cell": [
+    1980,
+    19850
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0169",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.206921,
+   "lat": 43.70621,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.205678,
+    43.705311,
+    5.208164,
+    43.707108
+   ],
+   "cell": [
+    2094,
+    19585
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 3,
+    "golf field": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0170",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.065219,
+   "lat": 43.998423,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.063976,
+    43.997529,
+    5.066462,
+    43.999317
+   ],
+   "cell": [
+    2037,
+    19748
+   ],
+   "seed": "stadium",
+   "cats": {
+    "swimming pool": 1,
+    "vehicle": 1,
+    "stadium": 1,
+    "bridge": 1
+   },
+   "osm_objects": 54,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0171",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.46795,
+   "lat": 43.347519,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.466707,
+    43.346615,
+    5.469193,
+    43.348423
+   ],
+   "cell": [
+    2199,
+    19386
+   ],
+   "seed": "windmill",
+   "cats": {
+    "swimming pool": 2,
+    "vehicle": 2,
+    "roundabout": 1,
+    "windmill": 1,
+    "soccer field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0172",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.536929,
+   "lat": 43.173719,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.535686,
+    43.172813,
+    6.538172,
+    43.174626
+   ],
+   "cell": [
+    2629,
+    19290
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0173",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.443719,
+   "lat": 43.455892,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.442476,
+    43.454989,
+    4.444962,
+    43.456794
+   ],
+   "cell": [
+    1787,
+    19446
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "construction site": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0174",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.521384,
+   "lat": 43.783436,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.520141,
+    43.782538,
+    7.522627,
+    43.784333
+   ],
+   "cell": [
+    3025,
+    19628
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2,
+    "harbor": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0175",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.846451,
+   "lat": 44.11098,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.845208,
+    44.110088,
+    4.847694,
+    44.111873
+   ],
+   "cell": [
+    1949,
+    19811
+   ],
+   "seed": "toll station",
+   "cats": {
+    "roundabout": 5,
+    "vehicle": 4,
+    "toll station": 3,
+    "substation": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0176",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.893685,
+   "lat": 43.4234,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.892442,
+    43.422497,
+    4.894928,
+    43.424303
+   ],
+   "cell": [
+    1968,
+    19428
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 14,
+    "storage tank": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0177",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.085107,
+   "lat": 43.928637,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.083864,
+    43.927742,
+    5.08635,
+    43.929532
+   ],
+   "cell": [
+    2045,
+    19709
+   ],
+   "seed": "service area",
+   "cats": {
+    "swimming pool": 2,
+    "service area": 1,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0178",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.338678,
+   "lat": 43.365594,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.337435,
+    43.364691,
+    5.339921,
+    43.366498
+   ],
+   "cell": [
+    2147,
+    19396
+   ],
+   "seed": "overpass",
+   "cats": {
+    "swimming pool": 5,
+    "vehicle": 3,
+    "bridge": 2,
+    "overpass": 2,
+    "substation": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0179",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.005555,
+   "lat": 43.385471,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.004312,
+    43.384568,
+    5.006798,
+    43.386375
+   ],
+   "cell": [
+    2013,
+    19407
+   ],
+   "seed": "chimney",
+   "cats": {
+    "storage tank": 6,
+    "chimney": 3
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0180",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.930346,
+   "lat": 44.282085,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.929103,
+    44.281195,
+    5.931589,
+    44.282975
+   ],
+   "cell": [
+    2385,
+    19907
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0181",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.953349,
+   "lat": 43.520822,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.952106,
+    43.519921,
+    4.954592,
+    43.521723
+   ],
+   "cell": [
+    1992,
+    19482
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0182",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.876283,
+   "lat": 44.005576,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.87504,
+    44.004681,
+    4.877526,
+    44.00647
+   ],
+   "cell": [
+    1961,
+    19752
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 8,
+    "roundabout": 4,
+    "vehicle": 4,
+    "train station": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 64,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0183",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.786158,
+   "lat": 43.249818,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.784915,
+    43.248912,
+    5.787401,
+    43.250723
+   ],
+   "cell": [
+    2327,
+    19332
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4,
+    "vehicle": 3,
+    "roundabout": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0184",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.285214,
+   "lat": 43.693629,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.283971,
+    43.69273,
+    7.286457,
+    43.694528
+   ],
+   "cell": [
+    2930,
+    19578
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "crane": 1,
+    "helipad": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0185",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.829049,
+   "lat": 44.132395,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.827806,
+    44.131503,
+    4.830292,
+    44.133288
+   ],
+   "cell": [
+    1942,
+    19823
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "vehicle": 5,
+    "roundabout": 3,
+    "ground track field": 2,
+    "swimming pool": 2,
+    "soccer field": 1,
+    "substation": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0186",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.815361,
+   "lat": 43.770871,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.814118,
+    43.769973,
+    6.816604,
+    43.771768
+   ],
+   "cell": [
+    2741,
+    19621
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 4
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0187",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.413258,
+   "lat": 43.479347,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.412015,
+    43.478445,
+    5.414501,
+    43.480249
+   ],
+   "cell": [
+    2177,
+    19459
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2,
+    "vehicle": 2,
+    "ground track field": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0188",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.366024,
+   "lat": 43.329438,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.364781,
+    43.328534,
+    5.367267,
+    43.330342
+   ],
+   "cell": [
+    2158,
+    19376
+   ],
+   "seed": "construction site",
+   "cats": {
+    "roundabout": 6,
+    "construction site": 2,
+    "chimney": 1,
+    "substation": 1
+   },
+   "osm_objects": 106,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0189",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.44309,
+   "lat": 43.774461,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.441847,
+    43.773564,
+    5.444333,
+    43.775359
+   ],
+   "cell": [
+    2189,
+    19623
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 22,
+    "vehicle": 2
+   },
+   "osm_objects": 43,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0190",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.01487,
+   "lat": 43.113861,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.013627,
+    43.112954,
+    6.016112,
+    43.114769
+   ],
+   "cell": [
+    2419,
+    19257
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0191",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.203176,
+   "lat": 43.661265,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.201933,
+    43.660366,
+    7.204419,
+    43.662165
+   ],
+   "cell": [
+    2897,
+    19560
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 61
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0192",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.203176,
+   "lat": 43.774461,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.201933,
+    43.773564,
+    7.204419,
+    43.775359
+   ],
+   "cell": [
+    2897,
+    19623
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 29
+   },
+   "osm_objects": 55,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0193",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.814133,
+   "lat": 43.941169,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.81289,
+    43.940274,
+    4.815376,
+    43.942064
+   ],
+   "cell": [
+    1936,
+    19716
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 10,
+    "vehicle": 3,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 140,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0194",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.415744,
+   "lat": 43.567673,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.414501,
+    43.566772,
+    5.416987,
+    43.568574
+   ],
+   "cell": [
+    2178,
+    19508
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 14,
+    "swimming pool": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0195",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.781186,
+   "lat": 43.826495,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.779943,
+    43.825598,
+    5.782429,
+    43.827392
+   ],
+   "cell": [
+    2325,
+    19652
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 15,
+    "vehicle": 3,
+    "swimming pool": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0196",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.104995,
+   "lat": 43.331246,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.103752,
+    43.330342,
+    5.106238,
+    43.33215
+   ],
+   "cell": [
+    2053,
+    19377
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "swimming pool": 3
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0197",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.59225,
+   "lat": 43.200908,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.591007,
+    43.200002,
+    5.593493,
+    43.201814
+   ],
+   "cell": [
+    2249,
+    19305
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 26,
+    "substation": 2
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0198",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.875024,
+   "lat": 43.520822,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.873781,
+    43.519921,
+    6.876267,
+    43.521723
+   ],
+   "cell": [
+    2765,
+    19482
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 30,
+    "substation": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 119,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0199",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.817847,
+   "lat": 43.421594,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.816604,
+    43.420692,
+    6.819089,
+    43.422497
+   ],
+   "cell": [
+    2742,
+    19427
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0200",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.024813,
+   "lat": 43.119305,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.02357,
+    43.118398,
+    6.026056,
+    43.120213
+   ],
+   "cell": [
+    2423,
+    19260
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0201",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.609023,
+   "lat": 44.386996,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.60778,
+    44.386108,
+    6.610266,
+    44.387885
+   ],
+   "cell": [
+    2658,
+    19966
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0202",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.773099,
+   "lat": 43.443258,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.771856,
+    43.442356,
+    6.774342,
+    43.444161
+   ],
+   "cell": [
+    2724,
+    19439
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0203",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.96452,
+   "lat": 43.553261,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.963277,
+    43.55236,
+    6.965763,
+    43.554162
+   ],
+   "cell": [
+    2801,
+    19500
+   ],
+   "seed": "stadium",
+   "cats": {
+    "roundabout": 4,
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0204",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.266584,
+   "lat": 43.648675,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.265341,
+    43.647775,
+    5.267827,
+    43.649574
+   ],
+   "cell": [
+    2118,
+    19553
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 3,
+    "windmill": 1,
+    "swimming pool": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0205",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.930346,
+   "lat": 43.117491,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.929103,
+    43.116583,
+    5.931589,
+    43.118398
+   ],
+   "cell": [
+    2385,
+    19259
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0206",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.223693,
+   "lat": 43.819321,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.22245,
+    43.818424,
+    6.224936,
+    43.820218
+   ],
+   "cell": [
+    2503,
+    19648
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0207",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.597222,
+   "lat": 43.286022,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.595979,
+    43.285117,
+    5.598465,
+    43.286926
+   ],
+   "cell": [
+    2251,
+    19352
+   ],
+   "seed": "crane",
+   "cats": {
+    "storage tank": 2,
+    "vehicle": 2,
+    "crane": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0208",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.502754,
+   "lat": 43.661265,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.501511,
+    43.660366,
+    5.503997,
+    43.662165
+   ],
+   "cell": [
+    2213,
+    19560
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 5
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0209",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.798588,
+   "lat": 43.742141,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.797345,
+    43.741243,
+    5.799831,
+    43.743039
+   ],
+   "cell": [
+    2332,
+    19605
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 16
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0210",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.047187,
+   "lat": 43.133821,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.045944,
+    43.132913,
+    6.04843,
+    43.134728
+   ],
+   "cell": [
+    2432,
+    19268
+   ],
+   "seed": "service area",
+   "cats": {
+    "greenhouse": 5,
+    "service area": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0211",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.688575,
+   "lat": 43.459501,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.687332,
+    43.458598,
+    6.689818,
+    43.460403
+   ],
+   "cell": [
+    2690,
+    19448
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0212",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.385912,
+   "lat": 43.419789,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.384669,
+    43.418886,
+    5.387155,
+    43.420692
+   ],
+   "cell": [
+    2166,
+    19426
+   ],
+   "seed": "chimney",
+   "cats": {
+    "storage tank": 10,
+    "chimney": 3
+   },
+   "osm_objects": 37,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0213",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.928489,
+   "lat": 43.504596,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.927246,
+    43.503694,
+    4.929732,
+    43.505498
+   ],
+   "cell": [
+    1982,
+    19473
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0214",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.717179,
+   "lat": 43.645077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.715936,
+    43.644178,
+    4.718422,
+    43.645977
+   ],
+   "cell": [
+    1897,
+    19551
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 6,
+    "swimming pool": 3,
+    "water tower": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 85,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0215",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.415744,
+   "lat": 43.320395,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.414501,
+    43.319491,
+    5.416987,
+    43.3213
+   ],
+   "cell": [
+    2178,
+    19371
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 2,
+    "roundabout": 1,
+    "vehicle": 1,
+    "train station": 1
+   },
+   "osm_objects": 68,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0216",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.117425,
+   "lat": 43.636082,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.116182,
+    43.635182,
+    5.118668,
+    43.636981
+   ],
+   "cell": [
+    2058,
+    19546
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4,
+    "substation": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0217",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.883112,
+   "lat": 43.101157,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.881869,
+    43.100249,
+    5.884355,
+    43.102064
+   ],
+   "cell": [
+    2366,
+    19250
+   ],
+   "seed": "harbor",
+   "cats": {
+    "roundabout": 10,
+    "harbor": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0218",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.415744,
+   "lat": 44.091343,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.414501,
+    44.09045,
+    5.416987,
+    44.092235
+   ],
+   "cell": [
+    2178,
+    19800
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "vehicle": 4,
+    "ground track field": 3,
+    "swimming pool": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 50,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0219",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.139799,
+   "lat": 44.012728,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.138556,
+    44.011834,
+    5.141042,
+    44.013622
+   ],
+   "cell": [
+    2067,
+    19756
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 4
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0220",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.45552,
+   "lat": 43.466718,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.454277,
+    43.465816,
+    5.456763,
+    43.46762
+   ],
+   "cell": [
+    2194,
+    19452
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2,
+    "bridge": 2,
+    "ground track field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0221",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.910458,
+   "lat": 43.130192,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.909215,
+    43.129285,
+    5.911701,
+    43.131099
+   ],
+   "cell": [
+    2377,
+    19266
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 114,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0222",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.013013,
+   "lat": 43.37463,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.01177,
+    43.373727,
+    5.014256,
+    43.375534
+   ],
+   "cell": [
+    2016,
+    19401
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 25
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0223",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.425688,
+   "lat": 43.244385,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.424445,
+    43.24348,
+    5.426931,
+    43.245291
+   ],
+   "cell": [
+    2182,
+    19329
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "vehicle": 5,
+    "soccer field": 3,
+    "swimming pool": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0224",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.193232,
+   "lat": 43.711601,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.191989,
+    43.710703,
+    7.194475,
+    43.712499
+   ],
+   "cell": [
+    2893,
+    19588
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 31,
+    "vehicle": 3,
+    "roundabout": 2,
+    "swimming pool": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0225",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.666201,
+   "lat": 43.428817,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.664958,
+    43.427914,
+    6.667444,
+    43.429719
+   ],
+   "cell": [
+    2681,
+    19431
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 21,
+    "swimming pool": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0226",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.39337,
+   "lat": 43.314969,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.392127,
+    43.314065,
+    5.394613,
+    43.315874
+   ],
+   "cell": [
+    2169,
+    19368
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 14,
+    "vehicle": 1
+   },
+   "osm_objects": 61,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0227",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.18826,
+   "lat": 43.745733,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.187017,
+    43.744835,
+    7.189503,
+    43.746631
+   ],
+   "cell": [
+    2891,
+    19607
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 14,
+    "swimming pool": 3
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0228",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.947118,
+   "lat": 43.643278,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.945875,
+    43.642379,
+    6.948361,
+    43.644178
+   ],
+   "cell": [
+    2794,
+    19550
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 18,
+    "vehicle": 3
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0229",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.470436,
+   "lat": 43.452282,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.469193,
+    43.45138,
+    5.471679,
+    43.453185
+   ],
+   "cell": [
+    2200,
+    19444
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 5,
+    "roundabout": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0230",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.843336,
+   "lat": 43.115676,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.842093,
+    43.114769,
+    5.844579,
+    43.116583
+   ],
+   "cell": [
+    2350,
+    19258
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 28
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0231",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.734581,
+   "lat": 43.41076,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.733338,
+    43.409857,
+    4.735824,
+    43.411663
+   ],
+   "cell": [
+    1904,
+    19421
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 29,
+    "solar panel": 3
+   },
+   "osm_objects": 118,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0232",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.215606,
+   "lat": 43.661265,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.214363,
+    43.660366,
+    7.216849,
+    43.662165
+   ],
+   "cell": [
+    2902,
+    19560
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0233",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.801703,
+   "lat": 43.73316,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.80046,
+    43.732262,
+    4.802946,
+    43.734059
+   ],
+   "cell": [
+    1931,
+    19600
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0234",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.834021,
+   "lat": 43.783436,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.832778,
+    43.782538,
+    4.835264,
+    43.784333
+   ],
+   "cell": [
+    1944,
+    19628
+   ],
+   "seed": "stadium",
+   "cats": {
+    "swimming pool": 4,
+    "stadium": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 87,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0235",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.131711,
+   "lat": 43.654071,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.130468,
+    43.653172,
+    6.132954,
+    43.65497
+   ],
+   "cell": [
+    2466,
+    19556
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 82,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0236",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.079505,
+   "lat": 43.086634,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.078262,
+    43.085726,
+    6.080748,
+    43.087542
+   ],
+   "cell": [
+    2445,
+    19242
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0237",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.743896,
+   "lat": 43.716992,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.742653,
+    43.716093,
+    5.745139,
+    43.71789
+   ],
+   "cell": [
+    2310,
+    19591
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0238",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.128596,
+   "lat": 43.589284,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.127353,
+    43.588384,
+    7.129839,
+    43.590184
+   ],
+   "cell": [
+    2867,
+    19520
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0239",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.728351,
+   "lat": 43.468522,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.727108,
+    43.46762,
+    6.729594,
+    43.469424
+   ],
+   "cell": [
+    2706,
+    19453
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0240",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.38094,
+   "lat": 43.32763,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.379697,
+    43.326725,
+    5.382183,
+    43.328534
+   ],
+   "cell": [
+    2164,
+    19375
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8,
+    "storage tank": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0241",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.888713,
+   "lat": 44.021666,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.88747,
+    44.020773,
+    4.889956,
+    44.02256
+   ],
+   "cell": [
+    1966,
+    19761
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 4,
+    "service area": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0242",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.39337,
+   "lat": 43.282402,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.392127,
+    43.281497,
+    5.394613,
+    43.283307
+   ],
+   "cell": [
+    2169,
+    19350
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 4,
+    "toll station": 2,
+    "overpass": 2,
+    "bridge": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0243",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.195718,
+   "lat": 43.833669,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.194475,
+    43.832772,
+    7.196961,
+    43.834565
+   ],
+   "cell": [
+    2894,
+    19656
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0244",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.087593,
+   "lat": 44.023454,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.08635,
+    44.02256,
+    5.088836,
+    44.024348
+   ],
+   "cell": [
+    2046,
+    19762
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 14,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0245",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.982552,
+   "lat": 43.839048,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.981309,
+    43.838152,
+    5.983795,
+    43.839945
+   ],
+   "cell": [
+    2406,
+    19659
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 4,
+    "roundabout": 3,
+    "swimming pool": 2,
+    "substation": 1,
+    "water tower": 1
+   },
+   "osm_objects": 166,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0246",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.321276,
+   "lat": 43.363787,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.320033,
+    43.362883,
+    5.322519,
+    43.364691
+   ],
+   "cell": [
+    2140,
+    19395
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 4,
+    "swimming pool": 3,
+    "substation": 2,
+    "train station": 1
+   },
+   "osm_objects": 148,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0247",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.377825,
+   "lat": 43.383665,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.376582,
+    43.382761,
+    6.379068,
+    43.384568
+   ],
+   "cell": [
+    2565,
+    19406
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4,
+    "airplane": 2
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0248",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.937804,
+   "lat": 43.73316,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.936561,
+    43.732262,
+    5.939047,
+    43.734059
+   ],
+   "cell": [
+    2388,
+    19600
+   ],
+   "seed": "harbor",
+   "cats": {
+    "vehicle": 2,
+    "harbor": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0249",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.395856,
+   "lat": 43.334863,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.394613,
+    43.333959,
+    5.397099,
+    43.335767
+   ],
+   "cell": [
+    2170,
+    19379
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3,
+    "tennis court": 2,
+    "swimming pool": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0250",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.302616,
+   "lat": 43.709804,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.301373,
+    43.708906,
+    7.303859,
+    43.710703
+   ],
+   "cell": [
+    2937,
+    19587
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "swimming pool": 6,
+    "wastewater plant": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0251",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.811647,
+   "lat": 44.128827,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.810404,
+    44.127935,
+    4.81289,
+    44.129719
+   ],
+   "cell": [
+    1935,
+    19821
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "swimming pool": 4,
+    "basketball court": 3,
+    "substation": 1,
+    "ground track field": 1,
+    "soccer field": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0252",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.420716,
+   "lat": 43.340287,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.419473,
+    43.339383,
+    5.421959,
+    43.341191
+   ],
+   "cell": [
+    2180,
+    19382
+   ],
+   "seed": "construction site",
+   "cats": {
+    "roundabout": 7,
+    "solar panel": 3,
+    "construction site": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0253",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.107481,
+   "lat": 44.025241,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.106238,
+    44.024348,
+    5.108724,
+    44.026135
+   ],
+   "cell": [
+    2054,
+    19763
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 13,
+    "substation": 2,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0254",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.922258,
+   "lat": 43.912521,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.921015,
+    43.911626,
+    6.923501,
+    43.913416
+   ],
+   "cell": [
+    2784,
+    19700
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "swimming pool": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0255",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.44309,
+   "lat": 43.296879,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.441847,
+    43.295974,
+    5.444333,
+    43.297783
+   ],
+   "cell": [
+    2189,
+    19358
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 37,
+    "vehicle": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0256",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.047187,
+   "lat": 43.117491,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.045944,
+    43.116583,
+    6.04843,
+    43.118398
+   ],
+   "cell": [
+    2432,
+    19259
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 20,
+    "swimming pool": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0257",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.267812,
+   "lat": 43.708007,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.266569,
+    43.707108,
+    7.269055,
+    43.708906
+   ],
+   "cell": [
+    2923,
+    19586
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 11,
+    "overpass": 2
+   },
+   "osm_objects": 53,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0258",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.594736,
+   "lat": 43.31316,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.593493,
+    43.312256,
+    5.595979,
+    43.314065
+   ],
+   "cell": [
+    2250,
+    19367
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 13,
+    "swimming pool": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0259",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.077649,
+   "lat": 43.634283,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.076406,
+    43.633383,
+    5.078892,
+    43.635182
+   ],
+   "cell": [
+    2042,
+    19545
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "solar panel": 2,
+    "bridge": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0260",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.361052,
+   "lat": 43.419789,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.359809,
+    43.418886,
+    5.362295,
+    43.420692
+   ],
+   "cell": [
+    2156,
+    19426
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0261",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.805417,
+   "lat": 43.436038,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.804174,
+    43.435135,
+    6.80666,
+    43.43694
+   ],
+   "cell": [
+    2737,
+    19435
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 22,
+    "substation": 2
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0262",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.35608,
+   "lat": 43.287831,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.354837,
+    43.286926,
+    5.357323,
+    43.288736
+   ],
+   "cell": [
+    2154,
+    19353
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 29,
+    "vehicle": 3
+   },
+   "osm_objects": 259,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0263",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.938433,
+   "lat": 43.519019,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.93719,
+    43.518118,
+    4.939676,
+    43.519921
+   ],
+   "cell": [
+    1986,
+    19481
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1,
+    "airplane": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0264",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.594107,
+   "lat": 43.29145,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.592864,
+    43.290546,
+    6.59535,
+    43.292355
+   ],
+   "cell": [
+    2652,
+    19355
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 9,
+    "golf field": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0265",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.323762,
+   "lat": 43.654071,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.322519,
+    43.653172,
+    5.325005,
+    43.65497
+   ],
+   "cell": [
+    2141,
+    19556
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "stadium": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0266",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.050303,
+   "lat": 43.414372,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.04906,
+    43.413469,
+    5.051546,
+    43.415275
+   ],
+   "cell": [
+    2031,
+    19423
+   ],
+   "seed": "windmill",
+   "cats": {
+    "substation": 1,
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0267",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.061474,
+   "lat": 43.567673,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.060231,
+    43.566772,
+    7.062717,
+    43.568574
+   ],
+   "cell": [
+    2840,
+    19508
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0268",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.535072,
+   "lat": 43.540648,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.533829,
+    43.539747,
+    5.536315,
+    43.541549
+   ],
+   "cell": [
+    2226,
+    19493
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0269",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.333706,
+   "lat": 43.349327,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.332463,
+    43.348423,
+    5.334949,
+    43.350231
+   ],
+   "cell": [
+    2145,
+    19387
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0270",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.916059,
+   "lat": 43.892818,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.914816,
+    43.891922,
+    4.917302,
+    43.893714
+   ],
+   "cell": [
+    1977,
+    19689
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "bridge": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0271",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.737067,
+   "lat": 44.312333,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.735824,
+    44.311443,
+    4.73831,
+    44.313222
+   ],
+   "cell": [
+    1905,
+    19924
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8,
+    "solar panel": 8
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0272",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.66683,
+   "lat": 43.191847,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.665587,
+    43.190941,
+    5.668073,
+    43.192753
+   ],
+   "cell": [
+    2279,
+    19300
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 3,
+    "service area": 1,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0273",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.789273,
+   "lat": 44.130611,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.78803,
+    44.129719,
+    4.790516,
+    44.131503
+   ],
+   "cell": [
+    1926,
+    19822
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 3,
+    "bridge": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0274",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.445576,
+   "lat": 43.231708,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.444333,
+    43.230802,
+    5.446819,
+    43.232613
+   ],
+   "cell": [
+    2190,
+    19322
+   ],
+   "seed": "chimney",
+   "cats": {
+    "substation": 2,
+    "chimney": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0275",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.906115,
+   "lat": 43.912521,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.904872,
+    43.911626,
+    4.907358,
+    43.913416
+   ],
+   "cell": [
+    1973,
+    19700
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0276",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.245438,
+   "lat": 43.709804,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.244195,
+    43.708906,
+    7.246681,
+    43.710703
+   ],
+   "cell": [
+    2914,
+    19587
+   ],
+   "seed": "water tower",
+   "cats": {
+    "swimming pool": 4,
+    "water tower": 1,
+    "storage tank": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0277",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.819105,
+   "lat": 44.137748,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.817862,
+    44.136856,
+    4.820348,
+    44.13864
+   ],
+   "cell": [
+    1938,
+    19826
+   ],
+   "seed": "train station",
+   "cats": {
+    "swimming pool": 3,
+    "vehicle": 2,
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 72,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0278",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.046558,
+   "lat": 43.628884,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.045315,
+    43.627985,
+    7.047801,
+    43.629784
+   ],
+   "cell": [
+    2834,
+    19542
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0279",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.970122,
+   "lat": 43.736753,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.968879,
+    43.735855,
+    5.971365,
+    43.737651
+   ],
+   "cell": [
+    2401,
+    19602
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0280",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.198204,
+   "lat": 43.677449,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.196961,
+    43.67655,
+    7.199447,
+    43.678348
+   ],
+   "cell": [
+    2895,
+    19569
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 5
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0281",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.850794,
+   "lat": 43.403536,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.849551,
+    43.402633,
+    5.852037,
+    43.404439
+   ],
+   "cell": [
+    2353,
+    19417
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0282",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.69169,
+   "lat": 43.446868,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.690447,
+    43.445965,
+    5.692933,
+    43.44777
+   ],
+   "cell": [
+    2289,
+    19441
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "vehicle": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 105,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0283",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.218092,
+   "lat": 43.670257,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.216849,
+    43.669358,
+    7.219335,
+    43.671156
+   ],
+   "cell": [
+    2903,
+    19565
+   ],
+   "seed": "construction site",
+   "cats": {
+    "solar panel": 2,
+    "construction site": 2,
+    "substation": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0284",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.003069,
+   "lat": 43.378244,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.001826,
+    43.377341,
+    5.004312,
+    43.379148
+   ],
+   "cell": [
+    2012,
+    19403
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 21
+   },
+   "osm_objects": 24,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0285",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.868825,
+   "lat": 43.882068,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.867582,
+    43.881172,
+    4.870068,
+    43.882964
+   ],
+   "cell": [
+    1958,
+    19683
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "tennis court": 3,
+    "soccer field": 3,
+    "swimming pool": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0286",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.41823,
+   "lat": 43.533439,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.416987,
+    43.532538,
+    5.419473,
+    43.53434
+   ],
+   "cell": [
+    2179,
+    19489
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 27,
+    "vehicle": 2,
+    "roundabout": 1,
+    "substation": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0287",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.96515,
+   "lat": 43.821114,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.963907,
+    43.820218,
+    5.966393,
+    43.822011
+   ],
+   "cell": [
+    2399,
+    19649
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 19,
+    "swimming pool": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0288",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.528842,
+   "lat": 43.785231,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.527599,
+    43.784333,
+    7.530085,
+    43.786128
+   ],
+   "cell": [
+    3028,
+    19629
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 8,
+    "vehicle": 2,
+    "roundabout": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0289",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.61711,
+   "lat": 43.286022,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.615867,
+    43.285117,
+    5.618353,
+    43.286926
+   ],
+   "cell": [
+    2259,
+    19352
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 9,
+    "vehicle": 1,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0290",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.198204,
+   "lat": 43.76728,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.196961,
+    43.766383,
+    7.199447,
+    43.768178
+   ],
+   "cell": [
+    2895,
+    19619
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 17,
+    "vehicle": 2
+   },
+   "osm_objects": 50,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0291",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.856395,
+   "lat": 43.88386,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.855152,
+    43.882964,
+    4.857638,
+    43.884755
+   ],
+   "cell": [
+    1953,
+    19684
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "roundabout": 4,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 180,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0292",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.801703,
+   "lat": 44.152019,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.80046,
+    44.151127,
+    4.802946,
+    44.152911
+   ],
+   "cell": [
+    1931,
+    19834
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 14,
+    "basketball court": 2,
+    "ground track field": 2,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0293",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.152229,
+   "lat": 43.641479,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.150986,
+    43.64058,
+    5.153472,
+    43.642379
+   ],
+   "cell": [
+    2072,
+    19549
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 24,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 124,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0294",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.179575,
+   "lat": 43.537044,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.178332,
+    43.536143,
+    5.180818,
+    43.537945
+   ],
+   "cell": [
+    2083,
+    19491
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0295",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.686089,
+   "lat": 44.566155,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.684846,
+    44.56527,
+    6.687332,
+    44.567041
+   ],
+   "cell": [
+    2689,
+    20067
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 3,
+    "golf field": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0296",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.728351,
+   "lat": 43.434233,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.727108,
+    43.43333,
+    6.729594,
+    43.435135
+   ],
+   "cell": [
+    2706,
+    19434
+   ],
+   "seed": "stadium",
+   "cats": {
+    "roundabout": 4,
+    "vehicle": 2,
+    "stadium": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0297",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.239238,
+   "lat": 43.864147,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.237995,
+    43.863251,
+    5.240481,
+    43.865043
+   ],
+   "cell": [
+    2107,
+    19673
+   ],
+   "seed": "windmill",
+   "cats": {
+    "swimming pool": 1,
+    "windmill": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0298",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.750725,
+   "lat": 43.419789,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.749482,
+    43.418886,
+    6.751968,
+    43.420692
+   ],
+   "cell": [
+    2715,
+    19426
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0299",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.112453,
+   "lat": 43.774461,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.11121,
+    43.773564,
+    5.113696,
+    43.775359
+   ],
+   "cell": [
+    2056,
+    19623
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "swimming pool": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0300",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.564275,
+   "lat": 44.041327,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.563032,
+    44.040433,
+    6.565518,
+    44.04222
+   ],
+   "cell": [
+    2640,
+    19772
+   ],
+   "seed": "crane",
+   "cats": {
+    "vehicle": 2,
+    "train station": 1,
+    "crane": 1,
+    "substation": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0301",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.090079,
+   "lat": 43.742141,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.088836,
+    43.741243,
+    5.091322,
+    43.743039
+   ],
+   "cell": [
+    2047,
+    19605
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "vehicle": 2,
+    "greenhouse": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0302",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.122397,
+   "lat": 43.389085,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.121154,
+    43.388181,
+    5.12364,
+    43.389988
+   ],
+   "cell": [
+    2060,
+    19409
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 10
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0303",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.016726,
+   "lat": 43.582081,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.015483,
+    43.581181,
+    7.017969,
+    43.582982
+   ],
+   "cell": [
+    2822,
+    19516
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 2,
+    "service area": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0304",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.400828,
+   "lat": 43.284212,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.399585,
+    43.283307,
+    5.402071,
+    43.285117
+   ],
+   "cell": [
+    2172,
+    19351
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 3,
+    "bridge": 2
+   },
+   "osm_objects": 99,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0305",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.36851,
+   "lat": 43.401729,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.367267,
+    43.400826,
+    5.369753,
+    43.402633
+   ],
+   "cell": [
+    2159,
+    19416
+   ],
+   "seed": "chimney",
+   "cats": {
+    "bridge": 2,
+    "chimney": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0306",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.037243,
+   "lat": 44.459791,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.036,
+    44.458903,
+    6.038486,
+    44.460678
+   ],
+   "cell": [
+    2428,
+    20007
+   ],
+   "seed": "airplane",
+   "cats": {
+    "vehicle": 2,
+    "airplane": 2
+   },
+   "osm_objects": 21,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0307",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.779329,
+   "lat": 43.610888,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.778086,
+    43.609988,
+    4.780572,
+    43.611788
+   ],
+   "cell": [
+    1922,
+    19532
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0308",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.034757,
+   "lat": 43.135635,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.033514,
+    43.134728,
+    6.036,
+    43.136542
+   ],
+   "cell": [
+    2427,
+    19269
+   ],
+   "seed": "train station",
+   "cats": {
+    "substation": 2,
+    "bridge": 2,
+    "vehicle": 2,
+    "train station": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0309",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.209407,
+   "lat": 43.432427,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.208164,
+    43.431525,
+    5.21065,
+    43.43333
+   ],
+   "cell": [
+    2095,
+    19433
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 4
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0310",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.363538,
+   "lat": 43.309543,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.362295,
+    43.308638,
+    5.364781,
+    43.310447
+   ],
+   "cell": [
+    2157,
+    19365
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0311",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.385912,
+   "lat": 43.258871,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.384669,
+    43.257966,
+    5.387155,
+    43.259776
+   ],
+   "cell": [
+    2166,
+    19337
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 4,
+    "swimming pool": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0312",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.534443,
+   "lat": 43.555063,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.5332,
+    43.554162,
+    6.535686,
+    43.555964
+   ],
+   "cell": [
+    2628,
+    19501
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0313",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.796102,
+   "lat": 43.132006,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.794859,
+    43.131099,
+    5.797345,
+    43.132913
+   ],
+   "cell": [
+    2331,
+    19267
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "swimming pool": 4,
+    "basketball court": 4,
+    "soccer field": 1
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0314",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.091306,
+   "lat": 43.596486,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.090063,
+    43.595586,
+    7.092549,
+    43.597386
+   ],
+   "cell": [
+    2852,
+    19524
+   ],
+   "seed": "construction site",
+   "cats": {
+    "roundabout": 5,
+    "construction site": 2,
+    "vehicle": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0315",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.02667,
+   "lat": 43.560467,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.025427,
+    43.559567,
+    7.027913,
+    43.561368
+   ],
+   "cell": [
+    2826,
+    19504
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 3
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0316",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.383426,
+   "lat": 43.242574,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.382183,
+    43.241669,
+    5.384669,
+    43.24348
+   ],
+   "cell": [
+    2165,
+    19328
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 47,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0317",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.286472,
+   "lat": 43.399923,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.285229,
+    43.39902,
+    5.287715,
+    43.400826
+   ],
+   "cell": [
+    2126,
+    19415
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0318",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.659372,
+   "lat": 43.612687,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.658129,
+    43.611788,
+    5.660615,
+    43.613587
+   ],
+   "cell": [
+    2276,
+    19533
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0319",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.27527,
+   "lat": 43.702616,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.274027,
+    43.701717,
+    7.276513,
+    43.703514
+   ],
+   "cell": [
+    2926,
+    19583
+   ],
+   "seed": "random",
+   "cats": {
+    "construction site": 1
+   },
+   "osm_objects": 55,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0320",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.51767,
+   "lat": 43.305925,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.516427,
+    43.30502,
+    5.518913,
+    43.306829
+   ],
+   "cell": [
+    2219,
+    19363
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2,
+    "substation": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0321",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.962034,
+   "lat": 43.607288,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.960791,
+    43.606387,
+    6.963277,
+    43.608188
+   ],
+   "cell": [
+    2800,
+    19530
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 9
+   },
+   "osm_objects": 72,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0322",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.937174,
+   "lat": 43.520822,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.935931,
+    43.519921,
+    6.938417,
+    43.521723
+   ],
+   "cell": [
+    2790,
+    19482
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0323",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.929716,
+   "lat": 44.189465,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.928473,
+    44.188574,
+    6.930959,
+    44.190356
+   ],
+   "cell": [
+    2787,
+    19855
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0324",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.998097,
+   "lat": 44.03954,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.996854,
+    44.038646,
+    4.99934,
+    44.040433
+   ],
+   "cell": [
+    2010,
+    19771
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0325",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.761298,
+   "lat": 43.812146,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.760055,
+    43.811249,
+    5.762541,
+    43.813042
+   ],
+   "cell": [
+    2317,
+    19644
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0326",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.891199,
+   "lat": 44.046688,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.889956,
+    44.045794,
+    4.892442,
+    44.047581
+   ],
+   "cell": [
+    1967,
+    19775
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0327",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.179575,
+   "lat": 43.751121,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.178332,
+    43.750223,
+    5.180818,
+    43.752019
+   ],
+   "cell": [
+    2083,
+    19610
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0328",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.660001,
+   "lat": 43.790615,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.658758,
+    43.789717,
+    4.661244,
+    43.791512
+   ],
+   "cell": [
+    1874,
+    19632
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0329",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.906115,
+   "lat": 44.019879,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.904872,
+    44.018985,
+    4.907358,
+    44.020773
+   ],
+   "cell": [
+    1973,
+    19760
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0330",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.481608,
+   "lat": 43.761894,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.480365,
+    43.760997,
+    7.482851,
+    43.762792
+   ],
+   "cell": [
+    3009,
+    19616
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2,
+    "swimming pool": 2,
+    "train station": 1
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0331",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 4.896171,
+   "lat": 44.246479,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.894928,
+    44.245589,
+    4.897414,
+    44.247369
+   ],
+   "cell": [
+    1969,
+    19887
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 6
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0332",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.551845,
+   "lat": 43.286022,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.550602,
+    43.285117,
+    6.553088,
+    43.286926
+   ],
+   "cell": [
+    2635,
+    19352
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 7
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0333",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.159687,
+   "lat": 43.855184,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.158444,
+    43.854288,
+    5.16093,
+    43.856081
+   ],
+   "cell": [
+    2075,
+    19668
+   ],
+   "seed": "random",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0334",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.520156,
+   "lat": 43.432427,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.518913,
+    43.431525,
+    5.521399,
+    43.43333
+   ],
+   "cell": [
+    2220,
+    19433
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0335",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.092565,
+   "lat": 43.648675,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.091322,
+    43.647775,
+    5.093808,
+    43.649574
+   ],
+   "cell": [
+    2048,
+    19553
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 147,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0336",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.917916,
+   "lat": 43.917894,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.916673,
+    43.916998,
+    5.919159,
+    43.918789
+   ],
+   "cell": [
+    2380,
+    19703
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 4,
+    "substation": 1
+   },
+   "osm_objects": 122,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0337",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.541901,
+   "lat": 43.914312,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.540658,
+    43.913416,
+    6.543144,
+    43.915207
+   ],
+   "cell": [
+    2631,
+    19701
+   ],
+   "seed": "random",
+   "cats": {
+    "basketball court": 1,
+    "tennis court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 57,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0338",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 7.009268,
+   "lat": 43.616287,
+   "gsd_m": 0.25,
+   "bbox": [
+    7.008025,
+    43.615387,
+    7.010511,
+    43.617187
+   ],
+   "cell": [
+    2819,
+    19535
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0339",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.462978,
+   "lat": 43.609088,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.461735,
+    43.608188,
+    5.464221,
+    43.609988
+   ],
+   "cell": [
+    2197,
+    19531
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0340",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.192005,
+   "lat": 43.352942,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.190762,
+    43.352038,
+    5.193248,
+    43.353846
+   ],
+   "cell": [
+    2088,
+    19389
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0341",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.348622,
+   "lat": 43.571275,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.347379,
+    43.570375,
+    5.349865,
+    43.572176
+   ],
+   "cell": [
+    2151,
+    19510
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 13
+   },
+   "osm_objects": 70,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0342",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.383426,
+   "lat": 43.914312,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.382183,
+    43.913416,
+    5.384669,
+    43.915207
+   ],
+   "cell": [
+    2165,
+    19701
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0343",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.860738,
+   "lat": 43.126563,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.859495,
+    43.125656,
+    5.861981,
+    43.127471
+   ],
+   "cell": [
+    2357,
+    19264
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 7
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0344",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.482866,
+   "lat": 43.589284,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.481623,
+    43.588384,
+    5.484109,
+    43.590184
+   ],
+   "cell": [
+    2205,
+    19520
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0345",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.114309,
+   "lat": 43.097526,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.113066,
+    43.096619,
+    6.115552,
+    43.098434
+   ],
+   "cell": [
+    2459,
+    19248
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 14
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0346",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.131711,
+   "lat": 43.479347,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.130468,
+    43.478445,
+    6.132954,
+    43.480249
+   ],
+   "cell": [
+    2466,
+    19459
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 5
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0347",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.783043,
+   "lat": 43.661265,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.7818,
+    43.660366,
+    6.784286,
+    43.662165
+   ],
+   "cell": [
+    2728,
+    19560
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0348",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 5.159687,
+   "lat": 43.727771,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.158444,
+    43.726873,
+    5.16093,
+    43.72867
+   ],
+   "cell": [
+    2075,
+    19597
+   ],
+   "seed": "random",
+   "cats": {
+    "roundabout": 8,
+    "bridge": 2
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_provence-alpes-cote-d-azur_0349",
+   "source": "ign",
+   "region": "provence-alpes-cote-d-azur",
+   "lon": 6.139169,
+   "lat": 43.09208,
+   "gsd_m": 0.25,
+   "bbox": [
+    6.137926,
+    43.091173,
+    6.140412,
+    43.092988
+   ],
+   "cell": [
+    2469,
+    19245
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  }
+ ]
+}

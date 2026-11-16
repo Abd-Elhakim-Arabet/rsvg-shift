@@ -1,0 +1,854 @@
+{
+ "n_tiles": 24,
+ "sources": [
+  "ign"
+ ],
+ "totals": {
+  "raw": 826,
+  "kept": 802,
+  "relabelled_from": 3,
+  "deleted": 20,
+  "dismissed": 1,
+  "added": 23,
+  "suggestions": 92,
+  "final": 920
+ },
+ "precision_at_05": 0.9709443099273608,
+ "recall_at_05": 0.8717391304347826,
+ "recall_with_suggestions": 0.9717391304347827,
+ "score_bands": {
+  "0.35-0.5": {
+   "kept": 92,
+   "n": 213,
+   "kept_share": 0.431924882629108
+  },
+  "0.5-0.65": {
+   "kept": 190,
+   "n": 198,
+   "kept_share": 0.9595959595959596
+  },
+  "0.65-0.8": {
+   "kept": 415,
+   "n": 422,
+   "kept_share": 0.9834123222748815
+  },
+  "0.8-1": {
+   "kept": 200,
+   "n": 206,
+   "kept_share": 0.970873786407767
+  }
+ },
+ "categories": {
+  "vehicle": {
+   "raw": 626,
+   "kept": 624,
+   "edited_geom": 4,
+   "relabelled_from": 0,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 3,
+   "suggestions": 39,
+   "final": 666,
+   "precision_at_05": 0.9968051118210862,
+   "recall_at_05": 0.9369369369369369,
+   "recall_with_suggestions": 0.9954954954954955
+  },
+  "ship": {
+   "raw": 105,
+   "kept": 105,
+   "edited_geom": 8,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 20,
+   "suggestions": 21,
+   "final": 146,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.7191780821917808,
+   "recall_with_suggestions": 0.863013698630137
+  },
+  "storage tank": {
+   "raw": 29,
+   "kept": 29,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 12,
+   "final": 41,
+   "relabelled_to": 3,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.7073170731707317,
+   "recall_with_suggestions": 1.0
+  },
+  "shipping container": {
+   "raw": 4,
+   "kept": 4,
+   "edited_geom": 2,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 10,
+   "final": 14,
+   "relabelled_to": 1,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.2857142857142857,
+   "recall_with_suggestions": 1.0
+  },
+  "swimming pool": {
+   "raw": 7,
+   "kept": 7,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 2,
+   "final": 10,
+   "relabelled_to": 1,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.7,
+   "recall_with_suggestions": 0.9
+  },
+  "solar panel": {
+   "raw": 10,
+   "kept": 7,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 3,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 3,
+   "final": 10,
+   "precision_at_05": 0.7,
+   "recall_at_05": 0.7,
+   "recall_with_suggestions": 1.0
+  },
+  "tennis court": {
+   "raw": 9,
+   "kept": 5,
+   "edited_geom": 0,
+   "relabelled_from": 3,
+   "deleted": 0,
+   "dismissed": 1,
+   "added": 0,
+   "suggestions": 0,
+   "final": 5,
+   "precision_at_05": 0.5555555555555556,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "soccer field": {
+   "raw": 8,
+   "kept": 4,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 4,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 5,
+   "relabelled_to": 1,
+   "precision_at_05": 0.5,
+   "recall_at_05": 0.8,
+   "recall_with_suggestions": 0.8
+  },
+  "roundabout": {
+   "raw": 4,
+   "kept": 3,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 1,
+   "final": 4,
+   "precision_at_05": 0.75,
+   "recall_at_05": 0.75,
+   "recall_with_suggestions": 1.0
+  },
+  "chimney": {
+   "raw": 1,
+   "kept": 1,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 3,
+   "final": 4,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.25,
+   "recall_with_suggestions": 1.0
+  },
+  "water tower": {
+   "raw": 4,
+   "kept": 4,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 4,
+   "precision_at_05": 1.0,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "ground track field": {
+   "raw": 5,
+   "kept": 3,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 3,
+   "precision_at_05": 0.6,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "basketball court": {
+   "raw": 2,
+   "kept": 2,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 3,
+   "relabelled_to": 1,
+   "precision_at_05": 1.0,
+   "recall_at_05": 0.6666666666666666,
+   "recall_with_suggestions": 0.6666666666666666
+  },
+  "baseball field": {
+   "raw": 4,
+   "kept": 1,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 3,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 1,
+   "precision_at_05": 0.25,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "clarifier tank": {
+   "raw": 3,
+   "kept": 1,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 1,
+   "precision_at_05": 0.3333333333333333,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "bridge": {
+   "raw": 2,
+   "kept": 1,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 1,
+   "precision_at_05": 0.5,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "silo": {
+   "raw": 0,
+   "kept": 0,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 1,
+   "final": 1,
+   "precision_at_05": null,
+   "recall_at_05": 0.0,
+   "recall_with_suggestions": 1.0
+  },
+  "train": {
+   "raw": 2,
+   "kept": 1,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 1,
+   "precision_at_05": 0.5,
+   "recall_at_05": 1.0,
+   "recall_with_suggestions": 1.0
+  },
+  "helipad": {
+   "raw": 1,
+   "kept": 0,
+   "edited_geom": 0,
+   "relabelled_from": 0,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 0,
+   "suggestions": 0,
+   "final": 0,
+   "precision_at_05": 0.0,
+   "recall_at_05": null,
+   "recall_with_suggestions": null
+  }
+ },
+ "edits": {
+  "n": 20,
+  "relabelled": 7,
+  "geometry_changed": 14,
+  "median_iou_geometry": 0.34299999999999997,
+  "list": [
+   {
+    "category": "swimming pool",
+    "from_category": "tennis court",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 67.0
+   },
+   {
+    "category": "vehicle",
+    "from_category": "vehicle",
+    "relabelled": false,
+    "hbb_iou": 0.59,
+    "long_side_px": 30.5
+   },
+   {
+    "category": "vehicle",
+    "from_category": "vehicle",
+    "relabelled": false,
+    "hbb_iou": 0.32,
+    "long_side_px": 31.7
+   },
+   {
+    "category": "shipping container",
+    "from_category": "vehicle",
+    "relabelled": true,
+    "hbb_iou": 0.335,
+    "long_side_px": 20.1
+   },
+   {
+    "category": "shipping container",
+    "from_category": "shipping container",
+    "relabelled": false,
+    "hbb_iou": 0.876,
+    "long_side_px": 20.0
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.335,
+    "long_side_px": 37.2
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.29,
+    "long_side_px": 33.1
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.351,
+    "long_side_px": 33.7
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.239,
+    "long_side_px": 29.4
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.837,
+    "long_side_px": 33.0
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.134,
+    "long_side_px": 26.3
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.705,
+    "long_side_px": 27.5
+   },
+   {
+    "category": "ship",
+    "from_category": "ship",
+    "relabelled": false,
+    "hbb_iou": 0.421,
+    "long_side_px": 28.0
+   },
+   {
+    "category": "basketball court",
+    "from_category": "tennis court",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 170.0
+   },
+   {
+    "category": "storage tank",
+    "from_category": "silo",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 19.0
+   },
+   {
+    "category": "storage tank",
+    "from_category": "silo",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 16.0
+   },
+   {
+    "category": "storage tank",
+    "from_category": "silo",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 22.0
+   },
+   {
+    "category": "soccer field",
+    "from_category": "tennis court",
+    "relabelled": true,
+    "hbb_iou": 1.0,
+    "long_side_px": 376.0
+   },
+   {
+    "category": "vehicle",
+    "from_category": "vehicle",
+    "relabelled": false,
+    "hbb_iou": 0.795,
+    "long_side_px": 17.6
+   },
+   {
+    "category": "vehicle",
+    "from_category": "vehicle",
+    "relabelled": false,
+    "hbb_iou": 0.238,
+    "long_side_px": 17.1
+   }
+  ]
+ },
+ "added_long_side_px": {
+  "median": 26.69999999999999,
+  "list": [
+   {
+    "category": "ship",
+    "metres": 7.2,
+    "px": 28.8
+   },
+   {
+    "category": "ship",
+    "metres": 8.5,
+    "px": 34.2
+   },
+   {
+    "category": "ship",
+    "metres": 7.8,
+    "px": 31.0
+   },
+   {
+    "category": "ship",
+    "metres": 9.8,
+    "px": 39.2
+   },
+   {
+    "category": "ship",
+    "metres": 9.7,
+    "px": 38.7
+   },
+   {
+    "category": "ship",
+    "metres": 7.2,
+    "px": 28.8
+   },
+   {
+    "category": "ship",
+    "metres": 5.2,
+    "px": 20.9
+   },
+   {
+    "category": "ship",
+    "metres": 7.4,
+    "px": 29.7
+   },
+   {
+    "category": "ship",
+    "metres": 5.2,
+    "px": 20.9
+   },
+   {
+    "category": "ship",
+    "metres": 5.6,
+    "px": 22.4
+   },
+   {
+    "category": "ship",
+    "metres": 6.7,
+    "px": 26.7
+   },
+   {
+    "category": "ship",
+    "metres": 5.5,
+    "px": 22.2
+   },
+   {
+    "category": "ship",
+    "metres": 6.3,
+    "px": 25.4
+   },
+   {
+    "category": "ship",
+    "metres": 7.0,
+    "px": 28.2
+   },
+   {
+    "category": "ship",
+    "metres": 4.8,
+    "px": 19.4
+   },
+   {
+    "category": "ship",
+    "metres": 7.4,
+    "px": 29.6
+   },
+   {
+    "category": "ship",
+    "metres": 9.1,
+    "px": 36.4
+   },
+   {
+    "category": "ship",
+    "metres": 9.1,
+    "px": 36.4
+   },
+   {
+    "category": "ship",
+    "metres": 6.6,
+    "px": 26.5
+   },
+   {
+    "category": "vehicle",
+    "metres": 4.1,
+    "px": 16.3
+   },
+   {
+    "category": "vehicle",
+    "metres": 5.6,
+    "px": 22.3
+   },
+   {
+    "category": "ship",
+    "metres": 6.3,
+    "px": 25.3
+   },
+   {
+    "category": "vehicle",
+    "metres": 6.3,
+    "px": 25.1
+   }
+  ]
+ },
+ "kept_long_side_px_median": 20.0,
+ "time": {
+  "total_s": 2889.0,
+  "median_tile_s": 78.0,
+  "s_per_object": 3.140217391304348
+ },
+ "per_tile": [
+  {
+   "id": "ign_haute-normandie_0000",
+   "seconds": 128.0,
+   "n_final": 11,
+   "kept": 11,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 1,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0001",
+   "seconds": 721.0,
+   "n_final": 85,
+   "kept": 71,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 4,
+   "sug": 14
+  },
+  {
+   "id": "ign_haute-normandie_0002",
+   "seconds": 158.0,
+   "n_final": 3,
+   "kept": 2,
+   "deleted": 3,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 1
+  },
+  {
+   "id": "ign_haute-normandie_0004",
+   "seconds": 78.0,
+   "n_final": 11,
+   "kept": 11,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0005",
+   "seconds": 78.0,
+   "n_final": 10,
+   "kept": 8,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 2
+  },
+  {
+   "id": "ign_haute-normandie_0006",
+   "seconds": 29.0,
+   "n_final": 4,
+   "kept": 4,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0007",
+   "seconds": 21.0,
+   "n_final": 0,
+   "kept": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0008",
+   "seconds": 407.0,
+   "n_final": 232,
+   "kept": 186,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 22,
+   "edited": 8,
+   "sug": 24
+  },
+  {
+   "id": "ign_haute-normandie_0010",
+   "seconds": 56.0,
+   "n_final": 45,
+   "kept": 44,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 1
+  },
+  {
+   "id": "ign_haute-normandie_0011",
+   "seconds": 61.0,
+   "n_final": 3,
+   "kept": 0,
+   "deleted": 1,
+   "dismissed": 0,
+   "added": 1,
+   "edited": 0,
+   "sug": 2
+  },
+  {
+   "id": "ign_haute-normandie_0112",
+   "seconds": 114.0,
+   "n_final": 35,
+   "kept": 33,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 2
+  },
+  {
+   "id": "ign_haute-normandie_0116",
+   "seconds": 91.0,
+   "n_final": 21,
+   "kept": 20,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 1,
+   "sug": 1
+  },
+  {
+   "id": "ign_haute-normandie_0117",
+   "seconds": 25.0,
+   "n_final": 0,
+   "kept": 0,
+   "deleted": 3,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0118",
+   "seconds": 11.0,
+   "n_final": 3,
+   "kept": 3,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0119",
+   "seconds": 146.0,
+   "n_final": 90,
+   "kept": 80,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 10
+  },
+  {
+   "id": "ign_haute-normandie_0120",
+   "seconds": 155.0,
+   "n_final": 50,
+   "kept": 37,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 3,
+   "sug": 13
+  },
+  {
+   "id": "ign_haute-normandie_0121",
+   "seconds": 62.0,
+   "n_final": 18,
+   "kept": 17,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 1,
+   "sug": 1
+  },
+  {
+   "id": "ign_haute-normandie_0122",
+   "seconds": 78.0,
+   "n_final": 46,
+   "kept": 44,
+   "deleted": 0,
+   "dismissed": 1,
+   "added": 0,
+   "edited": 0,
+   "sug": 2
+  },
+  {
+   "id": "ign_haute-normandie_0123",
+   "seconds": 168.0,
+   "n_final": 71,
+   "kept": 71,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0124",
+   "seconds": 76.0,
+   "n_final": 31,
+   "kept": 23,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 8
+  },
+  {
+   "id": "ign_haute-normandie_0125",
+   "seconds": 81.0,
+   "n_final": 69,
+   "kept": 61,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 1,
+   "sug": 8
+  },
+  {
+   "id": "ign_haute-normandie_0126",
+   "seconds": 65.0,
+   "n_final": 75,
+   "kept": 72,
+   "deleted": 2,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 1,
+   "sug": 3
+  },
+  {
+   "id": "ign_haute-normandie_0127",
+   "seconds": 73.0,
+   "n_final": 7,
+   "kept": 7,
+   "deleted": 4,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  },
+  {
+   "id": "ign_haute-normandie_0128",
+   "seconds": 7.0,
+   "n_final": 0,
+   "kept": 0,
+   "deleted": 0,
+   "dismissed": 0,
+   "added": 0,
+   "edited": 0,
+   "sug": 0
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "total": 217418,
+ "dismissed": 1526,
+ "by_reason": {
+  "physical": 1526
+ },
+ "categories": {
+  "soccer field": {
+   "dismissed": 591,
+   "of": 4001
+  },
+  "shipping container": {
+   "dismissed": 248,
+   "of": 4483
+  },
+  "basketball court": {
+   "dismissed": 240,
+   "of": 1399
+  },
+  "tennis court": {
+   "dismissed": 174,
+   "of": 1872
+  },
+  "baseball field": {
+   "dismissed": 116,
+   "of": 742
+  },
+  "helipad": {
+   "dismissed": 54,
+   "of": 287
+  },
+  "silo": {
+   "dismissed": 32,
+   "of": 2587
+  },
+  "excavator": {
+   "dismissed": 16,
+   "of": 294
+  },
+  "roundabout": {
+   "dismissed": 13,
+   "of": 1748
+  },
+  "vehicle": {
+   "dismissed": 10,
+   "of": 156185
+  },
+  "transmission tower": {
+   "dismissed": 9,
+   "of": 302
+  },
+  "water tower": {
+   "dismissed": 5,
+   "of": 218
+  },
+  "ground track field": {
+   "dismissed": 5,
+   "of": 441
+  },
+  "windmill": {
+   "dismissed": 4,
+   "of": 317
+  },
+  "swimming pool": {
+   "dismissed": 4,
+   "of": 2044
+  },
+  "clarifier tank": {
+   "dismissed": 2,
+   "of": 2142
+  },
+  "wind turbine": {
+   "dismissed": 1,
+   "of": 43
+  },
+  "chimney": {
+   "dismissed": 1,
+   "of": 4277
+  },
+  "crane": {
+   "dismissed": 1,
+   "of": 412
+  }
+ }
+}

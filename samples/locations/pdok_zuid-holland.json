@@ -1,0 +1,9715 @@
+{
+ "meta": {
+  "source": "pdok",
+  "region": "zuid-holland",
+  "pbf": "zuid-holland.osm.pbf",
+  "gsd_m": 0.25,
+  "cell_m": 325.3,
+  "spacing_cells": 3,
+  "min_objects": 3,
+  "cells_total": 43035,
+  "cells_eligible": 17089,
+  "cat_cells": {
+   "vehicle": 8131,
+   "bridge": 3673,
+   "greenhouse": 1885,
+   "substation": 1481,
+   "storage tank": 1459,
+   "soccer field": 1401,
+   "solar panel": 1036,
+   "roundabout": 992,
+   "construction site": 641,
+   "swimming pool": 517,
+   "tennis court": 483,
+   "basketball court": 403,
+   "windmill": 209,
+   "harbor": 207,
+   "crane": 157,
+   "train station": 138,
+   "overpass": 102,
+   "service area": 96,
+   "silo": 74,
+   "chimney": 69,
+   "dam": 58,
+   "wastewater plant": 52,
+   "baseball field": 38,
+   "wind turbine": 37,
+   "ground track field": 35,
+   "water tower": 29,
+   "helipad": 24,
+   "lighthouse": 15,
+   "golf field": 15,
+   "stadium": 9,
+   "airplane": 6,
+   "toll station": 3,
+   "airport": 1,
+   "cooling tower": 1
+  },
+  "seed": 42,
+  "created": "2026-10-13 14:00:56"
+ },
+ "locations": [
+  {
+   "id": "pdok_zuid-holland_0000",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.443031,
+   "lat": 51.955673,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.44157,
+    51.954772,
+    4.444492,
+    51.956573
+   ],
+   "cell": [
+    1520,
+    20880
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0001",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.510239,
+   "lat": 51.84569,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.508778,
+    51.844787,
+    4.5117,
+    51.846592
+   ],
+   "cell": [
+    1543,
+    20819
+   ],
+   "seed": "cooling tower",
+   "cats": {
+    "roundabout": 3,
+    "storage tank": 2,
+    "substation": 1,
+    "cooling tower": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0002",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 51.773423,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    51.772519,
+    4.640271,
+    51.774327
+   ],
+   "cell": [
+    1587,
+    20779
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0003",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.437187,
+   "lat": 51.95027,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.435726,
+    51.949369,
+    4.438648,
+    51.95117
+   ],
+   "cell": [
+    1518,
+    20877
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0004",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.434264,
+   "lat": 51.919642,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.432803,
+    51.918741,
+    4.435726,
+    51.920543
+   ],
+   "cell": [
+    1517,
+    20860
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 2,
+    "stadium": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0005",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.299849,
+   "lat": 52.099505,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.298387,
+    52.098608,
+    4.30131,
+    52.100403
+   ],
+   "cell": [
+    1471,
+    20960
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "roundabout": 11,
+    "substation": 2,
+    "bridge": 2,
+    "lighthouse": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0006",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.451797,
+   "lat": 52.138978,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.450336,
+    52.138081,
+    4.453258,
+    52.139875
+   ],
+   "cell": [
+    1523,
+    20982
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0007",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.185887,
+   "lat": 51.926851,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.184426,
+    51.92595,
+    4.187348,
+    51.927752
+   ],
+   "cell": [
+    1432,
+    20864
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0008",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.121601,
+   "lat": 51.749912,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.12014,
+    51.749007,
+    4.123062,
+    51.750816
+   ],
+   "cell": [
+    1410,
+    20766
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 8,
+    "water tower": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0009",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.337836,
+   "lat": 52.061794,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.336375,
+    52.060896,
+    4.339297,
+    52.062692
+   ],
+   "cell": [
+    1484,
+    20939
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3,
+    "tennis court": 3,
+    "soccer field": 1,
+    "bridge": 1
+   },
+   "osm_objects": 113,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0010",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.486862,
+   "lat": 52.126422,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.485401,
+    52.125525,
+    4.488323,
+    52.127319
+   ],
+   "cell": [
+    1535,
+    20975
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0011",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.378745,
+   "lat": 51.993473,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.377284,
+    51.992574,
+    4.380206,
+    51.994373
+   ],
+   "cell": [
+    1498,
+    20901
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 3,
+    "bridge": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0012",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.475174,
+   "lat": 52.137184,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.473713,
+    52.136288,
+    4.476635,
+    52.138081
+   ],
+   "cell": [
+    1531,
+    20981
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0013",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.443031,
+   "lat": 51.820409,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.44157,
+    51.819506,
+    4.444492,
+    51.821313
+   ],
+   "cell": [
+    1520,
+    20805
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "vehicle": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0014",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.276472,
+   "lat": 51.89801,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.275011,
+    51.897109,
+    4.277933,
+    51.898912
+   ],
+   "cell": [
+    1463,
+    20848
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 8
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0015",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.69433,
+   "lat": 52.01506,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.692869,
+    52.01416,
+    4.695791,
+    52.015959
+   ],
+   "cell": [
+    1606,
+    20913
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 32,
+    "crane": 1,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0016",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.162511,
+   "lat": 51.903419,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.161049,
+    51.902518,
+    4.163972,
+    51.904321
+   ],
+   "cell": [
+    1424,
+    20851
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 3
+   },
+   "osm_objects": 215,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0017",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.42842,
+   "lat": 51.870955,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.426959,
+    51.870053,
+    4.429881,
+    51.871857
+   ],
+   "cell": [
+    1515,
+    20833
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 16,
+    "bridge": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0018",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.551148,
+   "lat": 51.952071,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.549687,
+    51.95117,
+    4.552609,
+    51.952971
+   ],
+   "cell": [
+    1557,
+    20878
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 10,
+    "train station": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0019",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.866733,
+   "lat": 52.155116,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.865272,
+    52.154219,
+    4.868194,
+    52.156012
+   ],
+   "cell": [
+    1665,
+    20991
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 10,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0020",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.492706,
+   "lat": 51.946668,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.491245,
+    51.945767,
+    4.494167,
+    51.947568
+   ],
+   "cell": [
+    1537,
+    20875
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 3
+   },
+   "osm_objects": 45,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0021",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.521927,
+   "lat": 51.932256,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.520466,
+    51.931355,
+    4.523388,
+    51.933157
+   ],
+   "cell": [
+    1547,
+    20867
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0022",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.317381,
+   "lat": 52.034838,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.31592,
+    52.033939,
+    4.318842,
+    52.035737
+   ],
+   "cell": [
+    1477,
+    20924
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0023",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.443031,
+   "lat": 52.131804,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.44157,
+    52.130907,
+    4.444492,
+    52.1327
+   ],
+   "cell": [
+    1520,
+    20978
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 17,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0024",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.662187,
+   "lat": 51.883583,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.660726,
+    51.882681,
+    4.663648,
+    51.884485
+   ],
+   "cell": [
+    1595,
+    20840
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 6,
+    "tennis court": 5,
+    "vehicle": 2,
+    "soccer field": 2
+   },
+   "osm_objects": 114,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0025",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.35829,
+   "lat": 52.002469,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.356829,
+    52.001569,
+    4.359751,
+    52.003368
+   ],
+   "cell": [
+    1491,
+    20906
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 8,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 97,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0026",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.706018,
+   "lat": 51.831246,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.704557,
+    51.830343,
+    4.707479,
+    51.832148
+   ],
+   "cell": [
+    1610,
+    20811
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 21,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0027",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.349524,
+   "lat": 51.984476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.348063,
+    51.983576,
+    4.350985,
+    51.985376
+   ],
+   "cell": [
+    1488,
+    20896
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 134,
+    "vehicle": 2
+   },
+   "osm_objects": 326,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0028",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.597901,
+   "lat": 52.126422,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.59644,
+    52.125525,
+    4.599362,
+    52.127319
+   ],
+   "cell": [
+    1573,
+    20975
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 6,
+    "vehicle": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0029",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.340758,
+   "lat": 51.890797,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.339297,
+    51.889895,
+    4.342219,
+    51.891699
+   ],
+   "cell": [
+    1485,
+    20844
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 131
+   },
+   "osm_objects": 138,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0030",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.478096,
+   "lat": 51.921445,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.476635,
+    51.920543,
+    4.479557,
+    51.922346
+   ],
+   "cell": [
+    1532,
+    20861
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 9,
+    "construction site": 1
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0031",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.448875,
+   "lat": 51.76619,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.447414,
+    51.765286,
+    4.450336,
+    51.767094
+   ],
+   "cell": [
+    1522,
+    20775
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 21,
+    "solar panel": 6,
+    "substation": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0032",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.326147,
+   "lat": 52.070776,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.324686,
+    52.069877,
+    4.327608,
+    52.071674
+   ],
+   "cell": [
+    1480,
+    20944
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 25,
+    "construction site": 1
+   },
+   "osm_objects": 65,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0033",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.650499,
+   "lat": 52.034838,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.649038,
+    52.033939,
+    4.65196,
+    52.035737
+   ],
+   "cell": [
+    1591,
+    20924
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 36,
+    "bridge": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0034",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.811213,
+   "lat": 52.07796,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.809752,
+    52.077062,
+    4.812675,
+    52.078858
+   ],
+   "cell": [
+    1646,
+    20948
+   ],
+   "seed": "toll station",
+   "cats": {
+    "bridge": 2,
+    "toll station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 97,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0035",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.42842,
+   "lat": 51.948469,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.426959,
+    51.947568,
+    4.429881,
+    51.949369
+   ],
+   "cell": [
+    1515,
+    20876
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0036",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.381667,
+   "lat": 52.06359,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.380206,
+    52.062692,
+    4.383128,
+    52.064489
+   ],
+   "cell": [
+    1499,
+    20940
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 1,
+    "vehicle": 1,
+    "bridge": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0037",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.434264,
+   "lat": 52.248242,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.432803,
+    52.247348,
+    4.435726,
+    52.249137
+   ],
+   "cell": [
+    1517,
+    21043
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "roundabout": 10,
+    "lighthouse": 1,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0038",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.55407,
+   "lat": 51.758956,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.552609,
+    51.758052,
+    4.555531,
+    51.75986
+   ],
+   "cell": [
+    1558,
+    20771
+   ],
+   "seed": "golf field",
+   "cats": {
+    "tennis court": 1,
+    "substation": 1,
+    "swimming pool": 1,
+    "golf field": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0039",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.028095,
+   "lat": 51.953872,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.026634,
+    51.952971,
+    4.029556,
+    51.954772
+   ],
+   "cell": [
+    1378,
+    20879
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0040",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.513161,
+   "lat": 52.216028,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.5117,
+    52.215133,
+    4.514622,
+    52.216924
+   ],
+   "cell": [
+    1544,
+    21025
+   ],
+   "seed": "water tower",
+   "cats": {
+    "bridge": 3,
+    "vehicle": 1,
+    "water tower": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0041",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.244329,
+   "lat": 52.07796,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.242868,
+    52.077062,
+    4.24579,
+    52.078858
+   ],
+   "cell": [
+    1452,
+    20948
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0042",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.869655,
+   "lat": 51.91784,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.868194,
+    51.916939,
+    4.871116,
+    51.918741
+   ],
+   "cell": [
+    1666,
+    20859
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0043",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.220952,
+   "lat": 52.061794,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.219491,
+    52.060896,
+    4.222413,
+    52.062692
+   ],
+   "cell": [
+    1444,
+    20939
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0044",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 5.009915,
+   "lat": 51.836663,
+   "gsd_m": 0.25,
+   "bbox": [
+    5.008454,
+    51.83576,
+    5.011376,
+    51.837565
+   ],
+   "cell": [
+    1714,
+    20814
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 3,
+    "wastewater plant": 1,
+    "bridge": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0045",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.35829,
+   "lat": 51.971877,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.356829,
+    51.970977,
+    4.359751,
+    51.972777
+   ],
+   "cell": [
+    1491,
+    20889
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "bridge": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0046",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.367057,
+   "lat": 51.885387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.365595,
+    51.884485,
+    4.368518,
+    51.886288
+   ],
+   "cell": [
+    1494,
+    20841
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 6,
+    "storage tank": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0047",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.706018,
+   "lat": 52.006067,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.704557,
+    52.005167,
+    4.707479,
+    52.006966
+   ],
+   "cell": [
+    1610,
+    20908
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 13,
+    "storage tank": 8,
+    "soccer field": 1
+   },
+   "osm_objects": 185,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0048",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.349524,
+   "lat": 52.00067,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.348063,
+    51.99977,
+    4.350985,
+    52.001569
+   ],
+   "cell": [
+    1488,
+    20905
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 3,
+    "service area": 2,
+    "substation": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0049",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.516083,
+   "lat": 51.869151,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.514622,
+    51.868249,
+    4.517544,
+    51.870053
+   ],
+   "cell": [
+    1545,
+    20832
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 8,
+    "bridge": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0050",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.323225,
+   "lat": 52.081551,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.321764,
+    52.080653,
+    4.324686,
+    52.082449
+   ],
+   "cell": [
+    1479,
+    20950
+   ],
+   "seed": "train station",
+   "cats": {
+    "bridge": 3,
+    "train station": 2,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0051",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.060238,
+   "lat": 51.955673,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.058777,
+    51.954772,
+    4.061699,
+    51.956573
+   ],
+   "cell": [
+    1389,
+    20880
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 8,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0052",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.489784,
+   "lat": 52.181999,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.488323,
+    52.181103,
+    4.491245,
+    52.182895
+   ],
+   "cell": [
+    1536,
+    21006
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 74,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0053",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.533615,
+   "lat": 52.203494,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.532154,
+    52.202599,
+    4.535076,
+    52.20439
+   ],
+   "cell": [
+    1551,
+    21018
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0054",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.478096,
+   "lat": 51.914235,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.476635,
+    51.913334,
+    4.479557,
+    51.915136
+   ],
+   "cell": [
+    1532,
+    20857
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "substation": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 123,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0055",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.630044,
+   "lat": 52.169456,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.628583,
+    52.16856,
+    4.631505,
+    52.170352
+   ],
+   "cell": [
+    1584,
+    20999
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 14,
+    "storage tank": 2,
+    "vehicle": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0056",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.367057,
+   "lat": 52.119246,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.365595,
+    52.118349,
+    4.368518,
+    52.120143
+   ],
+   "cell": [
+    1494,
+    20971
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 6,
+    "tennis court": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0057",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.399199,
+   "lat": 51.921445,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.397738,
+    51.920543,
+    4.40066,
+    51.922346
+   ],
+   "cell": [
+    1505,
+    20861
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "windmill": 1
+   },
+   "osm_objects": 127,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0058",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.69433,
+   "lat": 52.00067,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.692869,
+    51.99977,
+    4.695791,
+    52.001569
+   ],
+   "cell": [
+    1606,
+    20905
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 17,
+    "bridge": 2,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0059",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.682642,
+   "lat": 51.79873,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.681181,
+    51.797826,
+    4.684103,
+    51.799633
+   ],
+   "cell": [
+    1602,
+    20793
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 132,
+    "vehicle": 2
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0060",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.49855,
+   "lat": 52.267917,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.497089,
+    52.267023,
+    4.500011,
+    52.268811
+   ],
+   "cell": [
+    1539,
+    21054
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "tennis court": 12,
+    "soccer field": 4,
+    "basketball court": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0061",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 51.786078,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    51.785174,
+    4.640271,
+    51.786982
+   ],
+   "cell": [
+    1587,
+    20786
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 91
+   },
+   "osm_objects": 102,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0062",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.551148,
+   "lat": 51.809571,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.549687,
+    51.808667,
+    4.552609,
+    51.810474
+   ],
+   "cell": [
+    1557,
+    20799
+   ],
+   "seed": "substation",
+   "cats": {
+    "solar panel": 16,
+    "substation": 6
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0063",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.67972,
+   "lat": 51.885387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.678259,
+    51.884485,
+    4.681181,
+    51.886288
+   ],
+   "cell": [
+    1601,
+    20841
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 20,
+    "bridge": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 111,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0064",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.481018,
+   "lat": 52.165871,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.479557,
+    52.164975,
+    4.482479,
+    52.166767
+   ],
+   "cell": [
+    1533,
+    20997
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 18,
+    "train station": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0065",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.369979,
+   "lat": 51.988075,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.368518,
+    51.987176,
+    4.37144,
+    51.988975
+   ],
+   "cell": [
+    1495,
+    20898
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 12,
+    "solar panel": 3,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0066",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.519005,
+   "lat": 51.91784,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.517544,
+    51.916939,
+    4.520466,
+    51.918741
+   ],
+   "cell": [
+    1546,
+    20859
+   ],
+   "seed": "stadium",
+   "cats": {
+    "vehicle": 2,
+    "stadium": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0067",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.390433,
+   "lat": 52.199913,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.388972,
+    52.199017,
+    4.391894,
+    52.200808
+   ],
+   "cell": [
+    1502,
+    21016
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "solar panel": 9,
+    "lighthouse": 1,
+    "substation": 1
+   },
+   "osm_objects": 107,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0068",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.361212,
+   "lat": 52.056404,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.359751,
+    52.055506,
+    4.362673,
+    52.057302
+   ],
+   "cell": [
+    1492,
+    20936
+   ],
+   "seed": "golf field",
+   "cats": {
+    "tennis court": 9,
+    "vehicle": 1,
+    "golf field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0069",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.086536,
+   "lat": 51.944867,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.085075,
+    51.943966,
+    4.087997,
+    51.945767
+   ],
+   "cell": [
+    1398,
+    20874
+   ],
+   "seed": "helipad",
+   "cats": {
+    "storage tank": 1,
+    "helipad": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0070",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.787837,
+   "lat": 52.12104,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.786376,
+    52.120143,
+    4.789298,
+    52.121937
+   ],
+   "cell": [
+    1638,
+    20972
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0071",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.501472,
+   "lat": 51.926851,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.500011,
+    51.92595,
+    4.502933,
+    51.927752
+   ],
+   "cell": [
+    1540,
+    20864
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3
+   },
+   "osm_objects": 52,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0072",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.641733,
+   "lat": 52.018656,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.640271,
+    52.017757,
+    4.643194,
+    52.019555
+   ],
+   "cell": [
+    1588,
+    20915
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0073",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.226796,
+   "lat": 51.944867,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.225335,
+    51.943966,
+    4.228257,
+    51.945767
+   ],
+   "cell": [
+    1446,
+    20874
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0074",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.805369,
+   "lat": 51.930454,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.803908,
+    51.929554,
+    4.80683,
+    51.931355
+   ],
+   "cell": [
+    1644,
+    20866
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "soccer field": 1,
+    "vehicle": 1,
+    "wastewater plant": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0075",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.49855,
+   "lat": 51.795115,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.497089,
+    51.794212,
+    4.500011,
+    51.796019
+   ],
+   "cell": [
+    1539,
+    20791
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "greenhouse": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0076",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.334914,
+   "lat": 52.076164,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.333453,
+    52.075266,
+    4.336375,
+    52.077062
+   ],
+   "cell": [
+    1483,
+    20947
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0077",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.945629,
+   "lat": 51.831246,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.944168,
+    51.830343,
+    4.94709,
+    51.832148
+   ],
+   "cell": [
+    1692,
+    20811
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 10
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0078",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 51.89801,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    51.897109,
+    4.640271,
+    51.898912
+   ],
+   "cell": [
+    1587,
+    20848
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2,
+    "vehicle": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0079",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.475174,
+   "lat": 52.047419,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.473713,
+    52.046521,
+    4.476635,
+    52.048318
+   ],
+   "cell": [
+    1531,
+    20931
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 7,
+    "overpass": 5
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0080",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.457641,
+   "lat": 51.908828,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.45618,
+    51.907926,
+    4.459102,
+    51.909729
+   ],
+   "cell": [
+    1525,
+    20854
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 2,
+    "bridge": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0081",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.039783,
+   "lat": 51.948469,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.038322,
+    51.947568,
+    4.041244,
+    51.949369
+   ],
+   "cell": [
+    1382,
+    20876
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 8
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0082",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.440109,
+   "lat": 51.928653,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.438648,
+    51.927752,
+    4.44157,
+    51.929554
+   ],
+   "cell": [
+    1519,
+    20865
+   ],
+   "seed": "harbor",
+   "cats": {
+    "roundabout": 3,
+    "harbor": 2,
+    "service area": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0083",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.574525,
+   "lat": 51.802344,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.573064,
+    51.80144,
+    4.575986,
+    51.803247
+   ],
+   "cell": [
+    1565,
+    20795
+   ],
+   "seed": "windmill",
+   "cats": {
+    "substation": 1,
+    "windmill": 1,
+    "greenhouse": 1,
+    "crane": 1,
+    "dam": 1
+   },
+   "osm_objects": 54,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0084",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.244329,
+   "lat": 51.926851,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.242868,
+    51.92595,
+    4.24579,
+    51.927752
+   ],
+   "cell": [
+    1452,
+    20864
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0085",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.510239,
+   "lat": 51.930454,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.508778,
+    51.929554,
+    4.5117,
+    51.931355
+   ],
+   "cell": [
+    1543,
+    20866
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 15,
+    "vehicle": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0086",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.378745,
+   "lat": 52.135391,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.377284,
+    52.134494,
+    4.380206,
+    52.136288
+   ],
+   "cell": [
+    1498,
+    20980
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 7
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0087",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.390433,
+   "lat": 52.09412,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.388972,
+    52.093222,
+    4.391894,
+    52.095017
+   ],
+   "cell": [
+    1502,
+    20957
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "bridge": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0088",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.641733,
+   "lat": 51.912433,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.640271,
+    51.911531,
+    4.643194,
+    51.913334
+   ],
+   "cell": [
+    1588,
+    20856
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 14,
+    "bridge": 2,
+    "substation": 1,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0089",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.6242,
+   "lat": 52.009664,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.622739,
+    52.008765,
+    4.625661,
+    52.010563
+   ],
+   "cell": [
+    1582,
+    20910
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 102
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0090",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.632966,
+   "lat": 51.842079,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.631505,
+    51.841176,
+    4.634427,
+    51.842982
+   ],
+   "cell": [
+    1585,
+    20817
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 6
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0091",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.361212,
+   "lat": 51.901616,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.359751,
+    51.900715,
+    4.362673,
+    51.902518
+   ],
+   "cell": [
+    1492,
+    20850
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 83
+   },
+   "osm_objects": 86,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0092",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.486862,
+   "lat": 51.91784,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.485401,
+    51.916939,
+    4.488323,
+    51.918741
+   ],
+   "cell": [
+    1535,
+    20859
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0093",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.606667,
+   "lat": 52.314387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.605206,
+    52.313494,
+    4.608129,
+    52.31528
+   ],
+   "cell": [
+    1576,
+    21080
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 20
+   },
+   "osm_objects": 117,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0094",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.706018,
+   "lat": 51.946668,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.704557,
+    51.945767,
+    4.707479,
+    51.947568
+   ],
+   "cell": [
+    1610,
+    20875
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 18,
+    "vehicle": 1
+   },
+   "osm_objects": 131,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0095",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.527771,
+   "lat": 52.169456,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.52631,
+    52.16856,
+    4.529232,
+    52.170352
+   ],
+   "cell": [
+    1549,
+    20999
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 13,
+    "basketball court": 1
+   },
+   "osm_objects": 364,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0096",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.691408,
+   "lat": 51.802344,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.689947,
+    51.80144,
+    4.692869,
+    51.803247
+   ],
+   "cell": [
+    1605,
+    20795
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 2,
+    "stadium": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0097",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.150822,
+   "lat": 51.957473,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.149361,
+    51.956573,
+    4.152283,
+    51.958374
+   ],
+   "cell": [
+    1420,
+    20881
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0098",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.463485,
+   "lat": 51.944867,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.462024,
+    51.943966,
+    4.464946,
+    51.945767
+   ],
+   "cell": [
+    1527,
+    20874
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0099",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.200498,
+   "lat": 51.91784,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.199037,
+    51.916939,
+    4.201959,
+    51.918741
+   ],
+   "cell": [
+    1437,
+    20859
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0100",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.513161,
+   "lat": 52.155116,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.5117,
+    52.154219,
+    4.514622,
+    52.156012
+   ],
+   "cell": [
+    1544,
+    20991
+   ],
+   "seed": "water tower",
+   "cats": {
+    "bridge": 2,
+    "water tower": 1,
+    "vehicle": 1,
+    "harbor": 1
+   },
+   "osm_objects": 143,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0101",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.369979,
+   "lat": 52.029445,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.368518,
+    52.028546,
+    4.37144,
+    52.030343
+   ],
+   "cell": [
+    1495,
+    20921
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 3,
+    "ground track field": 2,
+    "tennis court": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0102",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.632966,
+   "lat": 51.755338,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.631505,
+    51.754434,
+    4.634427,
+    51.756243
+   ],
+   "cell": [
+    1585,
+    20769
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "storage tank": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0103",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.571602,
+   "lat": 51.941264,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.570141,
+    51.940363,
+    4.573064,
+    51.942165
+   ],
+   "cell": [
+    1564,
+    20872
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2,
+    "tennis court": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0104",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.653421,
+   "lat": 52.219609,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.65196,
+    52.218714,
+    4.654882,
+    52.220504
+   ],
+   "cell": [
+    1592,
+    21027
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "storage tank": 2,
+    "wastewater plant": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0105",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.492706,
+   "lat": 52.164079,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.491245,
+    52.163183,
+    4.494167,
+    52.164975
+   ],
+   "cell": [
+    1537,
+    20996
+   ],
+   "seed": "dam",
+   "cats": {
+    "solar panel": 11,
+    "chimney": 1,
+    "vehicle": 1,
+    "dam": 1,
+    "bridge": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0106",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.369979,
+   "lat": 52.00067,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.368518,
+    51.99977,
+    4.37144,
+    52.001569
+   ],
+   "cell": [
+    1495,
+    20905
+   ],
+   "seed": "chimney",
+   "cats": {
+    "solar panel": 12,
+    "chimney": 3,
+    "bridge": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0107",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.174199,
+   "lat": 51.984476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.172738,
+    51.983576,
+    4.17566,
+    51.985376
+   ],
+   "cell": [
+    1428,
+    20896
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8,
+    "greenhouse": 4
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0108",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.49855,
+   "lat": 51.811377,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.497089,
+    51.810474,
+    4.500011,
+    51.812281
+   ],
+   "cell": [
+    1539,
+    20800
+   ],
+   "seed": "service area",
+   "cats": {
+    "substation": 2,
+    "service area": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0109",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.399199,
+   "lat": 52.054607,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.397738,
+    52.053709,
+    4.40066,
+    52.055506
+   ],
+   "cell": [
+    1505,
+    20935
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 5,
+    "bridge": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0110",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.384589,
+   "lat": 51.916038,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.383128,
+    51.915136,
+    4.38605,
+    51.916939
+   ],
+   "cell": [
+    1500,
+    20858
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 83,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0111",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.051471,
+   "lat": 51.95027,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.05001,
+    51.949369,
+    4.052932,
+    51.95117
+   ],
+   "cell": [
+    1386,
+    20877
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 8
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0112",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.463485,
+   "lat": 52.124628,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.462024,
+    52.123731,
+    4.464946,
+    52.125525
+   ],
+   "cell": [
+    1527,
+    20974
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0113",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.27355,
+   "lat": 51.943065,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.272089,
+    51.942165,
+    4.275011,
+    51.943966
+   ],
+   "cell": [
+    1462,
+    20873
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0114",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.729395,
+   "lat": 52.016858,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.727934,
+    52.015959,
+    4.730856,
+    52.017757
+   ],
+   "cell": [
+    1618,
+    20914
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0115",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.656343,
+   "lat": 52.13001,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.654882,
+    52.129113,
+    4.657804,
+    52.130907
+   ],
+   "cell": [
+    1593,
+    20977
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 12,
+    "roundabout": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0116",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.352446,
+   "lat": 52.112068,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.350985,
+    52.111171,
+    4.353907,
+    52.112966
+   ],
+   "cell": [
+    1489,
+    20967
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 6
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0117",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.495628,
+   "lat": 51.903419,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.494167,
+    51.902518,
+    4.497089,
+    51.904321
+   ],
+   "cell": [
+    1538,
+    20851
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "train station": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0118",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.741083,
+   "lat": 52.070776,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.739622,
+    52.069877,
+    4.742544,
+    52.071674
+   ],
+   "cell": [
+    1622,
+    20944
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 17,
+    "bridge": 4,
+    "service area": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0119",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.302771,
+   "lat": 52.020454,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.30131,
+    52.019555,
+    4.304232,
+    52.021354
+   ],
+   "cell": [
+    1472,
+    20916
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 92
+   },
+   "osm_objects": 248,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0120",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.559914,
+   "lat": 51.968276,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.558453,
+    51.967376,
+    4.561375,
+    51.969177
+   ],
+   "cell": [
+    1560,
+    20887
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 5
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0121",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.320303,
+   "lat": 51.885387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.318842,
+    51.884485,
+    4.321764,
+    51.886288
+   ],
+   "cell": [
+    1478,
+    20841
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 54
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0122",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.656343,
+   "lat": 52.042028,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.654882,
+    52.041129,
+    4.657804,
+    52.042926
+   ],
+   "cell": [
+    1593,
+    20928
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 3,
+    "soccer field": 1,
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 226,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0123",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.323225,
+   "lat": 51.907025,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.321764,
+    51.906123,
+    4.324686,
+    51.907926
+   ],
+   "cell": [
+    1479,
+    20853
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 9,
+    "vehicle": 1
+   },
+   "osm_objects": 78,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0124",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.466407,
+   "lat": 51.925049,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.464946,
+    51.924148,
+    4.467868,
+    51.92595
+   ],
+   "cell": [
+    1528,
+    20863
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 21
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0125",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.372901,
+   "lat": 51.923247,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.37144,
+    51.922346,
+    4.374362,
+    51.924148
+   ],
+   "cell": [
+    1496,
+    20862
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 13,
+    "bridge": 1
+   },
+   "osm_objects": 162,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0126",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.443031,
+   "lat": 52.201704,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.44157,
+    52.200808,
+    4.444492,
+    52.202599
+   ],
+   "cell": [
+    1520,
+    21017
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 3,
+    "stadium": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0127",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.080692,
+   "lat": 51.980877,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.079231,
+    51.979977,
+    4.082153,
+    51.981777
+   ],
+   "cell": [
+    1396,
+    20894
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0128",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.334914,
+   "lat": 52.108479,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.333453,
+    52.107582,
+    4.336375,
+    52.109377
+   ],
+   "cell": [
+    1483,
+    20965
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0129",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.650499,
+   "lat": 51.777039,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.649038,
+    51.776135,
+    4.65196,
+    51.777943
+   ],
+   "cell": [
+    1591,
+    20781
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 1,
+    "helipad": 1,
+    "bridge": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0130",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.349524,
+   "lat": 51.914235,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.348063,
+    51.913334,
+    4.350985,
+    51.915136
+   ],
+   "cell": [
+    1488,
+    20857
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 4,
+    "water tower": 1
+   },
+   "osm_objects": 95,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0131",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.67972,
+   "lat": 51.856519,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.678259,
+    51.855617,
+    4.681181,
+    51.857422
+   ],
+   "cell": [
+    1601,
+    20825
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 2,
+    "ground track field": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0132",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.142056,
+   "lat": 51.961075,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.140595,
+    51.960174,
+    4.143517,
+    51.961975
+   ],
+   "cell": [
+    1417,
+    20883
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0133",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.481018,
+   "lat": 51.878172,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.479557,
+    51.87727,
+    4.482479,
+    51.879074
+   ],
+   "cell": [
+    1533,
+    20837
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0134",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.542382,
+   "lat": 51.91063,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.540921,
+    51.909729,
+    4.543843,
+    51.911531
+   ],
+   "cell": [
+    1554,
+    20855
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "vehicle": 2,
+    "wastewater plant": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0135",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.817058,
+   "lat": 52.144358,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.815597,
+    52.143461,
+    4.818519,
+    52.145254
+   ],
+   "cell": [
+    1648,
+    20985
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0136",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.337836,
+   "lat": 51.881779,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.336375,
+    51.880877,
+    4.339297,
+    51.882681
+   ],
+   "cell": [
+    1484,
+    20839
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "storage tank": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0137",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.180043,
+   "lat": 51.989875,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.178582,
+    51.988975,
+    4.181504,
+    51.990774
+   ],
+   "cell": [
+    1430,
+    20899
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 8,
+    "greenhouse": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0138",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.521927,
+   "lat": 51.946668,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.520466,
+    51.945767,
+    4.523388,
+    51.947568
+   ],
+   "cell": [
+    1547,
+    20875
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0139",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.372901,
+   "lat": 52.061794,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.37144,
+    52.060896,
+    4.374362,
+    52.062692
+   ],
+   "cell": [
+    1496,
+    20939
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "bridge": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0140",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.466407,
+   "lat": 51.912433,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.464946,
+    51.911531,
+    4.467868,
+    51.913334
+   ],
+   "cell": [
+    1528,
+    20856
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0141",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.069004,
+   "lat": 51.952071,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.067543,
+    51.95117,
+    4.070465,
+    51.952971
+   ],
+   "cell": [
+    1392,
+    20878
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 8
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0142",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.784915,
+   "lat": 52.15153,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.783454,
+    52.150634,
+    4.786376,
+    52.152427
+   ],
+   "cell": [
+    1637,
+    20989
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0143",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.337836,
+   "lat": 51.813184,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.336375,
+    51.812281,
+    4.339297,
+    51.814087
+   ],
+   "cell": [
+    1484,
+    20801
+   ],
+   "seed": "windmill",
+   "cats": {
+    "soccer field": 2,
+    "windmill": 1,
+    "bridge": 1,
+    "vehicle": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 96,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0144",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.469329,
+   "lat": 51.88719,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.467868,
+    51.886288,
+    4.470791,
+    51.888092
+   ],
+   "cell": [
+    1529,
+    20842
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "soccer field": 2,
+    "basketball court": 2,
+    "tennis court": 1
+   },
+   "osm_objects": 147,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0145",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.349524,
+   "lat": 52.088734,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.348063,
+    52.087836,
+    4.350985,
+    52.089631
+   ],
+   "cell": [
+    1488,
+    20954
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 17
+   },
+   "osm_objects": 22,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0146",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.431342,
+   "lat": 51.820409,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.429881,
+    51.819506,
+    4.432803,
+    51.821313
+   ],
+   "cell": [
+    1516,
+    20805
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "solar panel": 9,
+    "swimming pool": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 144,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0147",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.501472,
+   "lat": 52.164079,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.500011,
+    52.163183,
+    4.502933,
+    52.164975
+   ],
+   "cell": [
+    1540,
+    20996
+   ],
+   "seed": "construction site",
+   "cats": {
+    "bridge": 2,
+    "construction site": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 290,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0148",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.559914,
+   "lat": 51.91784,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.558453,
+    51.916939,
+    4.561375,
+    51.918741
+   ],
+   "cell": [
+    1560,
+    20859
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 24
+   },
+   "osm_objects": 97,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0149",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.635888,
+   "lat": 51.744484,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.634427,
+    51.74358,
+    4.637349,
+    51.745389
+   ],
+   "cell": [
+    1586,
+    20763
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 58,
+    "substation": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0150",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.258939,
+   "lat": 51.926851,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.257478,
+    51.92595,
+    4.2604,
+    51.927752
+   ],
+   "cell": [
+    1457,
+    20864
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 5
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0151",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.098225,
+   "lat": 51.961075,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.096764,
+    51.960174,
+    4.099686,
+    51.961975
+   ],
+   "cell": [
+    1402,
+    20883
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 51
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0152",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.416732,
+   "lat": 51.89801,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.415271,
+    51.897109,
+    4.418193,
+    51.898912
+   ],
+   "cell": [
+    1511,
+    20848
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0153",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.460563,
+   "lat": 52.095915,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.459102,
+    52.095017,
+    4.462024,
+    52.096812
+   ],
+   "cell": [
+    1526,
+    20958
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 7
+   },
+   "osm_objects": 81,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0154",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.682642,
+   "lat": 52.059997,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.681181,
+    52.059099,
+    4.684103,
+    52.060896
+   ],
+   "cell": [
+    1602,
+    20938
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 21
+   },
+   "osm_objects": 92,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0155",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.156666,
+   "lat": 51.834857,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.155205,
+    51.833954,
+    4.158127,
+    51.83576
+   ],
+   "cell": [
+    1422,
+    20813
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 13,
+    "solar panel": 2
+   },
+   "osm_objects": 196,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0156",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.241407,
+   "lat": 52.038433,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.239946,
+    52.037534,
+    4.242868,
+    52.039332
+   ],
+   "cell": [
+    1451,
+    20926
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0157",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.589135,
+   "lat": 51.711906,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.587674,
+    51.711,
+    4.590596,
+    51.712811
+   ],
+   "cell": [
+    1570,
+    20745
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0158",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.928097,
+   "lat": 51.89801,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.926636,
+    51.897109,
+    4.929558,
+    51.898912
+   ],
+   "cell": [
+    1686,
+    20848
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0159",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.144978,
+   "lat": 51.95027,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.143517,
+    51.949369,
+    4.146439,
+    51.95117
+   ],
+   "cell": [
+    1418,
+    20877
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0160",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 52.076164,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    52.075266,
+    4.640271,
+    52.077062
+   ],
+   "cell": [
+    1587,
+    20947
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 2,
+    "water tower": 1
+   },
+   "osm_objects": 50,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0161",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.545304,
+   "lat": 51.860129,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.543843,
+    51.859227,
+    4.546765,
+    51.861031
+   ],
+   "cell": [
+    1555,
+    20827
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2
+   },
+   "osm_objects": 15,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0162",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.6242,
+   "lat": 52.122834,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.622739,
+    52.121937,
+    4.625661,
+    52.123731
+   ],
+   "cell": [
+    1582,
+    20973
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "bridge": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0163",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.49855,
+   "lat": 51.966476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.497089,
+    51.965576,
+    4.500011,
+    51.967376
+   ],
+   "cell": [
+    1539,
+    20886
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0164",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.799525,
+   "lat": 51.833051,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.798064,
+    51.832148,
+    4.800986,
+    51.833954
+   ],
+   "cell": [
+    1642,
+    20812
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "solar panel": 7,
+    "bridge": 2,
+    "vehicle": 1,
+    "wastewater plant": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0165",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.676798,
+   "lat": 52.004268,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.675337,
+    52.003368,
+    4.678259,
+    52.005167
+   ],
+   "cell": [
+    1600,
+    20907
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "bridge": 2
+   },
+   "osm_objects": 136,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0166",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.171277,
+   "lat": 51.934058,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.169816,
+    51.933157,
+    4.172738,
+    51.934959
+   ],
+   "cell": [
+    1427,
+    20868
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "storage tank": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0167",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.668031,
+   "lat": 52.027647,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.66657,
+    52.026748,
+    4.669492,
+    52.028546
+   ],
+   "cell": [
+    1597,
+    20920
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 5,
+    "roundabout": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0168",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.305693,
+   "lat": 51.858324,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.304232,
+    51.857422,
+    4.307154,
+    51.859227
+   ],
+   "cell": [
+    1473,
+    20826
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0169",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.530693,
+   "lat": 51.948469,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.529232,
+    51.947568,
+    4.532154,
+    51.949369
+   ],
+   "cell": [
+    1550,
+    20876
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 9,
+    "overpass": 4
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0170",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.381667,
+   "lat": 52.07796,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.380206,
+    52.077062,
+    4.383128,
+    52.078858
+   ],
+   "cell": [
+    1499,
+    20948
+   ],
+   "seed": "train station",
+   "cats": {
+    "roundabout": 4,
+    "swimming pool": 2,
+    "train station": 1,
+    "bridge": 1,
+    "construction site": 1
+   },
+   "osm_objects": 80,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0171",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.00764,
+   "lat": 51.953872,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.006179,
+    51.952971,
+    4.009101,
+    51.954772
+   ],
+   "cell": [
+    1371,
+    20879
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 7
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0172",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.299849,
+   "lat": 51.937661,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.298387,
+    51.93676,
+    4.30131,
+    51.938562
+   ],
+   "cell": [
+    1471,
+    20870
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0173",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.741083,
+   "lat": 52.085143,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.739622,
+    52.084245,
+    4.742544,
+    52.08604
+   ],
+   "cell": [
+    1622,
+    20952
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 2,
+    "windmill": 1,
+    "soccer field": 1,
+    "construction site": 1
+   },
+   "osm_objects": 145,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0174",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.577447,
+   "lat": 52.192748,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.575986,
+    52.191852,
+    4.578908,
+    52.193644
+   ],
+   "cell": [
+    1566,
+    21012
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 2,
+    "basketball court": 2
+   },
+   "osm_objects": 61,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0175",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.524849,
+   "lat": 52.045622,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.523388,
+    52.044724,
+    4.52631,
+    52.046521
+   ],
+   "cell": [
+    1548,
+    20930
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 13,
+    "bridge": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0176",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.264784,
+   "lat": 51.820409,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.263322,
+    51.819506,
+    4.266245,
+    51.821313
+   ],
+   "cell": [
+    1459,
+    20805
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "solar panel": 4,
+    "swimming pool": 3,
+    "windmill": 1,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 98,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0177",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.481018,
+   "lat": 51.885387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.479557,
+    51.884485,
+    4.482479,
+    51.886288
+   ],
+   "cell": [
+    1533,
+    20841
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0178",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.55407,
+   "lat": 51.793308,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.552609,
+    51.792404,
+    4.555531,
+    51.794212
+   ],
+   "cell": [
+    1558,
+    20790
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 15,
+    "tennis court": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0179",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.644655,
+   "lat": 52.207076,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.643194,
+    52.206181,
+    4.646116,
+    52.207971
+   ],
+   "cell": [
+    1589,
+    21020
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 40,
+    "vehicle": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 256,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0180",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.232641,
+   "lat": 52.002469,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.23118,
+    52.001569,
+    4.234102,
+    52.003368
+   ],
+   "cell": [
+    1448,
+    20906
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0181",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.042705,
+   "lat": 51.962875,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.041244,
+    51.961975,
+    4.044166,
+    51.963776
+   ],
+   "cell": [
+    1383,
+    20884
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 50
+   },
+   "osm_objects": 55,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0182",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.355368,
+   "lat": 52.027647,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.353907,
+    52.026748,
+    4.356829,
+    52.028546
+   ],
+   "cell": [
+    1490,
+    20920
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 3
+   },
+   "osm_objects": 45,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0183",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.188809,
+   "lat": 51.997072,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.187348,
+    51.996172,
+    4.19027,
+    51.997971
+   ],
+   "cell": [
+    1433,
+    20903
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 5,
+    "storage tank": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0184",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.691408,
+   "lat": 52.054607,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.689947,
+    52.053709,
+    4.692869,
+    52.055506
+   ],
+   "cell": [
+    1605,
+    20935
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 14,
+    "vehicle": 1
+   },
+   "osm_objects": 89,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0185",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.776148,
+   "lat": 51.82944,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.774687,
+    51.828537,
+    4.777609,
+    51.830343
+   ],
+   "cell": [
+    1634,
+    20810
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 12,
+    "roundabout": 4
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0186",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.521927,
+   "lat": 51.894404,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.520466,
+    51.893502,
+    4.523388,
+    51.895305
+   ],
+   "cell": [
+    1547,
+    20846
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0187",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.267706,
+   "lat": 52.10489,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.266245,
+    52.103992,
+    4.269167,
+    52.105787
+   ],
+   "cell": [
+    1460,
+    20963
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0188",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.463485,
+   "lat": 52.185583,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.462024,
+    52.184687,
+    4.464946,
+    52.186478
+   ],
+   "cell": [
+    1527,
+    21008
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1
+   },
+   "osm_objects": 62,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0189",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.28816,
+   "lat": 51.876368,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.286699,
+    51.875466,
+    4.289621,
+    51.87727
+   ],
+   "cell": [
+    1467,
+    20836
+   ],
+   "seed": "helipad",
+   "cats": {
+    "storage tank": 4,
+    "helipad": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0190",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.583291,
+   "lat": 52.128216,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.58183,
+    52.127319,
+    4.584752,
+    52.129113
+   ],
+   "cell": [
+    1568,
+    20976
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 6,
+    "water tower": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0191",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.717707,
+   "lat": 51.836663,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.716246,
+    51.83576,
+    4.719168,
+    51.837565
+   ],
+   "cell": [
+    1614,
+    20814
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "roundabout": 5,
+    "vehicle": 2,
+    "ground track field": 1,
+    "substation": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0192",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.6242,
+   "lat": 52.018656,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.622739,
+    52.017757,
+    4.625661,
+    52.019555
+   ],
+   "cell": [
+    1582,
+    20915
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0193",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.206342,
+   "lat": 51.679304,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.204881,
+    51.678398,
+    4.207803,
+    51.68021
+   ],
+   "cell": [
+    1439,
+    20727
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "tennis court": 6,
+    "baseball field": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0194",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.580369,
+   "lat": 51.813184,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.578908,
+    51.812281,
+    4.58183,
+    51.814087
+   ],
+   "cell": [
+    1567,
+    20801
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "storage tank": 4,
+    "wastewater plant": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0195",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.586213,
+   "lat": 51.892601,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.584752,
+    51.891699,
+    4.587674,
+    51.893502
+   ],
+   "cell": [
+    1569,
+    20845
+   ],
+   "seed": "dam",
+   "cats": {
+    "substation": 2,
+    "dam": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 83,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0196",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.706018,
+   "lat": 52.022253,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.704557,
+    52.021354,
+    4.707479,
+    52.023152
+   ],
+   "cell": [
+    1610,
+    20917
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "construction site": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0197",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.369979,
+   "lat": 51.993473,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.368518,
+    51.992574,
+    4.37144,
+    51.994373
+   ],
+   "cell": [
+    1495,
+    20901
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 5,
+    "crane": 2
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0198",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.463485,
+   "lat": 51.878172,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.462024,
+    51.87727,
+    4.464946,
+    51.879074
+   ],
+   "cell": [
+    1527,
+    20837
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 76,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0199",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.355368,
+   "lat": 52.068979,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.353907,
+    52.068081,
+    4.356829,
+    52.069877
+   ],
+   "cell": [
+    1490,
+    20943
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 4,
+    "bridge": 4
+   },
+   "osm_objects": 85,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0200",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.443031,
+   "lat": 52.158701,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.44157,
+    52.157805,
+    4.444492,
+    52.159597
+   ],
+   "cell": [
+    1520,
+    20993
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0201",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.069004,
+   "lat": 51.957473,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.067543,
+    51.956573,
+    4.070465,
+    51.958374
+   ],
+   "cell": [
+    1392,
+    20881
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 7
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0202",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.463485,
+   "lat": 52.228559,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.462024,
+    52.227664,
+    4.464946,
+    52.229454
+   ],
+   "cell": [
+    1527,
+    21032
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0203",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.55407,
+   "lat": 51.782463,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.552609,
+    51.781559,
+    4.555531,
+    51.783367
+   ],
+   "cell": [
+    1558,
+    20784
+   ],
+   "seed": "windmill",
+   "cats": {
+    "vehicle": 2,
+    "windmill": 1,
+    "substation": 1,
+    "harbor": 1
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0204",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.489784,
+   "lat": 51.892601,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.488323,
+    51.891699,
+    4.491245,
+    51.893502
+   ],
+   "cell": [
+    1536,
+    20845
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3
+   },
+   "osm_objects": 155,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0205",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.571602,
+   "lat": 51.842079,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.570141,
+    51.841176,
+    4.573064,
+    51.842982
+   ],
+   "cell": [
+    1564,
+    20817
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 8,
+    "roundabout": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0206",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.592057,
+   "lat": 51.878172,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.590596,
+    51.87727,
+    4.593518,
+    51.879074
+   ],
+   "cell": [
+    1571,
+    20837
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4,
+    "soccer field": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0207",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.212186,
+   "lat": 51.966476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.210725,
+    51.965576,
+    4.213647,
+    51.967376
+   ],
+   "cell": [
+    1441,
+    20886
+   ],
+   "seed": "construction site",
+   "cats": {
+    "storage tank": 3,
+    "construction site": 2,
+    "bridge": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0208",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.434264,
+   "lat": 51.809571,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.432803,
+    51.808667,
+    4.435726,
+    51.810474
+   ],
+   "cell": [
+    1517,
+    20799
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 15,
+    "solar panel": 2,
+    "swimming pool": 2
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0209",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.250173,
+   "lat": 51.82944,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.248712,
+    51.828537,
+    4.251634,
+    51.830343
+   ],
+   "cell": [
+    1454,
+    20810
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 44
+   },
+   "osm_objects": 110,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0210",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.302771,
+   "lat": 52.054607,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.30131,
+    52.053709,
+    4.304232,
+    52.055506
+   ],
+   "cell": [
+    1472,
+    20935
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "basketball court": 1
+   },
+   "osm_objects": 44,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0211",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 51.805957,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    51.805054,
+    4.640271,
+    51.806861
+   ],
+   "cell": [
+    1587,
+    20797
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 41
+   },
+   "osm_objects": 60,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0212",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.419654,
+   "lat": 51.824022,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.418193,
+    51.823119,
+    4.421115,
+    51.824925
+   ],
+   "cell": [
+    1512,
+    20807
+   ],
+   "seed": "substation",
+   "cats": {
+    "vehicle": 5,
+    "substation": 4
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0213",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.162511,
+   "lat": 52.024051,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.161049,
+    52.023152,
+    4.163972,
+    52.02495
+   ],
+   "cell": [
+    1424,
+    20918
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 6
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0214",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.530693,
+   "lat": 51.879975,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.529232,
+    51.879074,
+    4.532154,
+    51.880877
+   ],
+   "cell": [
+    1550,
+    20838
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 10,
+    "vehicle": 2,
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0215",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.659265,
+   "lat": 51.984476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.657804,
+    51.983576,
+    4.660726,
+    51.985376
+   ],
+   "cell": [
+    1594,
+    20896
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 10,
+    "tennis court": 1,
+    "bridge": 1
+   },
+   "osm_objects": 45,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0216",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.130368,
+   "lat": 51.975477,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.128907,
+    51.974577,
+    4.131829,
+    51.976377
+   ],
+   "cell": [
+    1413,
+    20891
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 106,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0217",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.419654,
+   "lat": 51.843884,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.418193,
+    51.842982,
+    4.421115,
+    51.844787
+   ],
+   "cell": [
+    1512,
+    20818
+   ],
+   "seed": "golf field",
+   "cats": {
+    "storage tank": 1,
+    "golf field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0218",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.121601,
+   "lat": 51.959274,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.12014,
+    51.958374,
+    4.123062,
+    51.960174
+   ],
+   "cell": [
+    1410,
+    20882
+   ],
+   "seed": "helipad",
+   "cats": {
+    "storage tank": 4,
+    "helipad": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0219",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.849201,
+   "lat": 51.944867,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.84774,
+    51.943966,
+    4.850662,
+    51.945767
+   ],
+   "cell": [
+    1659,
+    20874
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 306,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0220",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.784915,
+   "lat": 51.824022,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.783454,
+    51.823119,
+    4.786376,
+    51.824925
+   ],
+   "cell": [
+    1637,
+    20807
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "roundabout": 4,
+    "tennis court": 1,
+    "vehicle": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0221",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.162511,
+   "lat": 51.986276,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.161049,
+    51.985376,
+    4.163972,
+    51.987176
+   ],
+   "cell": [
+    1424,
+    20897
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0222",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.542382,
+   "lat": 52.258975,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.540921,
+    52.258081,
+    4.543843,
+    52.25987
+   ],
+   "cell": [
+    1554,
+    21049
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "tennis court": 1,
+    "ground track field": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0223",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 3.995952,
+   "lat": 51.824022,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.994491,
+    51.823119,
+    3.997413,
+    51.824925
+   ],
+   "cell": [
+    1367,
+    20807
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0224",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.364134,
+   "lat": 52.076164,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.362673,
+    52.075266,
+    4.365595,
+    52.077062
+   ],
+   "cell": [
+    1493,
+    20947
+   ],
+   "seed": "dam",
+   "cats": {
+    "soccer field": 1,
+    "dam": 1,
+    "bridge": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0225",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.291082,
+   "lat": 52.076164,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.289621,
+    52.075266,
+    4.292543,
+    52.077062
+   ],
+   "cell": [
+    1468,
+    20947
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "storage tank": 1,
+    "bridge": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0226",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.188809,
+   "lat": 51.979077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.187348,
+    51.978177,
+    4.19027,
+    51.979977
+   ],
+   "cell": [
+    1433,
+    20893
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 5,
+    "greenhouse": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0227",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.247251,
+   "lat": 51.858324,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.24579,
+    51.857422,
+    4.248712,
+    51.859227
+   ],
+   "cell": [
+    1453,
+    20826
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0228",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.48394,
+   "lat": 51.971877,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.482479,
+    51.970977,
+    4.485401,
+    51.972777
+   ],
+   "cell": [
+    1534,
+    20889
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 4,
+    "overpass": 3,
+    "solar panel": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0229",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.334914,
+   "lat": 51.84569,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.333453,
+    51.844787,
+    4.336375,
+    51.846592
+   ],
+   "cell": [
+    1483,
+    20819
+   ],
+   "seed": "train station",
+   "cats": {
+    "solar panel": 4,
+    "vehicle": 2,
+    "train station": 1,
+    "construction site": 1
+   },
+   "osm_objects": 183,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0230",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.025173,
+   "lat": 51.979077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.023711,
+    51.978177,
+    4.026634,
+    51.979977
+   ],
+   "cell": [
+    1377,
+    20893
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 6
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0231",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.48394,
+   "lat": 52.140771,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.482479,
+    52.139875,
+    4.485401,
+    52.141668
+   ],
+   "cell": [
+    1534,
+    20983
+   ],
+   "seed": "harbor",
+   "cats": {
+    "swimming pool": 1,
+    "harbor": 1,
+    "construction site": 1,
+    "bridge": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 45,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0232",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.329069,
+   "lat": 51.85291,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.327608,
+    51.852007,
+    4.33053,
+    51.853812
+   ],
+   "cell": [
+    1481,
+    20823
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "bridge": 1,
+    "vehicle": 1,
+    "construction site": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 272,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0233",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.416732,
+   "lat": 52.147944,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.415271,
+    52.147048,
+    4.418193,
+    52.148841
+   ],
+   "cell": [
+    1511,
+    20987
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 55,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0234",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.460563,
+   "lat": 52.241086,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.459102,
+    52.240191,
+    4.462024,
+    52.24198
+   ],
+   "cell": [
+    1526,
+    21039
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 11,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0235",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.519005,
+   "lat": 51.802344,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.517544,
+    51.80144,
+    4.520466,
+    51.803247
+   ],
+   "cell": [
+    1546,
+    20795
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 3,
+    "roundabout": 1,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0236",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.407966,
+   "lat": 52.083347,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.406505,
+    52.082449,
+    4.409427,
+    52.084245
+   ],
+   "cell": [
+    1508,
+    20951
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0237",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.562836,
+   "lat": 52.271494,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.561375,
+    52.2706,
+    4.564297,
+    52.272388
+   ],
+   "cell": [
+    1561,
+    21056
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 14,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0238",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.460563,
+   "lat": 51.966476,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.459102,
+    51.965576,
+    4.462024,
+    51.967376
+   ],
+   "cell": [
+    1526,
+    20886
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 43
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0239",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.437187,
+   "lat": 51.85291,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.435726,
+    51.852007,
+    4.438648,
+    51.853812
+   ],
+   "cell": [
+    1518,
+    20823
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0240",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.311537,
+   "lat": 51.879975,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.310076,
+    51.879074,
+    4.312998,
+    51.880877
+   ],
+   "cell": [
+    1475,
+    20838
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 38
+   },
+   "osm_objects": 45,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0241",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.352446,
+   "lat": 52.013261,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.350985,
+    52.012362,
+    4.353907,
+    52.01416
+   ],
+   "cell": [
+    1489,
+    20912
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 3,
+    "bridge": 2,
+    "vehicle": 2,
+    "windmill": 1
+   },
+   "osm_objects": 150,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0242",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.326147,
+   "lat": 52.007865,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.324686,
+    52.006966,
+    4.327608,
+    52.008765
+   ],
+   "cell": [
+    1480,
+    20909
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 5,
+    "swimming pool": 1
+   },
+   "osm_objects": 82,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0243",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.825824,
+   "lat": 52.059997,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.824363,
+    52.059099,
+    4.827285,
+    52.060896
+   ],
+   "cell": [
+    1651,
+    20938
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 16
+   },
+   "osm_objects": 60,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0244",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.448875,
+   "lat": 51.717337,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.447414,
+    51.716432,
+    4.450336,
+    51.718242
+   ],
+   "cell": [
+    1522,
+    20748
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 10,
+    "tennis court": 2,
+    "substation": 1
+   },
+   "osm_objects": 87,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0245",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.220952,
+   "lat": 52.070776,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.219491,
+    52.069877,
+    4.222413,
+    52.071674
+   ],
+   "cell": [
+    1444,
+    20944
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0246",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.592057,
+   "lat": 51.941264,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.590596,
+    51.940363,
+    4.593518,
+    51.942165
+   ],
+   "cell": [
+    1571,
+    20872
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0247",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.104069,
+   "lat": 51.941264,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.102608,
+    51.940363,
+    4.10553,
+    51.942165
+   ],
+   "cell": [
+    1404,
+    20872
+   ],
+   "seed": "helipad",
+   "cats": {
+    "storage tank": 2,
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0248",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.980694,
+   "lat": 51.831246,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.979233,
+    51.830343,
+    4.982155,
+    51.832148
+   ],
+   "cell": [
+    1704,
+    20811
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 156,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0249",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.627122,
+   "lat": 52.076164,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.625661,
+    52.075266,
+    4.628583,
+    52.077062
+   ],
+   "cell": [
+    1583,
+    20947
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0250",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.180043,
+   "lat": 51.769807,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.178582,
+    51.768903,
+    4.181504,
+    51.770711
+   ],
+   "cell": [
+    1430,
+    20777
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "storage tank": 1,
+    "wastewater plant": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0251",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 52.117452,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    52.116554,
+    4.640271,
+    52.118349
+   ],
+   "cell": [
+    1587,
+    20970
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "roundabout": 2,
+    "baseball field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 94,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0252",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.673875,
+   "lat": 52.137184,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.672414,
+    52.136288,
+    4.675337,
+    52.138081
+   ],
+   "cell": [
+    1599,
+    20981
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "vehicle": 3,
+    "wastewater plant": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0253",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.659265,
+   "lat": 51.860129,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.657804,
+    51.859227,
+    4.660726,
+    51.861031
+   ],
+   "cell": [
+    1594,
+    20827
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0254",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.355368,
+   "lat": 51.890797,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.353907,
+    51.889895,
+    4.356829,
+    51.891699
+   ],
+   "cell": [
+    1490,
+    20844
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "storage tank": 2,
+    "substation": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0255",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.545304,
+   "lat": 51.724578,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.543843,
+    51.723673,
+    4.546765,
+    51.725483
+   ],
+   "cell": [
+    1555,
+    20752
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 5
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0256",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.188809,
+   "lat": 52.031242,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.187348,
+    52.030343,
+    4.19027,
+    52.032141
+   ],
+   "cell": [
+    1433,
+    20922
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "storage tank": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0257",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.951474,
+   "lat": 51.84569,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.950013,
+    51.844787,
+    4.952935,
+    51.846592
+   ],
+   "cell": [
+    1694,
+    20819
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 5,
+    "overpass": 3
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0258",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.445953,
+   "lat": 51.91063,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.444492,
+    51.909729,
+    4.447414,
+    51.911531
+   ],
+   "cell": [
+    1521,
+    20855
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 2
+   },
+   "osm_objects": 113,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0259",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 3.990107,
+   "lat": 51.955673,
+   "gsd_m": 0.25,
+   "bbox": [
+    3.988646,
+    51.954772,
+    3.991569,
+    51.956573
+   ],
+   "cell": [
+    1365,
+    20880
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 6
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0260",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.881344,
+   "lat": 51.831246,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.879882,
+    51.830343,
+    4.882805,
+    51.832148
+   ],
+   "cell": [
+    1670,
+    20811
+   ],
+   "seed": "harbor",
+   "cats": {
+    "vehicle": 2,
+    "bridge": 2,
+    "harbor": 1,
+    "service area": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0261",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 51.878172,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    51.87727,
+    4.640271,
+    51.879074
+   ],
+   "cell": [
+    1587,
+    20837
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0262",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.434264,
+   "lat": 51.912433,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.432803,
+    51.911531,
+    4.435726,
+    51.913334
+   ],
+   "cell": [
+    1517,
+    20856
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 2,
+    "train station": 1,
+    "soccer field": 1,
+    "construction site": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0263",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.732317,
+   "lat": 52.009664,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.730856,
+    52.008765,
+    4.733778,
+    52.010563
+   ],
+   "cell": [
+    1619,
+    20910
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 8,
+    "vehicle": 1,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0264",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.431342,
+   "lat": 52.239296,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.429881,
+    52.238402,
+    4.432803,
+    52.240191
+   ],
+   "cell": [
+    1516,
+    21038
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0265",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.448875,
+   "lat": 52.194539,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.447414,
+    52.193644,
+    4.450336,
+    52.195435
+   ],
+   "cell": [
+    1522,
+    21013
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2,
+    "bridge": 2
+   },
+   "osm_objects": 124,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0266",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.466407,
+   "lat": 51.993473,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.464946,
+    51.992574,
+    4.467868,
+    51.994373
+   ],
+   "cell": [
+    1528,
+    20901
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12,
+    "vehicle": 3,
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0267",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.340758,
+   "lat": 52.070776,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.339297,
+    52.069877,
+    4.342219,
+    52.071674
+   ],
+   "cell": [
+    1485,
+    20944
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 34,
+    "substation": 2
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0268",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.329069,
+   "lat": 51.858324,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.327608,
+    51.857422,
+    4.33053,
+    51.859227
+   ],
+   "cell": [
+    1481,
+    20826
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0269",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.282316,
+   "lat": 51.888994,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.280855,
+    51.888092,
+    4.283777,
+    51.889895
+   ],
+   "cell": [
+    1465,
+    20843
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 35
+   },
+   "osm_objects": 44,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0270",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.653421,
+   "lat": 51.771615,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.65196,
+    51.770711,
+    4.654882,
+    51.772519
+   ],
+   "cell": [
+    1592,
+    20778
+   ],
+   "seed": "substation",
+   "cats": {
+    "solar panel": 17,
+    "substation": 4
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0271",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.229718,
+   "lat": 51.971877,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.228257,
+    51.970977,
+    4.23118,
+    51.972777
+   ],
+   "cell": [
+    1447,
+    20889
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 5,
+    "bridge": 3
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0272",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.326147,
+   "lat": 51.869151,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.324686,
+    51.868249,
+    4.327608,
+    51.870053
+   ],
+   "cell": [
+    1480,
+    20832
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 13,
+    "storage tank": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0273",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.565758,
+   "lat": 51.925049,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.564297,
+    51.924148,
+    4.567219,
+    51.92595
+   ],
+   "cell": [
+    1562,
+    20863
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 14
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0274",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.127446,
+   "lat": 51.820409,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.125984,
+    51.819506,
+    4.128907,
+    51.821313
+   ],
+   "cell": [
+    1412,
+    20805
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0275",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.744006,
+   "lat": 51.816797,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.742544,
+    51.815894,
+    4.745467,
+    51.8177
+   ],
+   "cell": [
+    1623,
+    20803
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0276",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.256017,
+   "lat": 51.876368,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.254556,
+    51.875466,
+    4.257478,
+    51.87727
+   ],
+   "cell": [
+    1456,
+    20836
+   ],
+   "seed": "helipad",
+   "cats": {
+    "storage tank": 8,
+    "helipad": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0277",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.703096,
+   "lat": 52.00067,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.701635,
+    51.99977,
+    4.704557,
+    52.001569
+   ],
+   "cell": [
+    1609,
+    20905
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0278",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.489784,
+   "lat": 51.934058,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.488323,
+    51.933157,
+    4.491245,
+    51.934959
+   ],
+   "cell": [
+    1536,
+    20868
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "baseball field": 1,
+    "bridge": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 80,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0279",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.212186,
+   "lat": 51.758956,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.210725,
+    51.758052,
+    4.213647,
+    51.75986
+   ],
+   "cell": [
+    1441,
+    20771
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0280",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.513161,
+   "lat": 51.980877,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.5117,
+    51.979977,
+    4.514622,
+    51.981777
+   ],
+   "cell": [
+    1544,
+    20894
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "tennis court": 3,
+    "vehicle": 3,
+    "baseball field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0281",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.364134,
+   "lat": 51.842079,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.362673,
+    51.841176,
+    4.365595,
+    51.842982
+   ],
+   "cell": [
+    1493,
+    20817
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0282",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.665109,
+   "lat": 52.224979,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.663648,
+    52.224084,
+    4.66657,
+    52.225874
+   ],
+   "cell": [
+    1596,
+    21030
+   ],
+   "seed": "dam",
+   "cats": {
+    "vehicle": 5,
+    "dam": 1
+   },
+   "osm_objects": 201,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0283",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.019328,
+   "lat": 51.970077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.017867,
+    51.969177,
+    4.020789,
+    51.970977
+   ],
+   "cell": [
+    1375,
+    20888
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0284",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.559914,
+   "lat": 51.809571,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.558453,
+    51.808667,
+    4.561375,
+    51.810474
+   ],
+   "cell": [
+    1560,
+    20799
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0285",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.849201,
+   "lat": 51.95027,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.84774,
+    51.949369,
+    4.850662,
+    51.95117
+   ],
+   "cell": [
+    1659,
+    20877
+   ],
+   "seed": "service area",
+   "cats": {
+    "roundabout": 4,
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0286",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.545304,
+   "lat": 51.896207,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.543843,
+    51.895305,
+    4.546765,
+    51.897109
+   ],
+   "cell": [
+    1555,
+    20847
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 3,
+    "bridge": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0287",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.367057,
+   "lat": 51.860129,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.365595,
+    51.859227,
+    4.368518,
+    51.861031
+   ],
+   "cell": [
+    1494,
+    20827
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 2,
+    "train station": 1,
+    "bridge": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 66,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0288",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.033939,
+   "lat": 51.977277,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.032478,
+    51.976377,
+    4.0354,
+    51.978177
+   ],
+   "cell": [
+    1380,
+    20892
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 6
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0289",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.159588,
+   "lat": 51.923247,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.158127,
+    51.922346,
+    4.161049,
+    51.924148
+   ],
+   "cell": [
+    1423,
+    20862
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 2
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0290",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.09238,
+   "lat": 51.749912,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.090919,
+    51.749007,
+    4.093842,
+    51.750816
+   ],
+   "cell": [
+    1400,
+    20766
+   ],
+   "seed": "windmill",
+   "cats": {
+    "windmill": 1,
+    "greenhouse": 1,
+    "bridge": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0291",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.340758,
+   "lat": 52.009664,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.339297,
+    52.008765,
+    4.342219,
+    52.010563
+   ],
+   "cell": [
+    1485,
+    20910
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "substation": 1
+   },
+   "osm_objects": 25,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0292",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.536537,
+   "lat": 51.928653,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.535076,
+    51.927752,
+    4.537998,
+    51.929554
+   ],
+   "cell": [
+    1552,
+    20865
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 13
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0293",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.422576,
+   "lat": 52.233928,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.421115,
+    52.233033,
+    4.424037,
+    52.234823
+   ],
+   "cell": [
+    1513,
+    21035
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 5
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0294",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.384589,
+   "lat": 51.998871,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.383128,
+    51.997971,
+    4.38605,
+    51.99977
+   ],
+   "cell": [
+    1500,
+    20904
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 2,
+    "solar panel": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0295",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.437187,
+   "lat": 52.233928,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.435726,
+    52.233033,
+    4.438648,
+    52.234823
+   ],
+   "cell": [
+    1518,
+    21035
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 16,
+    "swimming pool": 1
+   },
+   "osm_objects": 82,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0296",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.294004,
+   "lat": 52.020454,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.292543,
+    52.019555,
+    4.295465,
+    52.021354
+   ],
+   "cell": [
+    1469,
+    20916
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 34,
+    "vehicle": 2
+   },
+   "osm_objects": 298,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0297",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.492706,
+   "lat": 51.800537,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.491245,
+    51.799633,
+    4.494167,
+    51.80144
+   ],
+   "cell": [
+    1537,
+    20794
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0298",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.352446,
+   "lat": 51.881779,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.350985,
+    51.880877,
+    4.353907,
+    51.882681
+   ],
+   "cell": [
+    1489,
+    20839
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 34
+   },
+   "osm_objects": 41,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0299",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.364134,
+   "lat": 52.009664,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.362673,
+    52.008765,
+    4.365595,
+    52.010563
+   ],
+   "cell": [
+    1493,
+    20910
+   ],
+   "seed": "substation",
+   "cats": {
+    "bridge": 4,
+    "substation": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0300",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.215108,
+   "lat": 51.95027,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.213647,
+    51.949369,
+    4.216569,
+    51.95117
+   ],
+   "cell": [
+    1442,
+    20877
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 5,
+    "storage tank": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0301",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.586213,
+   "lat": 51.979077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.584752,
+    51.978177,
+    4.587674,
+    51.979977
+   ],
+   "cell": [
+    1569,
+    20893
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 8,
+    "train station": 1,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0302",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.63881,
+   "lat": 52.029445,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.637349,
+    52.028546,
+    4.640271,
+    52.030343
+   ],
+   "cell": [
+    1587,
+    20921
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 13
+   },
+   "osm_objects": 256,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0303",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.095303,
+   "lat": 51.977277,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.093842,
+    51.976377,
+    4.096764,
+    51.978177
+   ],
+   "cell": [
+    1401,
+    20892
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0304",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.422576,
+   "lat": 52.217819,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.421115,
+    52.216924,
+    4.424037,
+    52.218714
+   ],
+   "cell": [
+    1513,
+    21026
+   ],
+   "seed": "golf field",
+   "cats": {
+    "vehicle": 2,
+    "golf field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0305",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.036861,
+   "lat": 51.943065,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.0354,
+    51.942165,
+    4.038322,
+    51.943966
+   ],
+   "cell": [
+    1381,
+    20873
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 2,
+    "helipad": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0306",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.632966,
+   "lat": 52.203494,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.631505,
+    52.202599,
+    4.634427,
+    52.20439
+   ],
+   "cell": [
+    1585,
+    21018
+   ],
+   "seed": "water tower",
+   "cats": {
+    "vehicle": 5,
+    "water tower": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 104,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0307",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.530693,
+   "lat": 51.890797,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.529232,
+    51.889895,
+    4.532154,
+    51.891699
+   ],
+   "cell": [
+    1550,
+    20844
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 1,
+    "construction site": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0308",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.521927,
+   "lat": 51.827634,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.520466,
+    51.826731,
+    4.523388,
+    51.828537
+   ],
+   "cell": [
+    1547,
+    20809
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0309",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.48394,
+   "lat": 52.174832,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.482479,
+    52.173936,
+    4.485401,
+    52.175728
+   ],
+   "cell": [
+    1534,
+    21002
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 2,
+    "baseball field": 1,
+    "bridge": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0310",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.665109,
+   "lat": 52.056404,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.663648,
+    52.055506,
+    4.66657,
+    52.057302
+   ],
+   "cell": [
+    1596,
+    20936
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0311",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.367057,
+   "lat": 51.955673,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.365595,
+    51.954772,
+    4.368518,
+    51.956573
+   ],
+   "cell": [
+    1494,
+    20880
+   ],
+   "seed": "dam",
+   "cats": {
+    "bridge": 2,
+    "dam": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0312",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.071926,
+   "lat": 51.944867,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.070465,
+    51.943966,
+    4.073387,
+    51.945767
+   ],
+   "cell": [
+    1393,
+    20874
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0313",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.142056,
+   "lat": 51.995273,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.140595,
+    51.994373,
+    4.143517,
+    51.996172
+   ],
+   "cell": [
+    1417,
+    20902
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 4
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0314",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.475174,
+   "lat": 51.784271,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.473713,
+    51.783367,
+    4.476635,
+    51.785174
+   ],
+   "cell": [
+    1531,
+    20785
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "vehicle": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 150,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0315",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.697252,
+   "lat": 51.789693,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.695791,
+    51.788789,
+    4.698713,
+    51.790597
+   ],
+   "cell": [
+    1607,
+    20788
+   ],
+   "seed": "random",
+   "cats": {
+    "basketball court": 1
+   },
+   "osm_objects": 148,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0316",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.323225,
+   "lat": 52.027647,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.321764,
+    52.026748,
+    4.324686,
+    52.028546
+   ],
+   "cell": [
+    1479,
+    20920
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0317",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.320303,
+   "lat": 51.82944,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.318842,
+    51.828537,
+    4.321764,
+    51.830343
+   ],
+   "cell": [
+    1478,
+    20810
+   ],
+   "seed": "random",
+   "cats": {
+    "solar panel": 5
+   },
+   "osm_objects": 313,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0318",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.524849,
+   "lat": 52.158701,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.523388,
+    52.157805,
+    4.52631,
+    52.159597
+   ],
+   "cell": [
+    1548,
+    20993
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3,
+    "soccer field": 1
+   },
+   "osm_objects": 105,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0319",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.53946,
+   "lat": 51.885387,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.537998,
+    51.884485,
+    4.540921,
+    51.886288
+   ],
+   "cell": [
+    1553,
+    20841
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0320",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.577447,
+   "lat": 51.973677,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.575986,
+    51.972777,
+    4.578908,
+    51.974577
+   ],
+   "cell": [
+    1566,
+    20890
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 3
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0321",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.305693,
+   "lat": 52.092324,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.304232,
+    52.091427,
+    4.307154,
+    52.093222
+   ],
+   "cell": [
+    1473,
+    20956
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 244,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0322",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.898876,
+   "lat": 51.937661,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.897415,
+    51.93676,
+    4.900337,
+    51.938562
+   ],
+   "cell": [
+    1676,
+    20870
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 4
+   },
+   "osm_objects": 42,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0323",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.42842,
+   "lat": 52.194539,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.426959,
+    52.193644,
+    4.429881,
+    52.195435
+   ],
+   "cell": [
+    1515,
+    21013
+   ],
+   "seed": "random",
+   "cats": {
+    "storage tank": 1,
+    "greenhouse": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0324",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.405044,
+   "lat": 52.04023,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.403583,
+    52.039332,
+    4.406505,
+    52.041129
+   ],
+   "cell": [
+    1507,
+    20927
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 6
+   },
+   "osm_objects": 255,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0325",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.67972,
+   "lat": 52.027647,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.678259,
+    52.026748,
+    4.681181,
+    52.028546
+   ],
+   "cell": [
+    1601,
+    20920
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2,
+    "solar panel": 1,
+    "overpass": 1,
+    "bridge": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0326",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.69433,
+   "lat": 52.03304,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.692869,
+    52.032141,
+    4.695791,
+    52.033939
+   ],
+   "cell": [
+    1606,
+    20923
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2
+   },
+   "osm_objects": 52,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0327",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.825824,
+   "lat": 51.824022,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.824363,
+    51.823119,
+    4.827285,
+    51.824925
+   ],
+   "cell": [
+    1651,
+    20807
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 79,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0328",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.589135,
+   "lat": 52.011463,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.587674,
+    52.010563,
+    4.590596,
+    52.012362
+   ],
+   "cell": [
+    1570,
+    20911
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 144,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0329",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.597901,
+   "lat": 51.818603,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.59644,
+    51.8177,
+    4.599362,
+    51.819506
+   ],
+   "cell": [
+    1573,
+    20804
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0330",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.407966,
+   "lat": 51.746293,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.406505,
+    51.745389,
+    4.409427,
+    51.747198
+   ],
+   "cell": [
+    1508,
+    20764
+   ],
+   "seed": "random",
+   "cats": {
+    "storage tank": 2
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0331",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.723551,
+   "lat": 51.818603,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.72209,
+    51.8177,
+    4.725012,
+    51.819506
+   ],
+   "cell": [
+    1616,
+    20804
+   ],
+   "seed": "random",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0332",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.361212,
+   "lat": 52.034838,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.359751,
+    52.033939,
+    4.362673,
+    52.035737
+   ],
+   "cell": [
+    1492,
+    20924
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 1
+   },
+   "osm_objects": 237,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0333",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.445953,
+   "lat": 51.730008,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.444492,
+    51.729103,
+    4.447414,
+    51.730913
+   ],
+   "cell": [
+    1521,
+    20755
+   ],
+   "seed": "random",
+   "cats": {
+    "roundabout": 5
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0334",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.530693,
+   "lat": 52.027647,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.529232,
+    52.026748,
+    4.532154,
+    52.028546
+   ],
+   "cell": [
+    1550,
+    20920
+   ],
+   "seed": "random",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0335",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.215108,
+   "lat": 51.989875,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.213647,
+    51.988975,
+    4.216569,
+    51.990774
+   ],
+   "cell": [
+    1442,
+    20899
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 219,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0336",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.419654,
+   "lat": 51.874564,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.418193,
+    51.873662,
+    4.421115,
+    51.875466
+   ],
+   "cell": [
+    1512,
+    20835
+   ],
+   "seed": "random",
+   "cats": {
+    "crane": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0337",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.53946,
+   "lat": 52.178416,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.537998,
+    52.17752,
+    4.540921,
+    52.179312
+   ],
+   "cell": [
+    1553,
+    21004
+   ],
+   "seed": "random",
+   "cats": {
+    "solar panel": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0338",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.773226,
+   "lat": 51.834857,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.771765,
+    51.833954,
+    4.774687,
+    51.83576
+   ],
+   "cell": [
+    1633,
+    20813
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0339",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.361212,
+   "lat": 51.782463,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.359751,
+    51.781559,
+    4.362673,
+    51.783367
+   ],
+   "cell": [
+    1492,
+    20784
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0340",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.267706,
+   "lat": 52.045622,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.266245,
+    52.044724,
+    4.269167,
+    52.046521
+   ],
+   "cell": [
+    1460,
+    20930
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0341",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.416732,
+   "lat": 51.955673,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.415271,
+    51.954772,
+    4.418193,
+    51.956573
+   ],
+   "cell": [
+    1511,
+    20880
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0342",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.603745,
+   "lat": 51.970077,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.602284,
+    51.969177,
+    4.605206,
+    51.970977
+   ],
+   "cell": [
+    1575,
+    20888
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 94,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0343",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.264784,
+   "lat": 51.982676,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.263322,
+    51.981777,
+    4.266245,
+    51.983576
+   ],
+   "cell": [
+    1459,
+    20895
+   ],
+   "seed": "random",
+   "cats": {
+    "greenhouse": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0344",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.556992,
+   "lat": 52.255398,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.555531,
+    52.254504,
+    4.558453,
+    52.256292
+   ],
+   "cell": [
+    1559,
+    21047
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0345",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.489784,
+   "lat": 52.217819,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.488323,
+    52.216924,
+    4.491245,
+    52.218714
+   ],
+   "cell": [
+    1536,
+    21026
+   ],
+   "seed": "random",
+   "cats": {
+    "tennis court": 8,
+    "vehicle": 7
+   },
+   "osm_objects": 238,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0346",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.35829,
+   "lat": 51.989875,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.356829,
+    51.988975,
+    4.359751,
+    51.990774
+   ],
+   "cell": [
+    1491,
+    20899
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0347",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.492706,
+   "lat": 51.998871,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.491245,
+    51.997971,
+    4.494167,
+    51.99977
+   ],
+   "cell": [
+    1537,
+    20904
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0348",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.846278,
+   "lat": 52.167663,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.844817,
+    52.166767,
+    4.84774,
+    52.16856
+   ],
+   "cell": [
+    1658,
+    20998
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "pdok_zuid-holland_0349",
+   "source": "pdok",
+   "region": "zuid-holland",
+   "lon": 4.378745,
+   "lat": 52.016858,
+   "gsd_m": 0.25,
+   "bbox": [
+    4.377284,
+    52.015959,
+    4.380206,
+    52.017757
+   ],
+   "cell": [
+    1498,
+    20914
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1,
+    "bridge": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  }
+ ]
+}

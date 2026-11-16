@@ -1,0 +1,9653 @@
+{
+ "meta": {
+  "source": "ign",
+  "region": "haute-normandie",
+  "pbf": "haute-normandie.osm.pbf",
+  "gsd_m": 0.25,
+  "cell_m": 307.2,
+  "spacing_cells": 3,
+  "min_objects": 3,
+  "cells_total": 98867,
+  "cells_eligible": 13086,
+  "cat_cells": {
+   "vehicle": 5312,
+   "substation": 4331,
+   "swimming pool": 1650,
+   "roundabout": 1197,
+   "tennis court": 875,
+   "soccer field": 818,
+   "storage tank": 599,
+   "bridge": 445,
+   "water tower": 390,
+   "wastewater plant": 350,
+   "basketball court": 228,
+   "greenhouse": 157,
+   "chimney": 152,
+   "construction site": 139,
+   "ground track field": 109,
+   "airplane": 57,
+   "silo": 55,
+   "train station": 54,
+   "solar panel": 51,
+   "service area": 34,
+   "helipad": 27,
+   "dam": 23,
+   "overpass": 20,
+   "harbor": 19,
+   "toll station": 15,
+   "crane": 15,
+   "lighthouse": 11,
+   "golf field": 8,
+   "stadium": 7,
+   "baseball field": 5,
+   "airport": 5,
+   "wind turbine": 2,
+   "cooling tower": 2
+  },
+  "seed": 42,
+  "created": "2026-10-13 13:59:25"
+ },
+ "locations": [
+  {
+   "id": "ign_haute-normandie_0000",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.461129,
+   "lat": 49.000417,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.459749,
+    48.999512,
+    1.462509,
+    49.001322
+   ],
+   "cell": [
+    529,
+    20427
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 47,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0001",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.310438,
+   "lat": 49.474265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.309058,
+    49.473368,
+    0.311818,
+    49.475161
+   ],
+   "cell": [
+    112,
+    20690
+   ],
+   "seed": "cooling tower",
+   "cats": {
+    "substation": 1,
+    "cooling tower": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0002",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.118957,
+   "lat": 49.440185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.117577,
+    49.439288,
+    1.120337,
+    49.441082
+   ],
+   "cell": [
+    405,
+    20671
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0003",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.251411,
+   "lat": 48.895306,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.250031,
+    48.894399,
+    1.252791,
+    48.896214
+   ],
+   "cell": [
+    453,
+    20369
+   ],
+   "seed": "airport",
+   "cats": {
+    "airplane": 4,
+    "airport": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0004",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.447332,
+   "lat": 49.1035,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.445952,
+    49.102597,
+    1.448712,
+    49.104404
+   ],
+   "cell": [
+    524,
+    20484
+   ],
+   "seed": "stadium",
+   "cats": {
+    "vehicle": 1,
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0005",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.128314,
+   "lat": 49.569205,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.126935,
+    49.56831,
+    0.129694,
+    49.5701
+   ],
+   "cell": [
+    46,
+    20743
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0006",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.324235,
+   "lat": 49.413263,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.322856,
+    49.412365,
+    0.325615,
+    49.41416
+   ],
+   "cell": [
+    117,
+    20656
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0007",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.920277,
+   "lat": 49.547725,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.918897,
+    49.54683,
+    0.921656,
+    49.54862
+   ],
+   "cell": [
+    333,
+    20731
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 7,
+    "substation": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0008",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.710559,
+   "lat": 49.867151,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.709179,
+    49.866262,
+    0.711938,
+    49.86804
+   ],
+   "cell": [
+    257,
+    20910
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2,
+    "harbor": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0009",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.099641,
+   "lat": 49.434801,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.098261,
+    49.433904,
+    1.101021,
+    49.435699
+   ],
+   "cell": [
+    398,
+    20668
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0010",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.194541,
+   "lat": 49.504737,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.193162,
+    49.503841,
+    0.195921,
+    49.505633
+   ],
+   "cell": [
+    70,
+    20707
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 7,
+    "bridge": 5,
+    "overpass": 3,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0011",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.658129,
+   "lat": 49.27483,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.656749,
+    49.27393,
+    0.659509,
+    49.27573
+   ],
+   "cell": [
+    238,
+    20579
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0012",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.069287,
+   "lat": 49.467092,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.067907,
+    49.466195,
+    1.070667,
+    49.467989
+   ],
+   "cell": [
+    387,
+    20686
+   ],
+   "seed": "helipad",
+   "cats": {
+    "roundabout": 5,
+    "substation": 3,
+    "vehicle": 3,
+    "helipad": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0013",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.862328,
+   "lat": 49.361172,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.860949,
+    49.360273,
+    0.863708,
+    49.36207
+   ],
+   "cell": [
+    312,
+    20627
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2,
+    "vehicle": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0014",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.20282,
+   "lat": 49.495777,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.20144,
+    49.494881,
+    0.204199,
+    49.496673
+   ],
+   "cell": [
+    73,
+    20702
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 14
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0015",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.1024,
+   "lat": 49.343196,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.101021,
+    49.342297,
+    1.10378,
+    49.344095
+   ],
+   "cell": [
+    399,
+    20617
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0016",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.616737,
+   "lat": 49.094466,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.615357,
+    49.093563,
+    0.618117,
+    49.09537
+   ],
+   "cell": [
+    223,
+    20479
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 29,
+    "storage tank": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0017",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.243132,
+   "lat": 48.895306,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.241753,
+    48.894399,
+    1.244512,
+    48.896214
+   ],
+   "cell": [
+    450,
+    20369
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0018",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.696761,
+   "lat": 49.861815,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.695382,
+    49.860925,
+    0.698141,
+    49.862704
+   ],
+   "cell": [
+    252,
+    20907
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 5,
+    "substation": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0019",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.942352,
+   "lat": 49.556676,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.940973,
+    49.555781,
+    0.943732,
+    49.557571
+   ],
+   "cell": [
+    341,
+    20736
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 3,
+    "substation": 2,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0020",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.072047,
+   "lat": 49.927587,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.070667,
+    49.926699,
+    1.073426,
+    49.928475
+   ],
+   "cell": [
+    388,
+    20944
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4,
+    "substation": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0021",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.865088,
+   "lat": 49.404285,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.863708,
+    49.403388,
+    0.866467,
+    49.405183
+   ],
+   "cell": [
+    313,
+    20651
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 15
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0022",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.633294,
+   "lat": 49.788828,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.631914,
+    49.787937,
+    0.634674,
+    49.789718
+   ],
+   "cell": [
+    229,
+    20866
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "greenhouse": 5,
+    "basketball court": 5,
+    "substation": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0023",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.35351,
+   "lat": 49.578152,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.352131,
+    49.577257,
+    1.35489,
+    49.579047
+   ],
+   "cell": [
+    490,
+    20748
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 3
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0024",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.531194,
+   "lat": 49.479644,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.529814,
+    49.478747,
+    0.532574,
+    49.48054
+   ],
+   "cell": [
+    192,
+    20693
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3,
+    "storage tank": 2
+   },
+   "osm_objects": 86,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0025",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.149311,
+   "lat": 49.43839,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.147931,
+    49.437493,
+    1.150691,
+    49.439288
+   ],
+   "cell": [
+    416,
+    20670
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 13,
+    "vehicle": 1
+   },
+   "osm_objects": 107,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0026",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.155909,
+   "lat": 49.483229,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.154529,
+    49.482333,
+    0.157289,
+    49.484126
+   ],
+   "cell": [
+    56,
+    20695
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 58,
+    "vehicle": 2
+   },
+   "osm_objects": 70,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0027",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.408699,
+   "lat": 50.055319,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.40732,
+    50.054433,
+    1.410079,
+    50.056205
+   ],
+   "cell": [
+    510,
+    21016
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "tennis court": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0028",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.116198,
+   "lat": 49.467092,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.114818,
+    49.466195,
+    1.117577,
+    49.467989
+   ],
+   "cell": [
+    404,
+    20686
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 9,
+    "vehicle": 2,
+    "basketball court": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0029",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.572586,
+   "lat": 49.486815,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.571206,
+    49.485918,
+    0.573966,
+    49.487711
+   ],
+   "cell": [
+    207,
+    20697
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 13,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 53,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0030",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.091363,
+   "lat": 49.461712,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.089983,
+    49.460815,
+    1.092742,
+    49.462608
+   ],
+   "cell": [
+    395,
+    20683
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 7,
+    "substation": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0031",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.091363,
+   "lat": 49.441979,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.089983,
+    49.441082,
+    1.092742,
+    49.442876
+   ],
+   "cell": [
+    395,
+    20672
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 7,
+    "chimney": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 210,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0032",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.284524,
+   "lat": 49.67289,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.283144,
+    49.671997,
+    1.285904,
+    49.673783
+   ],
+   "cell": [
+    465,
+    20801
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 17,
+    "substation": 2
+   },
+   "osm_objects": 232,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0033",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.634974,
+   "lat": 49.674676,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.633595,
+    49.673783,
+    1.636354,
+    49.675569
+   ],
+   "cell": [
+    592,
+    20802
+   ],
+   "seed": "wind turbine",
+   "cats": {
+    "wind turbine": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0034",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.342473,
+   "lat": 49.042038,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.341093,
+    49.041133,
+    1.343852,
+    49.042942
+   ],
+   "cell": [
+    486,
+    20450
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1,
+    "tennis court": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 34,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0035",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.357349,
+   "lat": 49.544144,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.355969,
+    49.543249,
+    0.358729,
+    49.545039
+   ],
+   "cell": [
+    129,
+    20729
+   ],
+   "seed": "airport",
+   "cats": {
+    "airplane": 1,
+    "airport": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0036",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.771266,
+   "lat": 49.619287,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.769887,
+    49.618394,
+    0.772646,
+    49.620181
+   ],
+   "cell": [
+    279,
+    20771
+   ],
+   "seed": "stadium",
+   "cats": {
+    "ground track field": 2,
+    "soccer field": 1,
+    "stadium": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0037",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.135514,
+   "lat": 49.481436,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.134134,
+    49.48054,
+    1.136894,
+    49.482333
+   ],
+   "cell": [
+    411,
+    20694
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0038",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.362868,
+   "lat": 49.765662,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.361488,
+    49.764771,
+    0.364247,
+    49.766553
+   ],
+   "cell": [
+    131,
+    20853
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0039",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.338033,
+   "lat": 49.551306,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.336653,
+    49.550411,
+    0.339412,
+    49.552201
+   ],
+   "cell": [
+    122,
+    20733
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0040",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.074806,
+   "lat": 49.440185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.073426,
+    49.439288,
+    1.076186,
+    49.441082
+   ],
+   "cell": [
+    389,
+    20671
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0041",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.125555,
+   "lat": 49.4904,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.124175,
+    49.489503,
+    0.126935,
+    49.491296
+   ],
+   "cell": [
+    45,
+    20699
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "bridge": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0042",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.129995,
+   "lat": 49.440185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.128615,
+    49.439288,
+    1.131375,
+    49.441082
+   ],
+   "cell": [
+    409,
+    20671
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 2,
+    "overpass": 2,
+    "construction site": 1
+   },
+   "osm_objects": 133,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0043",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.663648,
+   "lat": 49.29643,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.662268,
+    49.29553,
+    0.665028,
+    49.29733
+   ],
+   "cell": [
+    240,
+    20591
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 69,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0044",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.834734,
+   "lat": 48.724484,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.833354,
+    48.723574,
+    0.836114,
+    48.725394
+   ],
+   "cell": [
+    302,
+    20275
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 4,
+    "helipad": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0045",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.157589,
+   "lat": 48.9805,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.15621,
+    48.979594,
+    1.158969,
+    48.981405
+   ],
+   "cell": [
+    419,
+    20416
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0046",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.038933,
+   "lat": 49.522653,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.037553,
+    49.521758,
+    1.040313,
+    49.523549
+   ],
+   "cell": [
+    376,
+    20717
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 4,
+    "vehicle": 3,
+    "substation": 1
+   },
+   "osm_objects": 79,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0047",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.418057,
+   "lat": 49.603195,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.416677,
+    49.602301,
+    0.419436,
+    49.604089
+   ],
+   "cell": [
+    151,
+    20762
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1,
+    "roundabout": 1,
+    "substation": 1
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0048",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.185184,
+   "lat": 49.256823,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.183804,
+    49.255923,
+    1.186564,
+    49.257724
+   ],
+   "cell": [
+    429,
+    20569
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 17,
+    "vehicle": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0049",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.221057,
+   "lat": 49.03842,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.219677,
+    49.037516,
+    1.222437,
+    49.039325
+   ],
+   "cell": [
+    442,
+    20448
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 4
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0050",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.95615,
+   "lat": 49.545935,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.95477,
+    49.545039,
+    0.957529,
+    49.54683
+   ],
+   "cell": [
+    346,
+    20730
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3,
+    "tennis court": 2,
+    "bridge": 1,
+    "vehicle": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0051",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.096882,
+   "lat": 49.39351,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.095502,
+    49.392612,
+    1.098261,
+    49.394408
+   ],
+   "cell": [
+    397,
+    20645
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 4,
+    "roundabout": 1
+   },
+   "osm_objects": 80,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0052",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.116198,
+   "lat": 49.366563,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.114818,
+    49.365664,
+    1.117577,
+    49.367461
+   ],
+   "cell": [
+    404,
+    20630
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4,
+    "substation": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0053",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.160349,
+   "lat": 49.036611,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.158969,
+    49.035707,
+    1.161729,
+    49.037516
+   ],
+   "cell": [
+    420,
+    20447
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 13
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0054",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.149311,
+   "lat": 49.005848,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.147931,
+    49.004943,
+    1.150691,
+    49.006753
+   ],
+   "cell": [
+    416,
+    20430
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "vehicle": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0055",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.774026,
+   "lat": 49.72465,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.772646,
+    49.723758,
+    0.775406,
+    49.725542
+   ],
+   "cell": [
+    280,
+    20830
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0056",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.108998,
+   "lat": 49.522653,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.107619,
+    49.521758,
+    0.110378,
+    49.523549
+   ],
+   "cell": [
+    39,
+    20717
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 4,
+    "water tower": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0057",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.416978,
+   "lat": 49.141424,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.415598,
+    49.140522,
+    1.418358,
+    49.142327
+   ],
+   "cell": [
+    513,
+    20505
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 12,
+    "vehicle": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0058",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.05273,
+   "lat": 49.436596,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.051351,
+    49.435699,
+    1.05411,
+    49.437493
+   ],
+   "cell": [
+    381,
+    20669
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 47,
+    "substation": 2,
+    "chimney": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0059",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.580864,
+   "lat": 49.488607,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.579485,
+    49.487711,
+    0.582244,
+    49.489503
+   ],
+   "cell": [
+    210,
+    20698
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 4
+   },
+   "osm_objects": 59,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0060",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.074806,
+   "lat": 49.902711,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.073426,
+    49.901822,
+    1.076186,
+    49.903599
+   ],
+   "cell": [
+    389,
+    20930
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 6,
+    "substation": 1,
+    "roundabout": 1,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0061",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.096882,
+   "lat": 49.327013,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.095502,
+    49.326114,
+    1.098261,
+    49.327912
+   ],
+   "cell": [
+    397,
+    20608
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 9,
+    "vehicle": 3,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0062",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.122796,
+   "lat": 49.542354,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.121416,
+    49.541458,
+    0.124175,
+    49.543249
+   ],
+   "cell": [
+    44,
+    20728
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 6
+   },
+   "osm_objects": 56,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0063",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.066528,
+   "lat": 49.445567,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.065148,
+    49.44467,
+    1.067907,
+    49.446464
+   ],
+   "cell": [
+    386,
+    20674
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 7,
+    "vehicle": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0064",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.096882,
+   "lat": 49.476058,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.095502,
+    49.475161,
+    1.098261,
+    49.476954
+   ],
+   "cell": [
+    397,
+    20691
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 12,
+    "substation": 2
+   },
+   "osm_objects": 19,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0065",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.591902,
+   "lat": 49.087238,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.590522,
+    49.086335,
+    0.593282,
+    49.088142
+   ],
+   "cell": [
+    214,
+    20475
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1,
+    "baseball field": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 100,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0066",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.179665,
+   "lat": 49.38453,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.178285,
+    49.383631,
+    1.181045,
+    49.385428
+   ],
+   "cell": [
+    427,
+    20640
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0067",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.069287,
+   "lat": 49.411467,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.067907,
+    49.41057,
+    1.070667,
+    49.412365
+   ],
+   "cell": [
+    387,
+    20655
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 1,
+    "vehicle": 1,
+    "stadium": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0068",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.259689,
+   "lat": 49.685389,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.258309,
+    49.684497,
+    1.261069,
+    49.686282
+   ],
+   "cell": [
+    456,
+    20808
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0069",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.370067,
+   "lat": 50.064176,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.368687,
+    50.063291,
+    1.371447,
+    50.065062
+   ],
+   "cell": [
+    496,
+    21021
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "harbor": 1,
+    "lighthouse": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0070",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.243132,
+   "lat": 49.646096,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.241753,
+    49.645203,
+    1.244512,
+    49.64699
+   ],
+   "cell": [
+    450,
+    20786
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 3,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0071",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.757469,
+   "lat": 49.519071,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.756089,
+    49.518175,
+    0.758849,
+    49.519966
+   ],
+   "cell": [
+    274,
+    20715
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0072",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.114517,
+   "lat": 49.486815,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.113137,
+    49.485918,
+    0.115897,
+    49.487711
+   ],
+   "cell": [
+    41,
+    20697
+   ],
+   "seed": "harbor",
+   "cats": {
+    "roundabout": 6,
+    "vehicle": 3,
+    "harbor": 1
+   },
+   "osm_objects": 39,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0073",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.186263,
+   "lat": 49.5334,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.184883,
+    49.532505,
+    0.187643,
+    49.534295
+   ],
+   "cell": [
+    67,
+    20723
+   ],
+   "seed": "overpass",
+   "cats": {
+    "roundabout": 5,
+    "bridge": 3,
+    "overpass": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0074",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.649851,
+   "lat": 49.303628,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.648471,
+    49.302728,
+    0.65123,
+    49.304527
+   ],
+   "cell": [
+    235,
+    20595
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0075",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.110679,
+   "lat": 49.440185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.109299,
+    49.439288,
+    1.112059,
+    49.441082
+   ],
+   "cell": [
+    402,
+    20671
+   ],
+   "seed": "helipad",
+   "cats": {
+    "roundabout": 2,
+    "substation": 1,
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0076",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.544991,
+   "lat": 49.613924,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.543612,
+    49.61303,
+    0.546371,
+    49.614818
+   ],
+   "cell": [
+    197,
+    20768
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 3,
+    "service area": 1,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0077",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.972706,
+   "lat": 49.655029,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.971327,
+    49.654136,
+    0.974086,
+    49.655923
+   ],
+   "cell": [
+    352,
+    20791
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 4
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0078",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.538394,
+   "lat": 49.6318,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.537014,
+    49.630906,
+    1.539773,
+    49.632694
+   ],
+   "cell": [
+    557,
+    20778
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0079",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.782304,
+   "lat": 48.768154,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.780924,
+    48.767244,
+    0.783684,
+    48.769063
+   ],
+   "cell": [
+    283,
+    20299
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 14,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0080",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.221057,
+   "lat": 49.018518,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.219677,
+    49.017613,
+    1.222437,
+    49.019422
+   ],
+   "cell": [
+    442,
+    20437
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 4
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0081",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.535634,
+   "lat": 49.615712,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.534254,
+    49.614818,
+    1.537014,
+    49.616606
+   ],
+   "cell": [
+    556,
+    20769
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "basketball court": 3,
+    "ground track field": 3,
+    "soccer field": 2,
+    "tennis court": 2
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0082",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.164187,
+   "lat": 49.506529,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.162808,
+    49.505633,
+    0.165567,
+    49.507425
+   ],
+   "cell": [
+    59,
+    20708
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 4
+   },
+   "osm_objects": 51,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0083",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.044452,
+   "lat": 49.316221,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.043072,
+    49.315322,
+    1.045832,
+    49.31712
+   ],
+   "cell": [
+    378,
+    20602
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0084",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.45117,
+   "lat": 49.31802,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.44979,
+    49.31712,
+    0.45255,
+    49.318919
+   ],
+   "cell": [
+    163,
+    20603
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 13
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0085",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.407876,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.406979,
+    1.084464,
+    49.408774
+   ],
+   "cell": [
+    392,
+    20653
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3,
+    "substation": 1,
+    "roundabout": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 81,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0086",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.605699,
+   "lat": 49.674676,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.60432,
+    49.673783,
+    0.607079,
+    49.675569
+   ],
+   "cell": [
+    219,
+    20802
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2,
+    "storage tank": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0087",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.132754,
+   "lat": 49.461712,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.131375,
+    49.460815,
+    1.134134,
+    49.462608
+   ],
+   "cell": [
+    410,
+    20683
+   ],
+   "seed": "water tower",
+   "cats": {
+    "roundabout": 7,
+    "water tower": 2,
+    "vehicle": 2
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0088",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.10516,
+   "lat": 49.424033,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10378,
+    49.423136,
+    1.10654,
+    49.424931
+   ],
+   "cell": [
+    400,
+    20662
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 8,
+    "water tower": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0089",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.238692,
+   "lat": 49.479644,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.237313,
+    49.478747,
+    0.240072,
+    49.48054
+   ],
+   "cell": [
+    86,
+    20693
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 68
+   },
+   "osm_objects": 69,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0090",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.641572,
+   "lat": 49.783483,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.640193,
+    49.782592,
+    0.642952,
+    49.784374
+   ],
+   "cell": [
+    232,
+    20863
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "vehicle": 2,
+    "substation": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0091",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.077565,
+   "lat": 49.465299,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.076186,
+    49.464402,
+    1.078945,
+    49.466195
+   ],
+   "cell": [
+    390,
+    20685
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 5,
+    "swimming pool": 2,
+    "substation": 1,
+    "soccer field": 1,
+    "basketball court": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0092",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.488724,
+   "lat": 49.090852,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.487344,
+    49.089949,
+    1.490103,
+    49.091756
+   ],
+   "cell": [
+    539,
+    20477
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 86,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0093",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.230414,
+   "lat": 49.510113,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.229034,
+    49.509217,
+    0.231794,
+    49.511009
+   ],
+   "cell": [
+    83,
+    20710
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4,
+    "vehicle": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0094",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.431212,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.430315,
+    1.084464,
+    49.43211
+   ],
+   "cell": [
+    392,
+    20666
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6,
+    "toll station": 2,
+    "construction site": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0095",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.931315,
+   "lat": 48.740865,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.929935,
+    48.739955,
+    0.932694,
+    48.741774
+   ],
+   "cell": [
+    337,
+    20284
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 11,
+    "substation": 1
+   },
+   "osm_objects": 60,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0096",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.000301,
+   "lat": 48.839036,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.998921,
+    48.838128,
+    1.001681,
+    48.839944
+   ],
+   "cell": [
+    362,
+    20338
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "tennis court": 1,
+    "baseball field": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0097",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.884934,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.884045,
+    1.084464,
+    49.885823
+   ],
+   "cell": [
+    392,
+    20920
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0098",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.147631,
+   "lat": 49.493984,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.146251,
+    49.493088,
+    0.14901,
+    49.494881
+   ],
+   "cell": [
+    53,
+    20701
+   ],
+   "seed": "stadium",
+   "cats": {
+    "soccer field": 2,
+    "roundabout": 1,
+    "stadium": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0099",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.556029,
+   "lat": 49.524445,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.55465,
+    49.523549,
+    0.557409,
+    49.52534
+   ],
+   "cell": [
+    201,
+    20718
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0100",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.958909,
+   "lat": 49.91515,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.957529,
+    49.914262,
+    0.960289,
+    49.916039
+   ],
+   "cell": [
+    347,
+    20937
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1,
+    "lighthouse": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0101",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.578105,
+   "lat": 49.137814,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.576725,
+    49.136911,
+    0.579485,
+    49.138716
+   ],
+   "cell": [
+    209,
+    20503
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 2,
+    "vehicle": 2,
+    "service area": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0102",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.929363,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.928475,
+    1.084464,
+    49.930251
+   ],
+   "cell": [
+    392,
+    20945
+   ],
+   "seed": "crane",
+   "cats": {
+    "substation": 4,
+    "crane": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 244,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0103",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.095201,
+   "lat": 49.4904,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.093821,
+    49.489503,
+    0.096581,
+    49.491296
+   ],
+   "cell": [
+    34,
+    20699
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "crane": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0104",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.091363,
+   "lat": 49.366563,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.089983,
+    49.365664,
+    1.092742,
+    49.367461
+   ],
+   "cell": [
+    395,
+    20630
+   ],
+   "seed": "overpass",
+   "cats": {
+    "vehicle": 4,
+    "overpass": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0105",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.674686,
+   "lat": 49.267628,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.673306,
+    49.266728,
+    0.676065,
+    49.268529
+   ],
+   "cell": [
+    244,
+    20575
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0106",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.016858,
+   "lat": 49.37375,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.015478,
+    49.372852,
+    1.018237,
+    49.374649
+   ],
+   "cell": [
+    368,
+    20634
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0107",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.326995,
+   "lat": 49.325214,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.325615,
+    49.324315,
+    0.328375,
+    49.326114
+   ],
+   "cell": [
+    118,
+    20607
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 2,
+    "substation": 2,
+    "service area": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0108",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.80162,
+   "lat": 49.398898,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.800241,
+    49.398,
+    0.803,
+    49.399796
+   ],
+   "cell": [
+    290,
+    20648
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 4
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0109",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.737074,
+   "lat": 49.481436,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.735694,
+    49.48054,
+    1.738454,
+    49.482333
+   ],
+   "cell": [
+    629,
+    20694
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0110",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.463888,
+   "lat": 49.1035,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.462509,
+    49.102597,
+    1.465268,
+    49.104404
+   ],
+   "cell": [
+    530,
+    20484
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 9,
+    "water tower": 1,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0111",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.196222,
+   "lat": 49.388122,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.194842,
+    49.387224,
+    1.197602,
+    49.38902
+   ],
+   "cell": [
+    433,
+    20642
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0112",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.964428,
+   "lat": 49.536982,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.963048,
+    49.536086,
+    0.965808,
+    49.537877
+   ],
+   "cell": [
+    349,
+    20725
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 3,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0113",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.061009,
+   "lat": 49.429418,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.059629,
+    49.42852,
+    1.062388,
+    49.430315
+   ],
+   "cell": [
+    384,
+    20665
+   ],
+   "seed": "construction site",
+   "cats": {
+    "vehicle": 3,
+    "construction site": 3
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0114",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.20282,
+   "lat": 49.479644,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.20144,
+    49.478747,
+    0.204199,
+    49.48054
+   ],
+   "cell": [
+    73,
+    20693
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0115",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.036174,
+   "lat": 49.849361,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.034794,
+    49.848472,
+    1.037553,
+    49.850251
+   ],
+   "cell": [
+    375,
+    20900
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 12
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0116",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.480445,
+   "lat": 49.080009,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.479065,
+    49.079105,
+    1.481825,
+    49.080913
+   ],
+   "cell": [
+    536,
+    20471
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "soccer field": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0117",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.221057,
+   "lat": 49.783483,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.219677,
+    49.782592,
+    1.222437,
+    49.784374
+   ],
+   "cell": [
+    442,
+    20863
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0118",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.436294,
+   "lat": 49.906265,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.434914,
+    49.905377,
+    1.437674,
+    49.907154
+   ],
+   "cell": [
+    520,
+    20932
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0119",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.069287,
+   "lat": 49.450949,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.067907,
+    49.450052,
+    1.070667,
+    49.451846
+   ],
+   "cell": [
+    387,
+    20677
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 6,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 70,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0120",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.539473,
+   "lat": 49.476058,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.538093,
+    49.475161,
+    0.540852,
+    49.476954
+   ],
+   "cell": [
+    195,
+    20691
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 56
+   },
+   "osm_objects": 68,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0121",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.094122,
+   "lat": 49.009468,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.092742,
+    49.008563,
+    1.095502,
+    49.010373
+   ],
+   "cell": [
+    396,
+    20432
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0122",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.191782,
+   "lat": 49.511905,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.190402,
+    49.511009,
+    0.193162,
+    49.5128
+   ],
+   "cell": [
+    69,
+    20711
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 6,
+    "vehicle": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0123",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.044452,
+   "lat": 49.415058,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.043072,
+    49.41416,
+    1.045832,
+    49.415956
+   ],
+   "cell": [
+    378,
+    20657
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0124",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.149311,
+   "lat": 49.461712,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.147931,
+    49.460815,
+    1.150691,
+    49.462608
+   ],
+   "cell": [
+    416,
+    20683
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4,
+    "roundabout": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0125",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.094122,
+   "lat": 49.447361,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.092742,
+    49.446464,
+    1.095502,
+    49.448258
+   ],
+   "cell": [
+    396,
+    20675
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 6
+   },
+   "osm_objects": 133,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0126",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.157589,
+   "lat": 49.397102,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.15621,
+    49.396204,
+    1.158969,
+    49.398
+   ],
+   "cell": [
+    419,
+    20647
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 10,
+    "roundabout": 7
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0127",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.127236,
+   "lat": 49.470678,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.125856,
+    49.469782,
+    1.128615,
+    49.471575
+   ],
+   "cell": [
+    408,
+    20688
+   ],
+   "seed": "baseball field",
+   "cats": {
+    "baseball field": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0128",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.428016,
+   "lat": 50.06949,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.426636,
+    50.068605,
+    1.429395,
+    50.070376
+   ],
+   "cell": [
+    517,
+    21024
+   ],
+   "seed": "airport",
+   "cats": {
+    "airport": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0129",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.172466,
+   "lat": 49.501153,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.171086,
+    49.500257,
+    0.173845,
+    49.502049
+   ],
+   "cell": [
+    62,
+    20705
+   ],
+   "seed": "stadium",
+   "cats": {
+    "bridge": 2,
+    "stadium": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0130",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.15039,
+   "lat": 49.520862,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.14901,
+    49.519966,
+    0.15177,
+    49.521758
+   ],
+   "cell": [
+    54,
+    20716
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0131",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.164187,
+   "lat": 49.683604,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.162808,
+    49.682711,
+    0.165567,
+    49.684497
+   ],
+   "cell": [
+    59,
+    20807
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0132",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.442892,
+   "lat": 49.58173,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.441512,
+    49.580836,
+    0.444272,
+    49.582625
+   ],
+   "cell": [
+    160,
+    20750
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 2,
+    "service area": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0133",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.376665,
+   "lat": 49.762097,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.375285,
+    49.761206,
+    0.378045,
+    49.762989
+   ],
+   "cell": [
+    136,
+    20851
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1,
+    "substation": 1
+   },
+   "osm_objects": 61,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0134",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.05549,
+   "lat": 49.449155,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.05411,
+    49.448258,
+    1.05687,
+    49.450052
+   ],
+   "cell": [
+    382,
+    20676
+   ],
+   "seed": "harbor",
+   "cats": {
+    "substation": 1,
+    "harbor": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0135",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.186263,
+   "lat": 49.528027,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.184883,
+    49.527131,
+    0.187643,
+    49.528923
+   ],
+   "cell": [
+    67,
+    20720
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 2
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0136",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.281765,
+   "lat": 49.089045,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.280385,
+    49.088142,
+    1.283144,
+    49.089949
+   ],
+   "cell": [
+    464,
+    20476
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 2
+   },
+   "osm_objects": 29,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0137",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.542232,
+   "lat": 49.488607,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.540852,
+    49.487711,
+    0.543612,
+    49.489503
+   ],
+   "cell": [
+    196,
+    20698
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 1,
+    "helipad": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0138",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.221057,
+   "lat": 49.211778,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.219677,
+    49.210876,
+    1.222437,
+    49.212679
+   ],
+   "cell": [
+    442,
+    20544
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0139",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.143792,
+   "lat": 49.027565,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.142413,
+    49.02666,
+    1.145172,
+    49.02847
+   ],
+   "cell": [
+    414,
+    20442
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 3,
+    "vehicle": 2
+   },
+   "osm_objects": 77,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0140",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.386624,
+   "lat": 49.014898,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.385244,
+    49.013993,
+    1.388004,
+    49.015803
+   ],
+   "cell": [
+    502,
+    20435
+   ],
+   "seed": "train station",
+   "cats": {
+    "roundabout": 5,
+    "vehicle": 4,
+    "train station": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0141",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.45561,
+   "lat": 49.107113,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.45423,
+    49.10621,
+    1.45699,
+    49.108017
+   ],
+   "cell": [
+    527,
+    20486
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 5,
+    "vehicle": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0142",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.198981,
+   "lat": 49.022137,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.197602,
+    49.021232,
+    1.200361,
+    49.023042
+   ],
+   "cell": [
+    434,
+    20439
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0143",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.757469,
+   "lat": 49.621075,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.756089,
+    49.620181,
+    0.758849,
+    49.621969
+   ],
+   "cell": [
+    274,
+    20772
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "basketball court": 2,
+    "vehicle": 2,
+    "ground track field": 2,
+    "swimming pool": 1
+   },
+   "osm_objects": 50,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0144",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.345232,
+   "lat": 49.164887,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.343852,
+    49.163984,
+    1.346612,
+    49.165789
+   ],
+   "cell": [
+    487,
+    20518
+   ],
+   "seed": "construction site",
+   "cats": {
+    "soccer field": 2,
+    "construction site": 2,
+    "swimming pool": 1
+   },
+   "osm_objects": 63,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0145",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.030655,
+   "lat": 49.429418,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.029275,
+    49.42852,
+    1.032034,
+    49.430315
+   ],
+   "cell": [
+    373,
+    20665
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "substation": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0146",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.527356,
+   "lat": 49.899156,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.525976,
+    49.898267,
+    1.528736,
+    49.900045
+   ],
+   "cell": [
+    553,
+    20928
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 10
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0147",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.384943,
+   "lat": 49.747835,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.383564,
+    49.746944,
+    0.386323,
+    49.748727
+   ],
+   "cell": [
+    139,
+    20843
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 4,
+    "ground track field": 1
+   },
+   "osm_objects": 34,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0148",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.378346,
+   "lat": 49.733569,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.376966,
+    49.732677,
+    1.379725,
+    49.734461
+   ],
+   "cell": [
+    499,
+    20835
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "wastewater plant": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0149",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.629456,
+   "lat": 49.64431,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.628076,
+    49.643416,
+    1.630835,
+    49.645203
+   ],
+   "cell": [
+    590,
+    20785
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0150",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.60018,
+   "lat": 49.087238,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.598801,
+    49.086335,
+    0.60156,
+    49.088142
+   ],
+   "cell": [
+    217,
+    20475
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 8
+   },
+   "osm_objects": 20,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0151",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.558789,
+   "lat": 49.483229,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.557409,
+    49.482333,
+    0.560168,
+    49.484126
+   ],
+   "cell": [
+    202,
+    20695
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 50
+   },
+   "osm_objects": 77,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0152",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.889923,
+   "lat": 49.667533,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.888543,
+    49.66664,
+    0.891303,
+    49.668426
+   ],
+   "cell": [
+    322,
+    20798
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "tennis court": 3
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0153",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.09796,
+   "lat": 49.506529,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.096581,
+    49.505633,
+    0.09934,
+    49.507425
+   ],
+   "cell": [
+    35,
+    20708
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 7,
+    "vehicle": 1
+   },
+   "osm_objects": 84,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0154",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.174146,
+   "lat": 49.398898,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.172766,
+    49.398,
+    1.175526,
+    49.399796
+   ],
+   "cell": [
+    425,
+    20648
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 9,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0155",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.210019,
+   "lat": 49.258624,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.208639,
+    49.257724,
+    1.211399,
+    49.259525
+   ],
+   "cell": [
+    438,
+    20570
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 5
+   },
+   "osm_objects": 128,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0156",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.091363,
+   "lat": 49.427623,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.089983,
+    49.426726,
+    1.092742,
+    49.42852
+   ],
+   "cell": [
+    395,
+    20664
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0157",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.110679,
+   "lat": 49.476058,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.109299,
+    49.475161,
+    1.112059,
+    49.476954
+   ],
+   "cell": [
+    402,
+    20691
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 9,
+    "substation": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0158",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.094122,
+   "lat": 49.404285,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.092742,
+    49.403388,
+    1.095502,
+    49.405183
+   ],
+   "cell": [
+    396,
+    20651
+   ],
+   "seed": "stadium",
+   "cats": {
+    "stadium": 1,
+    "soccer field": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 52,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0159",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.484284,
+   "lat": 49.366563,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.482904,
+    49.365664,
+    0.485663,
+    49.367461
+   ],
+   "cell": [
+    175,
+    20630
+   ],
+   "seed": "golf field",
+   "cats": {
+    "substation": 1,
+    "golf field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0160",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.525675,
+   "lat": 49.474265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.524296,
+    49.473368,
+    0.527055,
+    49.475161
+   ],
+   "cell": [
+    190,
+    20690
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0161",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.698442,
+   "lat": 49.758532,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.697062,
+    49.757641,
+    1.699822,
+    49.759424
+   ],
+   "cell": [
+    615,
+    20849
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 2,
+    "service area": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0162",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.445651,
+   "lat": 49.476058,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.444272,
+    49.475161,
+    0.447031,
+    49.476954
+   ],
+   "cell": [
+    161,
+    20691
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0163",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.378346,
+   "lat": 50.060634,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.376966,
+    50.059748,
+    1.379725,
+    50.061519
+   ],
+   "cell": [
+    499,
+    21019
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0164",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.368387,
+   "lat": 49.337802,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.367007,
+    49.336903,
+    0.369766,
+    49.338701
+   ],
+   "cell": [
+    133,
+    20614
+   ],
+   "seed": "overpass",
+   "cats": {
+    "bridge": 2,
+    "overpass": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0165",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.372827,
+   "lat": 49.39351,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.371447,
+    49.392612,
+    1.374206,
+    49.394408
+   ],
+   "cell": [
+    497,
+    20645
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "chimney": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0166",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.530115,
+   "lat": 49.606772,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.528736,
+    49.605878,
+    1.531495,
+    49.607666
+   ],
+   "cell": [
+    554,
+    20764
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0167",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.133833,
+   "lat": 49.499361,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.132454,
+    49.498465,
+    0.135213,
+    49.500257
+   ],
+   "cell": [
+    48,
+    20704
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 1,
+    "service area": 1,
+    "substation": 1
+   },
+   "osm_objects": 360,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0168",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.425256,
+   "lat": 49.067355,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.423876,
+    49.066451,
+    1.426636,
+    49.068259
+   ],
+   "cell": [
+    516,
+    20464
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 3
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0169",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.837493,
+   "lat": 49.31802,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.836114,
+    49.31712,
+    0.838873,
+    49.318919
+   ],
+   "cell": [
+    303,
+    20603
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 2,
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0170",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.176906,
+   "lat": 49.310824,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.175526,
+    49.309925,
+    1.178285,
+    49.311724
+   ],
+   "cell": [
+    426,
+    20599
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 4,
+    "chimney": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0171",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.20726,
+   "lat": 49.027565,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.20588,
+    49.02666,
+    1.208639,
+    49.02847
+   ],
+   "cell": [
+    437,
+    20442
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 3
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0172",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.707799,
+   "lat": 49.860036,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.706419,
+    49.859147,
+    0.709179,
+    49.860925
+   ],
+   "cell": [
+    256,
+    20906
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2,
+    "substation": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0173",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.972706,
+   "lat": 49.5334,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.971327,
+    49.532505,
+    0.974086,
+    49.534295
+   ],
+   "cell": [
+    352,
+    20723
+   ],
+   "seed": "construction site",
+   "cats": {
+    "storage tank": 2,
+    "water tower": 1,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0174",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.025136,
+   "lat": 49.416853,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.023756,
+    49.415956,
+    1.026516,
+    49.417751
+   ],
+   "cell": [
+    371,
+    20658
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 4
+   },
+   "osm_objects": 24,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0175",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.074806,
+   "lat": 49.422238,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.073426,
+    49.421341,
+    1.076186,
+    49.423136
+   ],
+   "cell": [
+    389,
+    20661
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 10
+   },
+   "osm_objects": 47,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0176",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.121717,
+   "lat": 49.018518,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.120337,
+    49.017613,
+    1.123096,
+    49.019422
+   ],
+   "cell": [
+    406,
+    20437
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "vehicle": 5,
+    "basketball court": 2,
+    "soccer field": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0177",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.829215,
+   "lat": 49.352185,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.827835,
+    49.351286,
+    0.830595,
+    49.353083
+   ],
+   "cell": [
+    300,
+    20622
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1,
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0178",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.139352,
+   "lat": 49.504737,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.137973,
+    49.503841,
+    0.140732,
+    49.505633
+   ],
+   "cell": [
+    50,
+    20707
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 3
+   },
+   "osm_objects": 287,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0179",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.099641,
+   "lat": 49.429418,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.098261,
+    49.42852,
+    1.101021,
+    49.430315
+   ],
+   "cell": [
+    398,
+    20665
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 7
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0180",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.107919,
+   "lat": 49.416853,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10654,
+    49.415956,
+    1.109299,
+    49.417751
+   ],
+   "cell": [
+    401,
+    20658
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 32,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 46,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0181",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.539473,
+   "lat": 49.6318,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.538093,
+    49.630906,
+    0.540852,
+    49.632694
+   ],
+   "cell": [
+    195,
+    20778
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "vehicle": 1
+   },
+   "osm_objects": 33,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0182",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.772947,
+   "lat": 49.282031,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.771567,
+    49.281131,
+    1.774327,
+    49.282931
+   ],
+   "cell": [
+    642,
+    20583
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 7,
+    "substation": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0183",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.564308,
+   "lat": 49.488607,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.562928,
+    49.487711,
+    0.565687,
+    49.489503
+   ],
+   "cell": [
+    204,
+    20698
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 9,
+    "vehicle": 5,
+    "substation": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0184",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.103479,
+   "lat": 49.551306,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.1021,
+    49.550411,
+    0.104859,
+    49.552201
+   ],
+   "cell": [
+    37,
+    20733
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0185",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.049971,
+   "lat": 49.719298,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.048591,
+    49.718406,
+    1.051351,
+    49.720191
+   ],
+   "cell": [
+    380,
+    20827
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 36,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0186",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.776785,
+   "lat": 49.080009,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.775406,
+    49.079105,
+    0.778165,
+    49.080913
+   ],
+   "cell": [
+    281,
+    20471
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 6,
+    "roundabout": 4,
+    "swimming pool": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0187",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.107919,
+   "lat": 49.547725,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10654,
+    49.54683,
+    1.109299,
+    49.54862
+   ],
+   "cell": [
+    401,
+    20731
+   ],
+   "seed": "golf field",
+   "cats": {
+    "swimming pool": 1,
+    "golf field": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0188",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.938244,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.937356,
+    1.084464,
+    49.939132
+   ],
+   "cell": [
+    392,
+    20950
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0189",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.843012,
+   "lat": 49.647883,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.841632,
+    49.64699,
+    0.844392,
+    49.648776
+   ],
+   "cell": [
+    305,
+    20787
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 2,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0190",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.80438,
+   "lat": 49.477851,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.803,
+    49.476954,
+    0.80576,
+    49.478747
+   ],
+   "cell": [
+    291,
+    20692
+   ],
+   "seed": "crane",
+   "cats": {
+    "water tower": 1,
+    "crane": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0191",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.485964,
+   "lat": 49.09808,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.484584,
+    49.097177,
+    1.487344,
+    49.098984
+   ],
+   "cell": [
+    538,
+    20481
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0192",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.216617,
+   "lat": 49.499361,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.215237,
+    49.498465,
+    0.217997,
+    49.500257
+   ],
+   "cell": [
+    78,
+    20704
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0193",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.511878,
+   "lat": 49.357577,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.510498,
+    49.356678,
+    0.513258,
+    49.358476
+   ],
+   "cell": [
+    185,
+    20625
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0194",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.472167,
+   "lat": 49.397102,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.470787,
+    49.396204,
+    1.473547,
+    49.398
+   ],
+   "cell": [
+    533,
+    20647
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0195",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.80438,
+   "lat": 49.628225,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.803,
+    49.627332,
+    0.80576,
+    49.629119
+   ],
+   "cell": [
+    291,
+    20776
+   ],
+   "seed": "service area",
+   "cats": {
+    "roundabout": 1,
+    "tennis court": 1,
+    "service area": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0196",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.441813,
+   "lat": 49.045655,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.440433,
+    49.044751,
+    1.443193,
+    49.04656
+   ],
+   "cell": [
+    522,
+    20452
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0197",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.35351,
+   "lat": 49.173908,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.352131,
+    49.173006,
+    1.35489,
+    49.17481
+   ],
+   "cell": [
+    490,
+    20523
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 2,
+    "train station": 1
+   },
+   "osm_objects": 38,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0198",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.301081,
+   "lat": 49.011278,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.299701,
+    49.010373,
+    1.302461,
+    49.012183
+   ],
+   "cell": [
+    471,
+    20433
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 6
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0199",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.223816,
+   "lat": 49.043847,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.222437,
+    49.042942,
+    1.225196,
+    49.044751
+   ],
+   "cell": [
+    443,
+    20451
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0200",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.70504,
+   "lat": 48.819053,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.70366,
+    48.818145,
+    0.706419,
+    48.819962
+   ],
+   "cell": [
+    255,
+    20327
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0201",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.143792,
+   "lat": 49.467092,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.142413,
+    49.466195,
+    1.145172,
+    49.467989
+   ],
+   "cell": [
+    414,
+    20686
+   ],
+   "seed": "construction site",
+   "cats": {
+    "substation": 1,
+    "construction site": 1,
+    "vehicle": 1,
+    "tennis court": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0202",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.610139,
+   "lat": 49.300029,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.60876,
+    49.299129,
+    1.611519,
+    49.300929
+   ],
+   "cell": [
+    583,
+    20593
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 3,
+    "water tower": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0203",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.862328,
+   "lat": 49.15045,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.860949,
+    49.149547,
+    0.863708,
+    49.151352
+   ],
+   "cell": [
+    312,
+    20510
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 7,
+    "swimming pool": 2
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0204",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.210019,
+   "lat": 49.27303,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.208639,
+    49.27213,
+    1.211399,
+    49.27393
+   ],
+   "cell": [
+    438,
+    20578
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 3,
+    "ground track field": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0205",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.958909,
+   "lat": 49.445567,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.957529,
+    49.44467,
+    0.960289,
+    49.446464
+   ],
+   "cell": [
+    347,
+    20674
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "tennis court": 1,
+    "vehicle": 1,
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0206",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.608459,
+   "lat": 49.099887,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.607079,
+    49.098984,
+    0.609839,
+    49.10079
+   ],
+   "cell": [
+    220,
+    20482
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "roundabout": 1,
+    "substation": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0207",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.107919,
+   "lat": 49.380937,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10654,
+    49.380038,
+    1.109299,
+    49.381835
+   ],
+   "cell": [
+    401,
+    20638
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 141,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0208",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.241452,
+   "lat": 49.472472,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.240072,
+    49.471575,
+    0.242832,
+    49.473368
+   ],
+   "cell": [
+    87,
+    20689
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 36
+   },
+   "osm_objects": 44,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0209",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.143792,
+   "lat": 49.407876,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.142413,
+    49.406979,
+    1.145172,
+    49.408774
+   ],
+   "cell": [
+    414,
+    20653
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 2,
+    "tennis court": 2,
+    "vehicle": 2,
+    "substation": 1
+   },
+   "osm_objects": 44,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0210",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.208339,
+   "lat": 49.705024,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.206959,
+    49.704131,
+    0.209718,
+    49.705916
+   ],
+   "cell": [
+    75,
+    20819
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 6,
+    "vehicle": 2
+   },
+   "osm_objects": 16,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0211",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.472167,
+   "lat": 49.092659,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.470787,
+    49.091756,
+    1.473547,
+    49.093563
+   ],
+   "cell": [
+    533,
+    20478
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 9,
+    "substation": 1,
+    "bridge": 1
+   },
+   "osm_objects": 65,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0212",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.080325,
+   "lat": 48.915258,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.078945,
+    48.914352,
+    1.081705,
+    48.916165
+   ],
+   "cell": [
+    391,
+    20380
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0213",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.049971,
+   "lat": 49.463505,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.048591,
+    49.462608,
+    1.051351,
+    49.464402
+   ],
+   "cell": [
+    380,
+    20684
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "vehicle": 3
+   },
+   "osm_objects": 149,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0214",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.900961,
+   "lat": 49.148645,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.899581,
+    49.147742,
+    0.90234,
+    49.149547
+   ],
+   "cell": [
+    326,
+    20509
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 7,
+    "roundabout": 1
+   },
+   "osm_objects": 196,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0215",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.782304,
+   "lat": 49.799516,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.780924,
+    49.798625,
+    0.783684,
+    49.800406
+   ],
+   "cell": [
+    283,
+    20872
+   ],
+   "seed": "golf field",
+   "cats": {
+    "golf field": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0216",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.070366,
+   "lat": 49.511905,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.068986,
+    49.511009,
+    0.071746,
+    49.5128
+   ],
+   "cell": [
+    25,
+    20711
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "roundabout": 4,
+    "lighthouse": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0217",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.271806,
+   "lat": 49.449155,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.270426,
+    49.448258,
+    0.273186,
+    49.450052
+   ],
+   "cell": [
+    98,
+    20676
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 2
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0218",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.041693,
+   "lat": 49.434801,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.040313,
+    49.433904,
+    1.043072,
+    49.435699
+   ],
+   "cell": [
+    377,
+    20668
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0219",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.884404,
+   "lat": 49.431212,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.883024,
+    49.430315,
+    0.885784,
+    49.43211
+   ],
+   "cell": [
+    320,
+    20666
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0220",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.066528,
+   "lat": 49.434801,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.065148,
+    49.433904,
+    1.067907,
+    49.435699
+   ],
+   "cell": [
+    386,
+    20668
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0221",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.234854,
+   "lat": 49.309025,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.233474,
+    49.308126,
+    1.236234,
+    49.309925
+   ],
+   "cell": [
+    447,
+    20598
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 19,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0222",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.463888,
+   "lat": 49.09808,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.462509,
+    49.097177,
+    1.465268,
+    49.098984
+   ],
+   "cell": [
+    530,
+    20481
+   ],
+   "seed": "helipad",
+   "cats": {
+    "vehicle": 2,
+    "helipad": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0223",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.331435,
+   "lat": 48.978688,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.330055,
+    48.977783,
+    1.332815,
+    48.979594
+   ],
+   "cell": [
+    482,
+    20415
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0224",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.439053,
+   "lat": 49.249619,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.437674,
+    49.248718,
+    1.440433,
+    49.25052
+   ],
+   "cell": [
+    521,
+    20565
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 21,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0225",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.282844,
+   "lat": 49.701454,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.281464,
+    49.700562,
+    0.284223,
+    49.702347
+   ],
+   "cell": [
+    102,
+    20817
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 1,
+    "train station": 1
+   },
+   "osm_objects": 29,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0226",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.027895,
+   "lat": 49.406081,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.026516,
+    49.405183,
+    1.029275,
+    49.406979
+   ],
+   "cell": [
+    372,
+    20652
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0227",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.187943,
+   "lat": 49.389918,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.186564,
+    49.38902,
+    1.189323,
+    49.390816
+   ],
+   "cell": [
+    430,
+    20643
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0228",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.061009,
+   "lat": 49.922257,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.059629,
+    49.921369,
+    1.062388,
+    49.923146
+   ],
+   "cell": [
+    384,
+    20941
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0229",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.05273,
+   "lat": 49.424033,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.051351,
+    49.423136,
+    1.05411,
+    49.424931
+   ],
+   "cell": [
+    381,
+    20662
+   ],
+   "seed": "construction site",
+   "cats": {
+    "bridge": 2,
+    "roundabout": 1,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 30,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0230",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.186263,
+   "lat": 49.486815,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.184883,
+    49.485918,
+    0.187643,
+    49.487711
+   ],
+   "cell": [
+    67,
+    20697
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "roundabout": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0231",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.331435,
+   "lat": 49.163082,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.330055,
+    49.16218,
+    1.332815,
+    49.163984
+   ],
+   "cell": [
+    482,
+    20517
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 7,
+    "vehicle": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0232",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.596342,
+   "lat": 49.092659,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.594962,
+    49.091756,
+    1.597722,
+    49.093563
+   ],
+   "cell": [
+    578,
+    20478
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "substation": 1,
+    "ground track field": 1,
+    "soccer field": 1
+   },
+   "osm_objects": 27,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0233",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.939593,
+   "lat": 49.900933,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.938213,
+    49.900045,
+    0.940973,
+    49.901822
+   ],
+   "cell": [
+    340,
+    20929
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "substation": 1,
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0234",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.025136,
+   "lat": 49.382733,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.023756,
+    49.381835,
+    1.026516,
+    49.383631
+   ],
+   "cell": [
+    371,
+    20639
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "vehicle": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0235",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.107919,
+   "lat": 49.599618,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10654,
+    49.598724,
+    1.109299,
+    49.600513
+   ],
+   "cell": [
+    401,
+    20760
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 66,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0236",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.227655,
+   "lat": 49.524445,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.226275,
+    49.523549,
+    0.229034,
+    49.52534
+   ],
+   "cell": [
+    82,
+    20718
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 28
+   },
+   "osm_objects": 40,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0237",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.044452,
+   "lat": 49.285631,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.043072,
+    49.284731,
+    1.045832,
+    49.286531
+   ],
+   "cell": [
+    378,
+    20585
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "swimming pool": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0238",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.030655,
+   "lat": 49.91515,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.029275,
+    49.914262,
+    1.032034,
+    49.916039
+   ],
+   "cell": [
+    373,
+    20937
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 5,
+    "vehicle": 1
+   },
+   "osm_objects": 41,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0239",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.168627,
+   "lat": 49.215383,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.167248,
+    49.214482,
+    1.170007,
+    49.216284
+   ],
+   "cell": [
+    423,
+    20546
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 10,
+    "vehicle": 1
+   },
+   "osm_objects": 91,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0240",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.909239,
+   "lat": 49.35578,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.907859,
+    49.354881,
+    0.910619,
+    49.356678
+   ],
+   "cell": [
+    329,
+    20624
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 35,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0241",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.099641,
+   "lat": 49.440185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.098261,
+    49.439288,
+    1.101021,
+    49.441082
+   ],
+   "cell": [
+    398,
+    20671
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "construction site": 1
+   },
+   "osm_objects": 178,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0242",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.230414,
+   "lat": 49.604983,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.229034,
+    49.604089,
+    0.231794,
+    49.605878
+   ],
+   "cell": [
+    83,
+    20763
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 6,
+    "tennis court": 1,
+    "substation": 1
+   },
+   "osm_objects": 77,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0243",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.462208,
+   "lat": 49.476058,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.460828,
+    49.475161,
+    0.463588,
+    49.476954
+   ],
+   "cell": [
+    167,
+    20691
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 18,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0244",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.080325,
+   "lat": 49.601407,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.078945,
+    49.600513,
+    1.081705,
+    49.602301
+   ],
+   "cell": [
+    391,
+    20761
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0245",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.047211,
+   "lat": 49.445567,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.045832,
+    49.44467,
+    1.048591,
+    49.446464
+   ],
+   "cell": [
+    379,
+    20674
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0246",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.027895,
+   "lat": 49.29643,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.026516,
+    49.29553,
+    1.029275,
+    49.29733
+   ],
+   "cell": [
+    372,
+    20591
+   ],
+   "seed": "harbor",
+   "cats": {
+    "harbor": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0247",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.818177,
+   "lat": 49.364766,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.816797,
+    49.363867,
+    0.819557,
+    49.365664
+   ],
+   "cell": [
+    296,
+    20629
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0248",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.522916,
+   "lat": 49.35578,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.521536,
+    49.354881,
+    0.524296,
+    49.356678
+   ],
+   "cell": [
+    189,
+    20624
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0249",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.095201,
+   "lat": 49.535191,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.093821,
+    49.534295,
+    0.096581,
+    49.536086
+   ],
+   "cell": [
+    34,
+    20724
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0250",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.20726,
+   "lat": 49.531609,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.20588,
+    49.530714,
+    1.208639,
+    49.532505
+   ],
+   "cell": [
+    437,
+    20722
+   ],
+   "seed": "service area",
+   "cats": {
+    "vehicle": 4,
+    "service area": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0251",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.392143,
+   "lat": 49.080009,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.390763,
+    49.079105,
+    1.393523,
+    49.080913
+   ],
+   "cell": [
+    504,
+    20471
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 2
+   },
+   "osm_objects": 49,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0252",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.193462,
+   "lat": 48.775428,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.192083,
+    48.774519,
+    1.194842,
+    48.776337
+   ],
+   "cell": [
+    432,
+    20303
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0253",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.301081,
+   "lat": 49.148645,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.299701,
+    49.147742,
+    1.302461,
+    49.149547
+   ],
+   "cell": [
+    471,
+    20509
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3,
+    "swimming pool": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0254",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.632215,
+   "lat": 49.303628,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.630835,
+    49.302728,
+    1.633595,
+    49.304527
+   ],
+   "cell": [
+    591,
+    20595
+   ],
+   "seed": "airplane",
+   "cats": {
+    "vehicle": 1,
+    "airplane": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0255",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.95339,
+   "lat": 49.554886,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.95201,
+    49.553991,
+    0.95477,
+    49.555781
+   ],
+   "cell": [
+    345,
+    20735
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2,
+    "basketball court": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0256",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.345232,
+   "lat": 49.159473,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.343852,
+    49.158571,
+    1.346612,
+    49.160375
+   ],
+   "cell": [
+    487,
+    20515
+   ],
+   "seed": "construction site",
+   "cats": {
+    "basketball court": 1,
+    "vehicle": 1,
+    "substation": 1,
+    "construction site": 1
+   },
+   "osm_objects": 20,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0257",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.036174,
+   "lat": 49.485022,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.034794,
+    49.484126,
+    1.037553,
+    49.485918
+   ],
+   "cell": [
+    375,
+    20696
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "substation": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0258",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.400421,
+   "lat": 49.14684,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.399041,
+    49.145937,
+    1.401801,
+    49.147742
+   ],
+   "cell": [
+    507,
+    20508
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 8
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0259",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.036174,
+   "lat": 49.449155,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.034794,
+    49.448258,
+    1.037553,
+    49.450052
+   ],
+   "cell": [
+    375,
+    20676
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 26,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0260",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.373906,
+   "lat": 49.249619,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.372526,
+    49.248718,
+    0.375285,
+    49.25052
+   ],
+   "cell": [
+    135,
+    20565
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "soccer field": 1,
+    "storage tank": 1,
+    "wastewater plant": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0261",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.183503,
+   "lat": 49.495777,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.182124,
+    49.494881,
+    0.184883,
+    49.496673
+   ],
+   "cell": [
+    66,
+    20702
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2,
+    "storage tank": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0262",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.716077,
+   "lat": 49.105307,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.714698,
+    49.104404,
+    0.717457,
+    49.10621
+   ],
+   "cell": [
+    259,
+    20485
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 6
+   },
+   "osm_objects": 41,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0263",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.547751,
+   "lat": 49.474265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.546371,
+    49.473368,
+    0.549131,
+    49.475161
+   ],
+   "cell": [
+    198,
+    20690
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 28
+   },
+   "osm_objects": 44,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0264",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.947871,
+   "lat": 49.298229,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.946492,
+    49.29733,
+    0.949251,
+    49.299129
+   ],
+   "cell": [
+    343,
+    20592
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3,
+    "swimming pool": 1
+   },
+   "osm_objects": 24,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0265",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.528435,
+   "lat": 49.815543,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.527055,
+    49.814653,
+    0.529814,
+    49.816433
+   ],
+   "cell": [
+    191,
+    20881
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 6
+   },
+   "osm_objects": 12,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0266",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.357349,
+   "lat": 49.738919,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.355969,
+    49.738028,
+    0.358729,
+    49.739811
+   ],
+   "cell": [
+    129,
+    20838
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 8,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0267",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.107919,
+   "lat": 49.483229,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10654,
+    49.482333,
+    1.109299,
+    49.484126
+   ],
+   "cell": [
+    401,
+    20695
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 41,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0268",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.441979,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.441082,
+    1.084464,
+    49.442876
+   ],
+   "cell": [
+    392,
+    20672
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "bridge": 4
+   },
+   "osm_objects": 74,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0269",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.171387,
+   "lat": 49.013088,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.170007,
+    49.012183,
+    1.172766,
+    49.013993
+   ],
+   "cell": [
+    424,
+    20434
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 7,
+    "roundabout": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0270",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.426335,
+   "lat": 49.443773,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.424955,
+    49.442876,
+    0.427715,
+    49.44467
+   ],
+   "cell": [
+    154,
+    20673
+   ],
+   "seed": "lighthouse",
+   "cats": {
+    "lighthouse": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0271",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.445651,
+   "lat": 49.031184,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.444272,
+    49.030279,
+    0.447031,
+    49.032088
+   ],
+   "cell": [
+    161,
+    20444
+   ],
+   "seed": "toll station",
+   "cats": {
+    "toll station": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0272",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.085844,
+   "lat": 49.922257,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.084464,
+    49.921369,
+    1.087223,
+    49.923146
+   ],
+   "cell": [
+    393,
+    20941
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0273",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.288363,
+   "lat": 49.492192,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.286983,
+    49.491296,
+    0.289742,
+    49.493088
+   ],
+   "cell": [
+    104,
+    20700
+   ],
+   "seed": "overpass",
+   "cats": {
+    "overpass": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0274",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.378346,
+   "lat": 48.842668,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.376966,
+    48.84176,
+    1.379725,
+    48.843576
+   ],
+   "cell": [
+    499,
+    20340
+   ],
+   "seed": "dam",
+   "cats": {
+    "vehicle": 1,
+    "dam": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0275",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.892682,
+   "lat": 48.744504,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.891303,
+    48.743594,
+    0.894062,
+    48.745414
+   ],
+   "cell": [
+    323,
+    20286
+   ],
+   "seed": "helipad",
+   "cats": {
+    "helipad": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0276",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.190703,
+   "lat": 49.801297,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.189323,
+    49.800406,
+    1.192083,
+    49.802187
+   ],
+   "cell": [
+    431,
+    20873
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0277",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.312119,
+   "lat": 49.143229,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.310739,
+    49.142327,
+    1.313498,
+    49.144132
+   ],
+   "cell": [
+    475,
+    20506
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "vehicle": 1,
+    "substation": 1,
+    "solar panel": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0278",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.038933,
+   "lat": 49.513696,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.037553,
+    49.5128,
+    1.040313,
+    49.514592
+   ],
+   "cell": [
+    376,
+    20712
+   ],
+   "seed": "train station",
+   "cats": {
+    "vehicle": 3,
+    "train station": 1
+   },
+   "osm_objects": 23,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0279",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.342473,
+   "lat": 49.783483,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.341093,
+    49.782592,
+    1.343852,
+    49.784374
+   ],
+   "cell": [
+    486,
+    20863
+   ],
+   "seed": "silo",
+   "cats": {
+    "silo": 3,
+    "storage tank": 2
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0280",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.232095,
+   "lat": 49.036611,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.230715,
+    49.035707,
+    1.233474,
+    49.037516
+   ],
+   "cell": [
+    446,
+    20447
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0281",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.383864,
+   "lat": 49.762097,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.382485,
+    49.761206,
+    1.385244,
+    49.762989
+   ],
+   "cell": [
+    501,
+    20851
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "ground track field": 2,
+    "soccer field": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0282",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.594662,
+   "lat": 49.105307,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.593282,
+    49.104404,
+    0.596041,
+    49.10621
+   ],
+   "cell": [
+    215,
+    20485
+   ],
+   "seed": "construction site",
+   "cats": {
+    "construction site": 1,
+    "swimming pool": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0283",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.014098,
+   "lat": 49.312623,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.012718,
+    49.311724,
+    1.015478,
+    49.313523
+   ],
+   "cell": [
+    367,
+    20600
+   ],
+   "seed": "chimney",
+   "cats": {
+    "storage tank": 3,
+    "chimney": 2
+   },
+   "osm_objects": 14,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0284",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.404259,
+   "lat": 49.542354,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.40288,
+    49.541458,
+    0.405639,
+    49.543249
+   ],
+   "cell": [
+    146,
+    20728
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 8
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0285",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.911998,
+   "lat": 48.842668,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.910619,
+    48.84176,
+    0.913378,
+    48.843576
+   ],
+   "cell": [
+    330,
+    20340
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "roundabout": 1,
+    "soccer field": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 28,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0286",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.295562,
+   "lat": 48.768154,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.294182,
+    48.767244,
+    1.296942,
+    48.769063
+   ],
+   "cell": [
+    469,
+    20299
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "substation": 1,
+    "wastewater plant": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0287",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.920277,
+   "lat": 49.722867,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.918897,
+    49.721975,
+    0.921656,
+    49.723758
+   ],
+   "cell": [
+    333,
+    20829
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 11,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0288",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.041693,
+   "lat": 48.991365,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.040313,
+    48.990459,
+    1.043072,
+    48.99227
+   ],
+   "cell": [
+    377,
+    20422
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 4,
+    "vehicle": 1,
+    "substation": 1
+   },
+   "osm_objects": 40,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0289",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.008579,
+   "lat": 49.389918,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.007199,
+    49.38902,
+    1.009959,
+    49.390816
+   ],
+   "cell": [
+    365,
+    20643
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 26
+   },
+   "osm_objects": 28,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0290",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.118957,
+   "lat": 49.459918,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.117577,
+    49.459021,
+    1.120337,
+    49.460815
+   ],
+   "cell": [
+    405,
+    20682
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0291",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.10516,
+   "lat": 49.713946,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10378,
+    49.713054,
+    1.10654,
+    49.714838
+   ],
+   "cell": [
+    400,
+    20824
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 4,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0292",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.210019,
+   "lat": 49.247818,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.208639,
+    49.246917,
+    1.211399,
+    49.248718
+   ],
+   "cell": [
+    438,
+    20564
+   ],
+   "seed": "roundabout",
+   "cats": {
+    "roundabout": 12
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0293",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.463888,
+   "lat": 48.897121,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.462509,
+    48.896214,
+    1.465268,
+    48.898028
+   ],
+   "cell": [
+    530,
+    20370
+   ],
+   "seed": "swimming pool",
+   "cats": {
+    "swimming pool": 4
+   },
+   "osm_objects": 14,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0294",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.083084,
+   "lat": 49.472472,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.081705,
+    49.471575,
+    1.084464,
+    49.473368
+   ],
+   "cell": [
+    392,
+    20689
+   ],
+   "seed": "substation",
+   "cats": {
+    "substation": 4,
+    "water tower": 1
+   },
+   "osm_objects": 73,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0295",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.964428,
+   "lat": 49.531609,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.963048,
+    49.530714,
+    0.965808,
+    49.532505
+   ],
+   "cell": [
+    349,
+    20722
+   ],
+   "seed": "vehicle",
+   "cats": {
+    "vehicle": 7,
+    "substation": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0296",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.15315,
+   "lat": 49.474265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.15177,
+    49.473368,
+    0.154529,
+    49.475161
+   ],
+   "cell": [
+    55,
+    20690
+   ],
+   "seed": "crane",
+   "cats": {
+    "crane": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0297",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.049971,
+   "lat": 49.29643,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.048591,
+    49.29553,
+    1.051351,
+    49.29733
+   ],
+   "cell": [
+    380,
+    20591
+   ],
+   "seed": "dam",
+   "cats": {
+    "dam": 1
+   },
+   "osm_objects": 5,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0298",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.514638,
+   "lat": 49.34859,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.513258,
+    49.347691,
+    0.516017,
+    49.349488
+   ],
+   "cell": [
+    186,
+    20620
+   ],
+   "seed": "helipad",
+   "cats": {
+    "construction site": 1,
+    "helipad": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0299",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.336954,
+   "lat": 49.678247,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.335574,
+    49.677355,
+    1.338333,
+    49.67914
+   ],
+   "cell": [
+    484,
+    20804
+   ],
+   "seed": "service area",
+   "cats": {
+    "service area": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0300",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.580864,
+   "lat": 49.307226,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.579485,
+    49.306326,
+    0.582244,
+    49.308126
+   ],
+   "cell": [
+    210,
+    20597
+   ],
+   "seed": "solar panel",
+   "cats": {
+    "solar panel": 2
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0301",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.367308,
+   "lat": 50.058862,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.365928,
+    50.057976,
+    1.368687,
+    50.059748
+   ],
+   "cell": [
+    495,
+    21018
+   ],
+   "seed": "train station",
+   "cats": {
+    "train station": 1,
+    "substation": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0302",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.85129,
+   "lat": 49.637162,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.849911,
+    49.636268,
+    0.85267,
+    49.638055
+   ],
+   "cell": [
+    308,
+    20781
+   ],
+   "seed": "silo",
+   "cats": {
+    "substation": 2,
+    "silo": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 17,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0303",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.20726,
+   "lat": 49.022137,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.20588,
+    49.021232,
+    1.208639,
+    49.023042
+   ],
+   "cell": [
+    437,
+    20439
+   ],
+   "seed": "airplane",
+   "cats": {
+    "airplane": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0304",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.131074,
+   "lat": 49.515488,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.129694,
+    49.514592,
+    0.132454,
+    49.516384
+   ],
+   "cell": [
+    47,
+    20713
+   ],
+   "seed": "ground track field",
+   "cats": {
+    "soccer field": 2,
+    "ground track field": 2
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0305",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.10516,
+   "lat": 49.445567,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.10378,
+    49.44467,
+    1.10654,
+    49.446464
+   ],
+   "cell": [
+    400,
+    20674
+   ],
+   "seed": "construction site",
+   "cats": {
+    "substation": 3,
+    "vehicle": 1,
+    "construction site": 1
+   },
+   "osm_objects": 176,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0306",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.745352,
+   "lat": 49.477851,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.743973,
+    49.476954,
+    1.746732,
+    49.478747
+   ],
+   "cell": [
+    632,
+    20692
+   ],
+   "seed": "chimney",
+   "cats": {
+    "chimney": 2,
+    "vehicle": 1,
+    "roundabout": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0307",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.547751,
+   "lat": 49.337802,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.546371,
+    49.336903,
+    0.549131,
+    49.338701
+   ],
+   "cell": [
+    198,
+    20614
+   ],
+   "seed": "greenhouse",
+   "cats": {
+    "greenhouse": 8
+   },
+   "osm_objects": 48,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0308",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.536713,
+   "lat": 49.007658,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.535333,
+    49.006753,
+    0.538093,
+    49.008563
+   ],
+   "cell": [
+    194,
+    20431
+   ],
+   "seed": "basketball court",
+   "cats": {
+    "basketball court": 2,
+    "tennis court": 1,
+    "ground track field": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0309",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.925796,
+   "lat": 49.522653,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.924416,
+    49.521758,
+    0.927175,
+    49.523549
+   ],
+   "cell": [
+    335,
+    20717
+   ],
+   "seed": "wastewater plant",
+   "cats": {
+    "storage tank": 1,
+    "wastewater plant": 1,
+    "substation": 1,
+    "vehicle": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0310",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.072047,
+   "lat": 49.116145,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.070667,
+    49.115242,
+    1.073426,
+    49.117048
+   ],
+   "cell": [
+    388,
+    20491
+   ],
+   "seed": "water tower",
+   "cats": {
+    "water tower": 2
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0311",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.786744,
+   "lat": 49.283831,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.785364,
+    49.282931,
+    1.788124,
+    49.284731
+   ],
+   "cell": [
+    647,
+    20584
+   ],
+   "seed": "bridge",
+   "cats": {
+    "bridge": 4,
+    "vehicle": 1
+   },
+   "osm_objects": 43,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0312",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.019617,
+   "lat": 49.411467,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.018237,
+    49.41057,
+    1.020997,
+    49.412365
+   ],
+   "cell": [
+    369,
+    20655
+   ],
+   "seed": "storage tank",
+   "cats": {
+    "storage tank": 20
+   },
+   "osm_objects": 35,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0313",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.232095,
+   "lat": 49.58173,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.230715,
+    49.580836,
+    1.233474,
+    49.582625
+   ],
+   "cell": [
+    446,
+    20750
+   ],
+   "seed": "soccer field",
+   "cats": {
+    "soccer field": 3
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0314",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.597421,
+   "lat": 49.851141,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.596041,
+    49.850251,
+    0.598801,
+    49.85203
+   ],
+   "cell": [
+    216,
+    20901
+   ],
+   "seed": "tennis court",
+   "cats": {
+    "tennis court": 6
+   },
+   "osm_objects": 46,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0315",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.627775,
+   "lat": 49.749618,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.626395,
+    49.748727,
+    0.629155,
+    49.75051
+   ],
+   "cell": [
+    227,
+    20844
+   ],
+   "seed": "random",
+   "cats": {
+    "wastewater plant": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0316",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.205579,
+   "lat": 49.506529,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.204199,
+    49.505633,
+    0.206959,
+    49.507425
+   ],
+   "cell": [
+    74,
+    20708
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 3
+   },
+   "osm_objects": 39,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0317",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.525675,
+   "lat": 49.585308,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.524296,
+    49.584414,
+    0.527055,
+    49.586203
+   ],
+   "cell": [
+    190,
+    20752
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 67,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0318",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.787823,
+   "lat": 49.502945,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.786443,
+    49.502049,
+    0.789203,
+    49.503841
+   ],
+   "cell": [
+    285,
+    20706
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 22,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0319",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.546672,
+   "lat": 49.168495,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.545292,
+    49.167593,
+    1.548052,
+    49.169397
+   ],
+   "cell": [
+    560,
+    20520
+   ],
+   "seed": "random",
+   "cats": {
+    "wastewater plant": 1,
+    "storage tank": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0320",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.336954,
+   "lat": 50.039371,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.335574,
+    50.038485,
+    1.338333,
+    50.040257
+   ],
+   "cell": [
+    484,
+    21007
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 16,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0321",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.233174,
+   "lat": 49.497569,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.231794,
+    49.496673,
+    0.234553,
+    49.498465
+   ],
+   "cell": [
+    84,
+    20703
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 11,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0322",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.552191,
+   "lat": 49.613924,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.550811,
+    49.61303,
+    1.553571,
+    49.614818
+   ],
+   "cell": [
+    562,
+    20768
+   ],
+   "seed": "random",
+   "cats": {
+    "bridge": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 96,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0323",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.674686,
+   "lat": 49.520862,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.673306,
+    49.519966,
+    0.676065,
+    49.521758
+   ],
+   "cell": [
+    244,
+    20716
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0324",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.063768,
+   "lat": 49.386326,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.062388,
+    49.385428,
+    1.065148,
+    49.387224
+   ],
+   "cell": [
+    385,
+    20641
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 6,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0325",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.589143,
+   "lat": 49.078201,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.587763,
+    49.077298,
+    0.590522,
+    49.079105
+   ],
+   "cell": [
+    213,
+    20470
+   ],
+   "seed": "random",
+   "cats": {
+    "soccer field": 2,
+    "substation": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 10,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0326",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.157589,
+   "lat": 49.217185,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.15621,
+    49.216284,
+    1.158969,
+    49.218087
+   ],
+   "cell": [
+    419,
+    20547
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 57,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0327",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.481524,
+   "lat": 48.944265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.480144,
+    48.943359,
+    0.482904,
+    48.945171
+   ],
+   "cell": [
+    174,
+    20396
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 4
+   },
+   "osm_objects": 24,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0328",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.649851,
+   "lat": 49.29463,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.648471,
+    49.29373,
+    0.65123,
+    49.29553
+   ],
+   "cell": [
+    235,
+    20590
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 1
+   },
+   "osm_objects": 51,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0329",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.313198,
+   "lat": 49.522653,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.311818,
+    49.521758,
+    0.314577,
+    49.523549
+   ],
+   "cell": [
+    113,
+    20717
+   ],
+   "seed": "random",
+   "cats": {
+    "greenhouse": 4
+   },
+   "osm_objects": 5,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0330",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.061009,
+   "lat": 48.857195,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.059629,
+    48.856287,
+    1.062388,
+    48.858102
+   ],
+   "cell": [
+    384,
+    20348
+   ],
+   "seed": "random",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0331",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.616737,
+   "lat": 49.099887,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.615357,
+    49.098984,
+    0.618117,
+    49.10079
+   ],
+   "cell": [
+    223,
+    20482
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0332",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.036174,
+   "lat": 49.472472,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.034794,
+    49.471575,
+    1.037553,
+    49.473368
+   ],
+   "cell": [
+    375,
+    20689
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 64,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0333",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.022376,
+   "lat": 49.39351,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.020997,
+    49.392612,
+    1.023756,
+    49.394408
+   ],
+   "cell": [
+    370,
+    20645
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 70,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0334",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.096882,
+   "lat": 49.93114,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.095502,
+    49.930251,
+    1.098261,
+    49.932028
+   ],
+   "cell": [
+    397,
+    20946
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 84,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0335",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.171387,
+   "lat": 49.229801,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.170007,
+    49.2289,
+    1.172766,
+    49.230702
+   ],
+   "cell": [
+    424,
+    20554
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 2
+   },
+   "osm_objects": 10,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0336",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.95615,
+   "lat": 48.748143,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.95477,
+    48.747233,
+    0.957529,
+    48.749053
+   ],
+   "cell": [
+    346,
+    20288
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 3,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0337",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.094122,
+   "lat": 49.858257,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.092742,
+    49.857368,
+    1.095502,
+    49.859147
+   ],
+   "cell": [
+    396,
+    20905
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 32,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0338",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.063768,
+   "lat": 49.406081,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.062388,
+    49.405183,
+    1.065148,
+    49.406979
+   ],
+   "cell": [
+    385,
+    20652
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 2,
+    "vehicle": 1
+   },
+   "osm_objects": 31,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0339",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.404259,
+   "lat": 49.352185,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.40288,
+    49.351286,
+    0.405639,
+    49.353083
+   ],
+   "cell": [
+    146,
+    20622
+   ],
+   "seed": "random",
+   "cats": {
+    "tennis court": 1
+   },
+   "osm_objects": 9,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0340",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.350751,
+   "lat": 49.029374,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.349371,
+    49.02847,
+    1.352131,
+    49.030279
+   ],
+   "cell": [
+    489,
+    20443
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 37,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0341",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.077565,
+   "lat": 49.547725,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.076186,
+    49.54683,
+    1.078945,
+    49.54862
+   ],
+   "cell": [
+    390,
+    20731
+   ],
+   "seed": "random",
+   "cats": {
+    "vehicle": 4,
+    "substation": 1
+   },
+   "osm_objects": 78,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0342",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.5036,
+   "lat": 49.359374,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.50222,
+    49.358476,
+    0.504979,
+    49.360273
+   ],
+   "cell": [
+    182,
+    20626
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 42,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0343",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.812658,
+   "lat": 48.897121,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.811278,
+    48.896214,
+    0.814038,
+    48.898028
+   ],
+   "cell": [
+    294,
+    20370
+   ],
+   "seed": "random",
+   "cats": {
+    "water tower": 1
+   },
+   "osm_objects": 4,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0344",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.047211,
+   "lat": 48.746324,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.045832,
+    48.745414,
+    1.048591,
+    48.747233
+   ],
+   "cell": [
+    379,
+    20287
+   ],
+   "seed": "random",
+   "cats": {
+    "tennis court": 1
+   },
+   "osm_objects": 8,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0345",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.798861,
+   "lat": 49.874265,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.797481,
+    49.873376,
+    0.800241,
+    49.875154
+   ],
+   "cell": [
+    289,
+    20914
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 117,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0346",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.601861,
+   "lat": 49.172103,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.600481,
+    49.171201,
+    1.603241,
+    49.173006
+   ],
+   "cell": [
+    580,
+    20522
+   ],
+   "seed": "random",
+   "cats": {
+    "tennis court": 1,
+    "swimming pool": 1
+   },
+   "osm_objects": 13,
+   "levels": [
+    "novel",
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0347",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.1024,
+   "lat": 48.768154,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.101021,
+    48.767244,
+    1.10378,
+    48.769063
+   ],
+   "cell": [
+    399,
+    20299
+   ],
+   "seed": "random",
+   "cats": {
+    "swimming pool": 1
+   },
+   "osm_objects": 7,
+   "levels": [
+    "novel"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0348",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 1.210019,
+   "lat": 48.962386,
+   "gsd_m": 0.25,
+   "bbox": [
+    1.208639,
+    48.96148,
+    1.211399,
+    48.963291
+   ],
+   "cell": [
+    438,
+    20406
+   ],
+   "seed": "random",
+   "cats": {
+    "basketball court": 1
+   },
+   "osm_objects": 58,
+   "levels": [
+    "seen"
+   ]
+  },
+  {
+   "id": "ign_haute-normandie_0349",
+   "source": "ign",
+   "region": "haute-normandie",
+   "lon": 0.663648,
+   "lat": 49.776355,
+   "gsd_m": 0.25,
+   "bbox": [
+    0.662268,
+    49.775464,
+    0.665028,
+    49.777246
+   ],
+   "cell": [
+    240,
+    20859
+   ],
+   "seed": "random",
+   "cats": {
+    "substation": 1
+   },
+   "osm_objects": 15,
+   "levels": [
+    "novel"
+   ]
+  }
+ ]
+}

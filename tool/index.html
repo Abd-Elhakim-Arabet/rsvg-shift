@@ -1,0 +1,1378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSVG-Shift Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efeff2;--panel:#ffffff;--panel2:#f5f5f7;--line:#e3e3e8;--text:#17181d;--mid:#5c5f6b;--dim:#8b8e99;--acc:#2f4cff;--lav:#ebe8ff;
+  --ok:#1f9d55;--warn:#b7791f;--bad:#e5484d;--r:12px;--shadow:0 1px 2px rgba(23,24,29,.04),0 8px 24px rgba(23,24,29,.06)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:500 13.5px/1.45 "Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+button,select,input,textarea{font:inherit;color:var(--text)}
+input[type=checkbox],input[type=range],input[type=radio]{accent-color:var(--acc)}
+button{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 13px;cursor:pointer;font-weight:600;transition:background .12s,border-color .12s,color .12s}
+button:hover:not(:disabled){border-color:var(--text)}
+button:disabled{opacity:.35;cursor:not-allowed}
+button.on{background:var(--text);border-color:var(--text);color:#fff}
+button.primary{background:var(--text);border-color:var(--text);color:#fff}
+button.primary:hover:not(:disabled){background:#000}
+button.danger{color:var(--bad)}
+button.danger:hover:not(:disabled){border-color:var(--bad)}
+select,input[type=text],input[type=search],textarea{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:5px 9px;outline:none}
+select:focus,input:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(47,76,255,.12)}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--panel2);color:var(--mid)}
+.chip.plain{background:var(--panel2);color:var(--mid)}
+.chip.rerun{background:var(--lav);color:var(--acc)}
+.st-to-review{background:#ececf1;color:var(--mid)}.st-in-progress{background:var(--lav);color:#3b2fb0}
+.st-done{background:#e2f4e9;color:#16723f}.st-rejected{background:#fde8e9;color:#c4323a}
+.arm-sam{background:#e6eaff;color:var(--acc)}.arm-manual{background:#fdf1dc;color:#8a5a00}
+header{height:52px;display:flex;align-items:center;gap:22px;padding:0 22px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0;font-weight:700;letter-spacing:-.2px}
+header h1::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-left:3px}
+nav{display:flex;gap:2px}
+nav button{background:none;border:none;color:var(--mid);padding:6px 10px;border-radius:999px}
+nav button:hover:not(:disabled){color:var(--text);background:var(--panel2)}
+nav button.on{color:var(--text);background:var(--panel2)}
+.grow{flex:1}
+.prog{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:12.5px}
+.bar{width:140px;height:4px;background:#e6e6eb;border-radius:999px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--acc);border-radius:999px}
+main{height:calc(100% - 52px)}
+.view{display:none;height:100%}
+.view.on{display:block}
+/* tiles */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--line);background:var(--bg)}
+.seg{display:inline-flex;background:#e5e5ea;border-radius:999px;padding:3px;gap:2px}
+.seg button{border:none;border-radius:999px;background:transparent;color:var(--mid);padding:4px 12px}
+.seg button:hover:not(:disabled){color:var(--text)}
+.seg button.on{background:var(--panel);color:var(--text);box-shadow:0 1px 3px rgba(23,24,29,.12)}
+#tiles.on{display:flex;flex-direction:column}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;padding:20px 22px;overflow:auto;flex:1;align-content:start;grid-auto-rows:max-content}
+.card{background:var(--panel);border:1px solid transparent;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.card img{width:100%;aspect-ratio:1;display:block;object-fit:cover;background:#dedee4}
+.card .meta{padding:8px 10px 10px;display:flex;flex-direction:column;gap:4px}
+.card .id{font-size:11.5px;color:var(--text);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card .cats{font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;padding:10px;border-top:1px solid var(--line);color:var(--mid)}
+/* editor */
+#editor.on{display:grid;grid-template-rows:50px minmax(0,1fr);grid-template-columns:66px minmax(0,1fr) 400px;height:100%}
+.ebar{grid-column:1/4;display:flex;align-items:center;gap:8px;padding:0 14px;border-bottom:1px solid var(--line);background:var(--panel);min-width:0}
+.ebar .title{font-weight:700;white-space:nowrap;letter-spacing:-.1px}
+.ebar .sub{color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;color:var(--dim);min-width:84px}
+.tools{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0;overflow-y:auto;overflow-x:hidden}
+.tools .lab{font-size:9px;color:var(--dim);text-transform:lowercase;letter-spacing:1.5px;margin-top:4px}
+.tools button{width:52px;padding:4px 0;font-size:10.5px;line-height:1.15;display:flex;flex-direction:column;align-items:center;flex:none;border-radius:10px;border-color:transparent;background:transparent;color:var(--mid)}
+.tools button:hover:not(:disabled){background:var(--panel2);border-color:transparent;color:var(--text)}
+.tools button.on{background:var(--text);color:#fff}
+.tools button b{font-size:13px;font-weight:700}
+.tools button small{color:inherit;opacity:.6;font-size:9px}
+.tools hr{width:36px;border:none;border-top:1px solid var(--line);margin:3px 0}
+#stage{position:relative;overflow:hidden;background:#dcdce2}
+#cv{position:absolute;inset:0;width:100%;height:100%;outline:none}
+.viewbar{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border:none;border-radius:999px;padding:6px 14px;max-width:calc(100% - 24px);box-shadow:var(--shadow)}
+.viewbar label{display:flex;align-items:center;gap:5px;color:var(--mid);cursor:pointer;white-space:nowrap}
+.viewbar input[type=range]{width:70px}
+.hint{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border:none;border-radius:999px;padding:5px 14px;color:var(--mid);font-size:12px;max-width:calc(100% - 24px);box-shadow:var(--shadow)}
+.side{background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.side.big #selBox,.side.big #tileBox{display:none}
+#tileBox summary{cursor:pointer;font-size:10.5px;text-transform:lowercase;letter-spacing:1.8px;color:var(--dim);font-weight:600;list-style:none}
+#tileBox summary::before{content:"▸ "}#tileBox[open] summary::before{content:"▾ "}#tileBox[open] summary{margin-bottom:8px}
+#tileBox{padding:8px 14px}
+.box{padding:12px 14px;border-bottom:1px solid var(--line)}
+.box h3{margin:0 0 8px;font-size:10.5px;text-transform:lowercase;letter-spacing:1.8px;color:var(--dim);font-weight:600;display:flex;align-items:center;gap:6px}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.row+.row{margin-top:8px}
+.objlist{flex:1 1 auto;overflow:auto;min-height:45%}
+.obj{display:flex;align-items:center;gap:7px;padding:3px 14px;border-bottom:1px solid var(--panel2);cursor:pointer}
+.obj:hover{background:var(--panel2)}
+.obj.sel{background:var(--lav)}
+.obj .sw{width:10px;height:10px;border-radius:50%;flex:none}
+.obj .n{color:var(--dim);width:26px;font-size:11px;flex:none;font-variant-numeric:tabular-nums}
+.obj select{flex:1;min-width:0;padding:2px 4px}
+.obj .g{font-size:10px;color:var(--dim);letter-spacing:1px;flex:none}
+.obj .g i{font-style:normal}.obj .g i.miss{color:var(--bad)}
+.obj .sc{font-size:10px;color:var(--dim);width:32px;text-align:right;flex:none;font-variant-numeric:tabular-nums}
+.obj .x{padding:0 6px;border:none;background:none;color:var(--dim)}
+.obj .x:hover{color:var(--bad)}
+.obj.sug .n{color:var(--warn)}.obj.sug select{border-style:dashed}
+.empty{color:var(--dim);padding:14px}
+.catbtn{flex:1;min-width:0;text-align:left;padding:2px 24px 2px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;font-weight:500}
+.catbtn::after{content:"▾";position:absolute;right:9px;color:var(--dim)}
+.obj .catbtn{padding-top:1px;padding-bottom:1px}
+.obj.sug .catbtn{border-style:dashed}
+.pick{position:fixed;z-index:60;width:270px;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgba(23,24,29,.16);display:none;padding:8px}
+.pick input{width:100%;margin-bottom:6px}
+.pick .opts{max-height:300px;overflow:auto}
+.pick .opt{padding:5px 9px;border-radius:8px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.pick .opt.hi{background:var(--text);color:#fff}
+.pick .opt small{color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pick .opt.hi small{color:#c9cbd3}
+.pick .none{color:var(--dim);padding:6px 9px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--text);color:#fff;border:none;padding:9px 18px;border-radius:999px;display:none;z-index:50;font-weight:600;box-shadow:0 8px 24px rgba(23,24,29,.25)}
+/* sentences */
+#sent.on{display:grid;grid-template-rows:50px minmax(0,1fr);grid-template-columns:minmax(0,1fr) 470px;height:100%}
+#sent .ebar{grid-column:1/3}
+#sstage{position:relative;overflow:hidden;background:#dcdce2}
+#scv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.slist{overflow:auto;background:var(--bg);border-left:1px solid var(--line);padding:12px}
+.sc{border:1px solid transparent;border-radius:14px;padding:12px 14px;margin-bottom:10px;background:var(--panel);cursor:pointer;transition:box-shadow .12s}
+.sc:hover{box-shadow:var(--shadow)}
+.sc.cur{border-color:var(--text);box-shadow:var(--shadow)}
+.sc.keep{box-shadow:inset 3px 0 0 var(--ok)}.sc.edit{box-shadow:inset 3px 0 0 var(--acc)}.sc.reject{box-shadow:inset 3px 0 0 var(--bad);opacity:.55}
+.sc.cur.keep{box-shadow:inset 3px 0 0 var(--ok),var(--shadow)}.sc.cur.edit{box-shadow:inset 3px 0 0 var(--acc),var(--shadow)}.sc.cur.reject{box-shadow:inset 3px 0 0 var(--bad),var(--shadow)}
+.sc textarea{width:100%;resize:vertical;font-size:15px;line-height:1.4;margin:8px 0;background:var(--panel2);border-color:transparent;font-weight:500}
+.sc textarea:focus{background:var(--panel);border-color:var(--acc)}
+.sc .meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.sc .why{font-size:11.5px;color:var(--dim);margin-top:2px}
+.sc .warn{font-size:11.5px;color:var(--warn)}
+.sc .bad{font-size:11.5px;color:var(--bad)}
+.k-simple{background:#e2f4e9;color:#16723f}.k-complex{background:#e6eaff;color:var(--acc)}.k-multi{background:var(--lav);color:#3b2fb0}
+.k-zero_hard,.k-zero_easy{background:#fdf1dc;color:#8a5a00}
+.srows td{cursor:pointer}.srows tr:hover td{background:var(--panel2)}
+.kinds tr.on td{background:var(--lav)}.kinds tr.on td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+#sFilt a{color:var(--acc)}
+/* pages (compare, sentences list) */
+.page{max-width:1100px;margin:0 auto;padding:40px 24px 60px;overflow:auto;height:100%}
+.page h2{margin:0 0 10px;font-size:40px;line-height:1.05;font-weight:700;letter-spacing:-1.4px}
+.page h2::after{content:".";color:var(--acc)}
+.page h3{font-size:18px;letter-spacing:-.3px;margin:34px 0 10px}
+.lead{color:var(--mid);max-width:760px;font-size:14.5px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:26px 0}
+.stat{background:var(--panel);border:none;border-radius:16px;padding:18px 20px}
+.stat .k{color:var(--dim);font-size:10.5px;text-transform:lowercase;letter-spacing:1.8px;font-weight:600}
+.stat .v{font-size:34px;font-weight:700;margin:4px 0 2px;letter-spacing:-1px}
+.stat .s{color:var(--dim);font-size:12.5px}
+table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--panel2);vertical-align:top}
+tr:last-child td{border-bottom:none}
+th{color:var(--dim);font-weight:600;font-size:10.5px;text-transform:lowercase;letter-spacing:1.5px;background:var(--panel)}
+td small{color:var(--dim)}
+.overlay{position:fixed;inset:0;background:rgba(23,24,29,.35);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:40}
+.overlay.on{display:flex}
+.modal{background:var(--panel);border:none;border-radius:20px;padding:26px 30px;max-width:780px;max-height:86vh;overflow:auto;margin:16px;box-shadow:0 20px 60px rgba(23,24,29,.2)}
+.modal h2{margin-top:0;font-size:26px;letter-spacing:-.6px}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:5px 16px}
+kbd{background:var(--panel2);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:0 6px;font:600 11px ui-monospace,monospace;color:var(--mid)}
+/* On-demand place context; the annotation canvas stays visible and interactive. */
+#contextPanel{position:fixed;z-index:35;left:82px;bottom:24px;width:min(430px,calc(100vw - 100px));height:min(400px,calc(100vh - 145px));
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;resize:both;min-width:260px;min-height:250px}
+#contextPanel[hidden]{display:none}
+.context-body{height:100%;display:flex;flex-direction:column}
+.context-head{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+#contextTitle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1;font-size:12px}
+#contextMap{width:100%;flex:1;min-height:0;border:0;background:var(--panel2)}
+#contextMap[hidden]{display:none}
+#contextInfo{margin:0;padding:8px 12px;font-size:11.5px;color:var(--mid)}
+#contextLink{padding:0 12px 8px;font-size:12px}
+@media(max-width:600px){#contextPanel{left:12px;width:calc(100vw - 24px)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>RSVG-Shift review</h1>
+  <nav><button data-go="tiles">Tiles</button><button data-go="compare">SAM vs manual</button><button data-go="sentences">Sentences</button><button onclick="location.href='/compare'">Writer test</button><button id="helpBtn">Help <kbd>?</kbd></button></nav>
+  <div class="grow"></div>
+  <div class="prog"><span id="progTxt">…</span><div class="bar"><i id="progBar" style="width:0"></i></div></div>
+  <button id="exportBtn" title="Write every tile marked done to data/export/">Export done tiles</button>
+</header>
+<main>
+  <!-- TILES -->
+  <section id="tiles" class="view">
+    <div class="filters">
+      <div class="seg" id="fStatus"></div>
+      <select id="fSource"><option value="">all sources</option></select>
+      <input type="search" id="fCat" list="catList" placeholder="any category (type to search)" style="width:200px"><datalist id="catList"></datalist>
+      <label class="row" title="Only the tiles chosen to fill the benchmark quotas (scripts/select_tiles.py), in the planned order"><input type="checkbox" id="fBench"> benchmark tiles</label>
+      <label class="row" style="color:var(--dim)"><input type="checkbox" id="fStudy"> comparison tiles only</label>
+      <input type="search" id="fSearch" placeholder="search tile id" style="width:170px">
+      <select id="fSort"><option value="id">sort: planned order / tile id</option><option value="most">sort: most objects</option><option value="fewest">sort: fewest objects</option></select>
+      <div class="grow"></div>
+      <span id="fCount" style="color:var(--dim)"></span>
+      <button id="fClear" style="display:none">Clear filters</button>
+      <button class="primary" id="startBtn">Review next ›</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="pager"><button id="pgPrev">‹</button><span id="pgTxt"></span><button id="pgNext">›</button></div>
+  </section>
+
+  <!-- EDITOR -->
+  <section id="editor" class="view">
+    <div class="ebar">
+      <button id="backBtn" title="Back to the list">‹ Back</button>
+      <span class="title" id="eTitle"></span>
+      <span id="eArm"></span><span id="eStatus"></span><span class="sub" id="eSub"></span>
+      <div class="grow"></div>
+      <button id="eContext" aria-controls="contextPanel" aria-expanded="false" title="Show OpenStreetMap place names and nearby land use">Map context</button>
+      <span class="timer" id="eTimer" title="Active time on this tile (pauses after 60 s without input)"></span>
+      <button id="prevBtn" title="Previous tile (←)">‹ Prev</button>
+      <button id="nextBtn" title="Next tile (→)">Next ›</button>
+      <button id="saveBtn" title="Save (Ctrl+S)">Save</button>
+      <button class="primary" id="doneBtn" title="I checked everything on this tile and I am satisfied (D)">✓ Mark done</button>
+    </div>
+    <div class="tools" id="tools">
+      <div class="lab">Edit</div>
+      <button data-target="box" title="Edit upright boxes (1)"><b>▭</b>Box<small>1</small></button>
+      <button data-target="rot" title="Edit rotated boxes (2)"><b>◇</b>Rotated<small>2</small></button>
+      <button data-target="mask" title="Edit masks (3)"><b>◐</b>Mask<small>3</small></button>
+      <hr>
+      <div class="lab">Tool</div>
+      <button data-tool="edit" title="Select, move, resize, rotate (V)"><b>↖</b>Select<small>V</small></button>
+      <button data-tool="new" title="Draw a new object as a box (N)"><b>＋</b>New<small>N</small></button>
+      <button data-tool="brush" title="Paint the mask (B); hold Shift to erase"><b>✎</b>Brush<small>B</small></button>
+      <button data-tool="erase" title="Erase from the mask (E)"><b>⌫</b>Erase<small>E</small></button>
+      <button data-tool="poly" title="Polygon: click points, Enter adds, Shift+Enter cuts (P)"><b>⬠</b>Polygon<small>P</small></button>
+      <button data-tool="sam" title="SAM click: left = object, right = background (S)"><b>✦</b>SAM<small>S</small></button>
+      <div class="lab" id="brushLab">Brush</div>
+      <input type="range" id="brush" min="1" max="40" value="6" style="width:46px;flex:none" title="Brush size ([ and ])">
+      <span id="brushTxt" style="font-size:10px;color:var(--dim)"></span>
+      <hr>
+      <button id="undoBtn" title="Undo (Ctrl+Z)"><b>↶</b>Undo</button>
+      <button id="redoBtn" title="Redo (Ctrl+Shift+Z)"><b>↷</b>Redo</button>
+      <button id="fitBtn" title="Zoom to fit (0)"><b>⤢</b>Fit 0</button>
+    </div>
+    <div id="stage">
+      <canvas id="cv" tabindex="0"></canvas>
+      <div class="viewbar">
+        <label><input type="checkbox" id="vBox"> boxes</label>
+        <label><input type="checkbox" id="vRot"> rotated</label>
+        <label><input type="checkbox" id="vMask"> masks</label>
+        <label><input type="checkbox" id="vLab"> labels</label>
+        <label id="vSugL"><input type="checkbox" id="vSug"> suggestions</label>
+        <label title="Mask opacity">opacity <input type="range" id="vOp" min="0.1" max="0.9" step="0.05"></label>
+        <label title="Image brightness">light <input type="range" id="vBr" min="0.6" max="2" step="0.05"></label>
+        <label title="Box drawn or changed: SAM remakes the mask and rotated box. Mask changed: both boxes are refitted to it."><input type="checkbox" id="vAuto"> keep the 3 in sync</label>
+      </div>
+      <div class="hint" id="hint"></div>
+    </div>
+    <div class="side">
+      <div class="box" id="selBox"></div>
+      <div class="box" style="padding-bottom:6px">
+        <h3>Objects <span id="objCount" style="text-transform:none;letter-spacing:0"></span><span class="grow"></span>
+          <select id="listCat" title="Show only one category (list and image)"><option value="">all</option></select>
+          <button id="bigList" title="Give the whole panel to the object list (L)">⤢</button></h3>
+        <div class="row" id="sugRow"></div>
+      </div>
+      <div class="objlist" id="objList"></div>
+      <details class="box" id="tileBox">
+        <summary>Tile: note · reject · start over</summary>
+        <textarea id="note" rows="2" style="width:100%;resize:vertical" placeholder="note (optional)"></textarea>
+        <div class="row">
+          <select id="rejReason"><option value="">reject image because…</option><option>blurry or dark</option><option>clouds or haze</option>
+            <option>nothing worth describing</option><option>near-duplicate of another tile</option><option>other (see note)</option></select>
+          <button class="danger" id="rejBtn">Reject</button>
+        </div>
+        <div class="row"><button id="resetBtn" title="Throw away my edits and start again">Start over</button>
+          <span id="saveState" style="color:var(--dim)"></span></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- SENTENCES: list of tiles -->
+  <section id="sentences" class="view"><div class="page" id="slistPage"></div></section>
+  <!-- SENTENCES: check one tile -->
+  <section id="sent" class="view">
+    <div class="ebar">
+      <button id="sBack">‹ Sentences</button>
+      <span class="title" id="sTitle"></span><span class="sub" id="sSub"></span>
+      <div class="grow"></div>
+      <span class="sub" id="sFilt"></span><span class="sub" id="sCount"></span>
+      <button id="sContext" aria-controls="contextPanel" aria-expanded="false" title="Show OpenStreetMap place names and nearby land use">Map context</button>
+      <button id="sAll" title="Show every labelled object of the tile at once, coloured by category (A)">All objects: off (A)</button>
+      <span class="sub" title="red = the right answer; yellow dashed = what the checker picked, when it is wrong"><span style="color:#ff3b3b">■</span> answer <span style="color:#d4a800">▪▪</span> checker</span>
+      <button id="sHl" title="Show or hide the outline of the described object and the checker's pick (H)">Highlight: on (H)</button>
+      <button id="sPrev" title="Previous tile">‹ Prev</button><button id="sNext" title="Next tile">Next ›</button>
+    </div>
+    <div id="sstage"><canvas id="scv"></canvas>
+      <div class="hint" id="sHint">↑ ↓ pick a sentence · Enter keep · X reject · E edit · ← → tile · wheel zoom · drag move · Z zoom on target · H highlight on/off · 0 whole image</div></div>
+    <div class="slist" id="sCards"></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" class="view"><div class="page" id="cmp"></div></section>
+</main>
+
+<div class="overlay" id="help"><div class="modal">
+  <h2>How to review a tile</h2>
+  <ol>
+    <li>Look at every object. Check its <b>category</b> and its three annotations: the <b>upright box</b>, the <b>rotated box</b> and the <b>mask</b> (the coloured fill).</li>
+    <li>Fix what is wrong: change the category in the list, drag box corners, repaint the mask. Add what SAM missed (<kbd>N</kbd>), delete what is not there (<kbd>Del</kbd>).</li>
+    <li>Dashed yellow boxes are low-score <b>suggestions</b>: accept (<kbd>A</kbd>) the real ones; the rest are dropped when you mark the tile done.</li>
+    <li>Press <b>✓ Mark done</b> (<kbd>D</kbd>) only when you are satisfied with everything on the tile. Unusable image? Open <b>Tile</b> at the bottom of the panel, pick a reason and <b>Reject</b>.</li>
+  </ol>
+  <p style="color:var(--dim)">The three annotations stay in sync: when you draw or change an <b>upright box</b>, SAM remakes the mask inside it and the rotated box is fitted to that mask;
+  when you edit a <b>mask</b>, both boxes are refitted to it. Editing the rotated box changes only the rotated box. Untick "keep the 3 in sync" to edit each one on its own.
+  On the <b>manual</b> comparison tiles SAM is switched off and the tile starts empty: draw each object with <b>Polygon</b> (outline it; both boxes are fitted) or <b>New</b> (box).
+  Your work saves by itself when you move to another tile.</p>
+  <h2>Keys</h2>
+  <div class="keys">
+    <kbd>1</kbd><span>edit upright boxes</span><kbd>2</kbd><span>edit rotated boxes</span><kbd>3</kbd><span>edit masks</span>
+    <kbd>V</kbd><span>select / move / resize (drag corners or edges; rotated box: the round handle rotates, Shift snaps to 15°)</span>
+    <kbd>N</kbd><span>new object: drag a box; SAM makes its mask and rotated box</span>
+    <kbd>B</kbd><span>brush (Shift = erase)</span><kbd>E</kbd><span>eraser</span><kbd>[ ]</kbd><span>brush size</span>
+    <kbd>P</kbd><span>polygon: click points, <kbd>Enter</kbd> adds to the mask, <kbd>Shift+Enter</kbd> cuts, <kbd>Backspace</kbd> removes the last point. With nothing selected it makes a new object.</span>
+    <kbd>S</kbd><span>SAM click: left click = part of the object, right click = background. With nothing selected it makes a new object.</span>
+    <kbd>F</kbd><span>fit both boxes to the mask</span><kbd>A</kbd><span>accept the selected suggestion</span>
+    <kbd>C</kbd><span>change the category: type part of the name (or a word like "car"), arrows to move, Enter to pick</span>
+    <kbd>Tab</kbd><span>next object (Shift+Tab previous)</span><kbd>Esc</kbd><span>deselect / cancel</span>
+    <kbd>Del</kbd><span>delete the selected object</span><kbd>Ctrl+Z</kbd><span>undo (Ctrl+Shift+Z redo)</span>
+    <kbd>H</kbd><span>hide all annotations while held</span>
+    <kbd>L</kbd><span>object list fills the side panel (on / off)</span>
+    <kbd>0</kbd><span>zoom to fit; the wheel zooms; drag with the right or middle button (or hold Space) to pan</span>
+    <kbd>← →</kbd><span>previous / next tile (saves first)</span><kbd>Ctrl+S</kbd><span>save</span><kbd>D</kbd><span>mark done and go to the next tile</span>
+  </div>
+  <p style="text-align:right"><button id="helpClose">Close</button></p>
+</div></div>
+<div class="pick" id="pick"><input type="text" id="pickQ" placeholder="type to search categories…" autocomplete="off"><div class="opts" id="pickList"></div></div>
+<div class="toast" id="toast"></div>
+<aside id="contextPanel" hidden aria-label="OpenStreetMap context">
+  <div class="context-body">
+    <div class="context-head"><strong id="contextTitle">Place context</strong><button id="contextClose" aria-label="Close map context">Close</button></div>
+    <iframe id="contextMap" title="OpenStreetMap around the current tile" hidden referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p id="contextInfo" role="status"></p>
+    <a id="contextLink" hidden target="_blank" rel="noopener noreferrer">Open larger map / inspect features ↗</a>
+  </div>
+</aside>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const store = {get(k, d){try{const v = localStorage.getItem("rv_" + k); return v === null ? d : JSON.parse(v)}catch(e){return d}},
+               set(k, v){try{localStorage.setItem("rv_" + k, JSON.stringify(v))}catch(e){}}};
+const sess = {get(k, d){try{const v = sessionStorage.getItem(k); return v === null ? d : JSON.parse(v)}catch(e){return d}},
+              set(k, v){try{sessionStorage.setItem(k, JSON.stringify(v))}catch(e){}}};
+let _rv = null;
+function reviewerName(){
+  if(_rv) return _rv;
+  _rv = store.get("reviewer", "") || (prompt("Your name (saved with every review):") || "").trim() || "unknown";
+  store.set("reviewer", _rv); return _rv;
+}
+async function api(url, body){
+  const h = {"X-Reviewer": encodeURIComponent(reviewerName())};
+  const r = await fetch(url, body === undefined ? {headers:h} : {method:"POST", headers:{...h, "Content-Type":"application/json"}, body:JSON.stringify(body)});
+  if(!r.ok){let m = await r.text(); try{m = JSON.parse(m).detail}catch(e){} throw new Error(m)}
+  return r.json();
+}
+let toastT; function toast(m, ms = 2200){const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toastT); toastT = setTimeout(() => t.style.display = "none", ms)}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtT = s => {s = Math.round(s || 0); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0")};
+const loadImg = src => new Promise((ok, no) => {const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src});
+const mkCanvas = (w, h) => {const c = document.createElement("canvas"); c.width = Math.max(1, Math.ceil(w)); c.height = Math.max(1, Math.ceil(h)); return c};
+
+let VOCAB = [], COL = {}, TILES = null, STUDY = null;
+const STATUS = ["to review", "in progress", "done", "rejected"];
+function colours(){VOCAB.forEach((v, i) => COL[v.name] = `hsl(${(i * 137.5 + 40) % 360} 85% 60%)`); COL.vehicle = "hsl(48 100% 55%)"}
+const stChip = s => `<span class="chip st-${s.replace(" ", "-")}">${s}</span>`;
+
+/* ---------------- routing ---------------- */
+const ctxFrom = () => sess.get("ctxFrom", "tiles");
+let contextTile = null, contextRequest = 0;
+function closeContext(){
+  ++contextRequest;
+  $("#contextPanel").hidden = true;
+  $("#contextMap").hidden = true; $("#contextMap").removeAttribute("src");
+  $$("#eContext, #sContext").forEach(b => {b.classList.remove("on"); b.setAttribute("aria-expanded", "false")});
+}
+async function loadContext(){
+  const id = contextTile, request = ++contextRequest;
+  $("#contextTitle").textContent = id || "Place context";
+  $("#contextMap").hidden = true; $("#contextMap").removeAttribute("src");
+  $("#contextLink").hidden = true; $("#contextLink").removeAttribute("href");
+  $("#contextInfo").textContent = "Loading location…";
+  try{
+    const t = await api("/api/tile/" + encodeURIComponent(id) + "/context");
+    if(request !== contextRequest || $("#contextPanel").hidden) return;
+    if(!t.location){$("#contextInfo").textContent = "No geographic coordinates are available for this tile."; return}
+    const p = t.location;
+    $("#contextMap").src = p.embed_url; $("#contextMap").hidden = false;
+    $("#contextLink").href = p.osm_url; $("#contextLink").hidden = false;
+    $("#contextInfo").textContent = `${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}${t.date ? " · image: " + t.date : ""}. Marker: tile location. OSM is current context; confirm labels against the image. Internet required; if blank, use the larger map.`;
+  }catch(e){if(request === contextRequest) $("#contextInfo").textContent = "Map context unavailable: " + e.message}
+}
+function setContextTile(id){
+  contextTile = id;
+  if(!$("#contextPanel").hidden) loadContext();
+}
+function toggleContext(){
+  if(!$("#contextPanel").hidden){closeContext(); return}
+  if(!contextTile) return;
+  $("#contextPanel").hidden = false;
+  $$("#eContext, #sContext").forEach(b => {b.classList.add("on"); b.setAttribute("aria-expanded", "true")});
+  loadContext();
+}
+$("#eContext").onclick = toggleContext; $("#sContext").onclick = toggleContext;
+$("#contextClose").onclick = closeContext;
+// Map controls must not trigger annotation keyboard shortcuts.
+$("#contextPanel").addEventListener("keydown", e => e.stopPropagation());
+function show(view){
+  if(!["editor", "sent"].includes(view)){closeContext(); contextTile = null}
+  $$(".view").forEach(v => v.classList.toggle("on", v.id === view));
+  $$("nav button[data-go]").forEach(b => b.classList.toggle("on", b.dataset.go === (view === "editor" ? ctxFrom() : view === "sent" ? "sentences" : view)));
+}
+async function route(){
+  const h = location.hash.slice(2).split("/");
+  try{
+    if(h[0] === "tile" && h[1]){show("editor"); await openTile(decodeURIComponent(h[1]))}
+    else if(h[0] === "compare"){await leaveTile(); show("compare"); await renderCompare()}
+    else if(h[0] === "sentences"){await leaveTile(); show("sentences"); await renderSentList()}
+    else if(h[0] === "sent" && h[1]){await leaveTile(); show("sent"); await openSent(decodeURIComponent(h[1]))}
+    else {await leaveTile(); show("tiles"); await refreshTiles()}
+  }catch(e){toast("Error: " + e.message, 5000); console.error(e)}
+}
+window.addEventListener("hashchange", route);
+$$("nav button[data-go]").forEach(b => b.onclick = () => location.hash = "#/" + b.dataset.go);
+
+/* ---------------- tiles view ---------------- */
+const F = Object.assign({status:"to review", source:"", cat:"", study:false, bench:true, q:"", sort:"id", page:0}, store.get("filters", {}), {q:""});  // a typed tile search is not kept across reloads
+async function refreshTiles(){
+  TILES = await api("/api/tiles");
+  if(TILES.map_context === false){closeContext(); document.querySelectorAll("#eContext, #sContext").forEach(b => b.hidden = true)}
+  const c = TILES.count, done = c.done || 0;
+  $("#progTxt").textContent = `${done} done · ${c["in progress"] || 0} in progress · ${c.rejected || 0} rejected · ${TILES.total} tiles`;
+  $("#progBar").style.width = (100 * (done + (c.rejected || 0)) / TILES.total) + "%";
+  if(!$("#fSource").dataset.ok){
+    [...new Set(TILES.rows.map(r => r.source))].sort().forEach(s => $("#fSource").insertAdjacentHTML("beforeend", `<option>${s}</option>`));
+    VOCAB.forEach(v => $("#catList").insertAdjacentHTML("beforeend", `<option value="${esc(v.name)}">`));
+    $("#fSource").dataset.ok = 1;
+  }
+  $("#fSource").value = F.source; $("#fCat").value = F.cat; $("#fStudy").checked = F.study; $("#fBench").checked = F.bench; $("#fSearch").value = F.q; $("#fSort").value = F.sort;
+  renderTiles();
+}
+function filtered(){
+  let r = TILES.rows.filter(t => (F.status === "all" || t.status === F.status) && (!F.source || t.source === F.source) &&
+    (!F.cat || t.cats[F.cat]) && (!F.study || t.arm) && (!F.bench || t.bench) && (!F.q || t.id.includes(F.q)));
+  if(F.bench && F.sort === "id") r = r.slice().sort((a, b) => (b.zoom - a.zoom) || a.bench - b.bench);   // planned order, tiles with the new zoom boxes first
+  if(F.sort === "most") r = r.slice().sort((a, b) => b.n_objects - a.n_objects);
+  if(F.sort === "fewest") r = r.slice().sort((a, b) => a.n_objects - b.n_objects);
+  return r;
+}
+function renderTiles(){
+  store.set("filters", F);
+  const c = TILES.count;
+  $("#fStatus").innerHTML = ["all", ...STATUS].map(s => `<button data-s="${s}" class="${F.status === s ? "on" : ""}">${s} <small style="color:var(--dim)">${s === "all" ? TILES.total : (c[s] || 0)}</small></button>`).join("");
+  const r = filtered(), per = 120, pages = Math.max(1, Math.ceil(r.length / per));
+  F.page = Math.max(0, Math.min(F.page, pages - 1));
+  $("#fCount").textContent = r.length + " tiles";
+  $("#fClear").style.display = (F.source || F.cat || F.study || F.q || !F.bench) ? "" : "none";
+  $("#pgTxt").textContent = `page ${F.page + 1} / ${pages}`;
+  $("#grid").innerHTML = r.slice(F.page * per, F.page * per + per).map(t => {
+    const cats = Object.entries(t.cats).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${v} ${k}`).join(", ");
+    return `<div class="card" data-id="${t.id}"><img loading="lazy" src="/thumb/${t.id}" alt="">
+      <div class="meta"><div class="row" style="gap:4px">${stChip(t.status)}
+      ${t.main_by ? `<span class="chip plain" title="Already annotated by ${esc(t.main_by)}; annotate it again from the SAM proposals">done by ${esc(t.main_by)}</span>` : ""}
+      ${t.by ? `<span class="chip plain">done by ${esc(t.by)}</span>` : ""}
+      ${t.bench ? `<span class="chip plain" title="Planned for the benchmark: ${esc(t.plan.join(", "))}">#${t.bench}</span>` : ""}
+      ${t.zoom ? `<span class="chip rerun" title="SAM boxes re-run with zoom (version 2)">rerun</span>` : ""}
+      ${t.arm ? `<span class="chip arm-${t.arm}">${t.arm === "sam" ? "compare · SAM" : "compare · manual"}</span>` : ""}</div>
+      <div class="id" title="${t.id}">${t.id}${t.seconds ? " · " + fmtT(t.seconds) : ""}</div>
+      <div class="cats" title="${esc(cats)}">${t.arm === "manual" && t.status === "to review" ? "starts empty, SAM off" : (t.n_objects + " objects" + (cats ? " · " + esc(cats) : ""))}</div></div></div>`;
+  }).join("") || `<div class="empty">No tiles match these filters.</div>`;
+}
+$("#fStatus").onclick = e => {const b = e.target.closest("button"); if(b){F.status = b.dataset.s; F.page = 0; renderTiles()}};
+$("#fSource").onchange = e => {F.source = e.target.value; F.page = 0; renderTiles()};
+$("#fCat").oninput = e => {const v = e.target.value.trim(); if(v && !VOCAB.some(x => x.name === v)) return; F.cat = v; F.page = 0; renderTiles()};
+$("#fStudy").onchange = e => {F.study = e.target.checked; F.page = 0; renderTiles()};
+$("#fSearch").oninput = e => {F.q = e.target.value.trim(); F.page = 0; renderTiles()};
+$("#fClear").onclick = () => {Object.assign(F, {source:"", cat:"", study:false, bench:true, q:"", page:0});
+  $("#fSource").value = ""; $("#fCat").value = ""; $("#fStudy").checked = false; $("#fBench").checked = true; $("#fSearch").value = ""; renderTiles()};
+$("#fBench").onchange = e => {F.bench = e.target.checked; F.page = 0; renderTiles()};
+$("#fSort").onchange = e => {F.sort = e.target.value; renderTiles()};
+$("#pgPrev").onclick = () => {F.page--; renderTiles()};
+$("#pgNext").onclick = () => {F.page++; renderTiles()};
+$("#grid").onclick = e => {const c = e.target.closest(".card"); if(c) openFromList(c.dataset.id)};
+$("#startBtn").onclick = () => {const r = filtered(); const t = r.find(x => x.status === "to review") || r.find(x => x.status === "in progress") || r[0];
+  if(t) openFromList(t.id); else toast("No tile in this list.")};
+function openFromList(id){sess.set("ctx", filtered().map(t => t.id)); sess.set("ctxFrom", "tiles"); location.hash = "#/tile/" + encodeURIComponent(id)}
+
+/* ---------------- editor state ---------------- */
+let E = null, UID = 0;
+const cv = $("#cv"), g = cv.getContext("2d");
+let dpr = 1, need = true;
+const V = Object.assign({box:true, rot:true, mask:true, lab:false, sug:true, op:0.4, br:1, auto:true}, store.get("view", {}));
+
+function obbCorners(b){const c = Math.cos(b.a), s = Math.sin(b.a);
+  return [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([u, v]) => [b.cx + u * b.w / 2 * c - v * b.h / 2 * s, b.cy + u * b.w / 2 * s + v * b.h / 2 * c])}
+function fromPts(p){const cx = (p[0][0] + p[1][0] + p[2][0] + p[3][0]) / 4, cy = (p[0][1] + p[1][1] + p[2][1] + p[3][1]) / 4;
+  return {cx, cy, w:Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]), h:Math.hypot(p[2][0] - p[1][0], p[2][1] - p[1][1]), a:Math.atan2(p[1][1] - p[0][1], p[1][0] - p[0][0])}}
+const fromBox = b => ({cx:(b[0] + b[2]) / 2, cy:(b[1] + b[3]) / 2, w:b[2] - b[0], h:b[3] - b[1], a:0});
+const rot = (a, x, y) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)];
+const toLocal = (b, x, y) => rot(-b.a, x - b.cx, y - b.cy);
+
+async function mkObj(o){
+  const [x, y, w, h] = o.hbb, b = [x, y, x + w, y + h];
+  const ob = {uid:++UID, src_id:o.src_id, category:o.category, score:o.score, suggested:!!o.suggested, hbb:b,
+              obb:o.obb ? fromPts(o.obb) : fromBox(b), mask:null, orig:{hbb:o.hbb, obb:o.obb, mask:o.mask}, dH:false, dO:!o.obb, dM:false};
+  if(o.mask){const im = await loadImg(o.mask.png); const c = mkCanvas(im.width, im.height); c.getContext("2d").drawImage(im, 0, 0); ob.mask = {x:o.mask.x, y:o.mask.y, cv:c, ver:1}}
+  return ob;
+}
+function newObj(hbb){return {uid:++UID, src_id:null, category:E.lastCat, score:null, suggested:false, hbb, obb:fromBox(hbb), mask:null, orig:{}, dH:true, dO:true, dM:true}}
+const maskOut = m => m ? {x:m.x, y:m.y, png:m.cv.toDataURL("image/png")} : null;
+const pendingSuggestionIds = () => E.objs.filter(o => o.suggested && o.src_id != null).map(o => o.src_id);
+function ser(o){return {src_id:o.src_id, category:o.category,
+  hbb:o.dH ? [o.hbb[0], o.hbb[1], o.hbb[2] - o.hbb[0], o.hbb[3] - o.hbb[1]] : o.orig.hbb,
+  obb:o.dO ? obbCorners(o.obb) : o.orig.obb, mask:o.dM ? maskOut(o.mask) : o.orig.mask}}
+const objBy = uid => E.objs.find(o => o.uid === uid);
+const selObj = () => E && E.sel ? objBy(E.sel) : null;
+const visible = o => (!o.suggested || (V.sug && E.samAllowed)) && (!E.listCat || o.category === E.listCat);
+
+/* undo: snapshots share mask canvases; a mask is always copied before it is changed */
+function snap(){return {objs:E.objs.map(o => ({...o, hbb:[...o.hbb], obb:{...o.obb}})), sel:E.sel}}
+function push(){E.undo.push(snap()); if(E.undo.length > 80) E.undo.shift(); E.redo = []; touch()}
+function restore(s){E.objs = s.objs.map(o => ({...o, hbb:[...o.hbb], obb:{...o.obb}})); E.sel = s.sel; touch(); afterChange()}
+function undo(){if(!E.undo.length) return; E.redo.push(snap()); restore(E.undo.pop())}
+function redo(){if(!E.redo.length) return; E.undo.push(snap()); restore(E.redo.pop())}
+function touch(){E.dirty = true; $("#saveState").textContent = "unsaved changes"}
+function afterChange(){renderSide(); need = true}
+function cloneMask(m){if(!m) return null; const c = mkCanvas(m.cv.width, m.cv.height); c.getContext("2d").drawImage(m.cv, 0, 0); return {x:m.x, y:m.y, cv:c, ver:m.ver + 1}}
+function ensureMask(o, x0, y0, x1, y1){
+  x0 = Math.max(0, Math.floor(x0)); y0 = Math.max(0, Math.floor(y0)); x1 = Math.min(E.W, Math.ceil(x1)); y1 = Math.min(E.H, Math.ceil(y1));
+  if(x1 <= x0 || y1 <= y0) return;
+  const m = o.mask;
+  if(!m){o.mask = {x:x0, y:y0, cv:mkCanvas(x1 - x0, y1 - y0), ver:1}; return}
+  if(x0 >= m.x && y0 >= m.y && x1 <= m.x + m.cv.width && y1 <= m.y + m.cv.height) return;
+  const nx0 = Math.min(x0, m.x), ny0 = Math.min(y0, m.y), nx1 = Math.max(x1, m.x + m.cv.width), ny1 = Math.max(y1, m.y + m.cv.height);
+  const c = mkCanvas(nx1 - nx0, ny1 - ny0); c.getContext("2d").drawImage(m.cv, m.x - nx0, m.y - ny0);
+  o.mask = {x:nx0, y:ny0, cv:c, ver:m.ver + 1};
+}
+function tint(o){
+  const m = o.mask, col = COL[o.category];
+  if(m.tv !== m.ver || m.tcol !== col){const t = mkCanvas(m.cv.width, m.cv.height), q = t.getContext("2d");
+    q.fillStyle = col; q.fillRect(0, 0, t.width, t.height); q.globalCompositeOperation = "destination-in"; q.drawImage(m.cv, 0, 0); m.tc = t; m.tv = m.ver; m.tcol = col}
+  return m.tc;
+}
+async function fitToMask(uid, quiet){
+  const o = objBy(uid); if(!o || !o.mask){if(!quiet) toast("This object has no mask."); return}
+  const r = await api("/api/fit", {mask:maskOut(o.mask), size:[E.W, E.H]});
+  const p = E && objBy(uid); if(!p) return;
+  if(!r.ok){if(!quiet) toast("The mask is too small to fit a box."); return}
+  p.hbb = [r.hbb[0], r.hbb[1], r.hbb[0] + r.hbb[2], r.hbb[1] + r.hbb[3]]; p.obb = fromPts(r.obb); p.dH = p.dO = true; touch(); afterChange();
+}
+
+/* ---------------- open / save ---------------- */
+async function openTile(id){
+  if(E && E.id === id) return;
+  setContextTile(id);
+  await leaveTile();
+  const t = await api("/api/tile/" + encodeURIComponent(id));
+  const [img, objs] = await Promise.all([loadImg(t.image), Promise.all(t.objects.map(mkObj))]);
+  const dismissedObjs = t.dismissed || [];
+  E = {id, W:t.size[0], H:t.size[1], img, objs, sel:null, target:store.get("target", "box"), tool:"edit", arm:t.arm, samAllowed:t.sam_allowed,
+       status:t.review.status, seconds:t.review.active_seconds || 0, active:0, lastInput:Date.now(), dirty:false, undo:[], redo:[],
+       lastCat:"vehicle", listCat:"", poly:[], samPts:[], samFor:null, view:null, drag:null, hover:null, space:false, hideAll:false,
+       dismissed:dismissedObjs};
+  $("#note").value = t.review.note || ""; $("#rejReason").value = ""; $("#tileBox").open = !!$("#note").value;
+  $("#eTitle").textContent = id; $("#eSub").textContent = `${t.source} · ${t.region} · ${t.gsd_m} m/px`;
+  $("#eArm").innerHTML = t.arm ? `<span class="chip arm-${t.arm}" title="SAM vs manual comparison tile">${t.arm === "sam" ? "comparison: SAM pre-filled" : "comparison: by hand, SAM off"}</span>` : "";
+  const rowZ = (TILES && TILES.rows || []).find(r => r.id === id);
+  if(rowZ && rowZ.zoom) $("#eArm").insertAdjacentHTML("beforeend", ` <span class="chip rerun" title="SAM boxes re-run with zoom (version 2)">rerun</span>`);
+  $("#eTimer").textContent = "active " + fmtT(E.seconds);
+  $("#vSugL").style.display = E.samAllowed ? "" : "none";
+  $('.tools [data-tool="sam"]').disabled = !E.samAllowed;
+  $('.tools [data-tool="sam"]').title = E.samAllowed ? "SAM click: left = object, right = background (S)" : "SAM is switched off on this comparison tile";
+  setStatusChip(); $("#saveState").textContent = "";
+  $("#listCat").innerHTML = `<option value="">all</option>` + [...new Set(objs.map(o => o.category))].sort().map(c => `<option>${esc(c)}</option>`).join("");
+  setTarget(E.target); setTool("edit"); resize(); fitView(); afterChange();
+  const ctx = sess.get("ctx", []), i = ctx.indexOf(id);
+  $("#prevBtn").disabled = i <= 0; $("#nextBtn").disabled = i < 0 || i >= ctx.length - 1;
+  $("#backBtn").textContent = ctxFrom() === "compare" ? "‹ Comparison" : "‹ Tiles";
+  cv.focus();
+}
+function setStatusChip(){$("#eStatus").innerHTML = stChip(E.status)}
+async function save(status){
+  if(!E) return;
+  const st = status || (E.status === "to review" ? "in progress" : E.status);
+  const objs = E.objs.filter(o => !o.suggested).map(ser);
+  const delta = E.active; E.active = 0;
+  try{
+    const r = await api(`/api/tile/${encodeURIComponent(E.id)}/save`, {objects:objs, suggestion_ids:pendingSuggestionIds(), status:st, note:$("#note").value, active_delta:delta});
+    if(E){E.status = r.status; E.seconds = r.active_seconds; E.dirty = false; setStatusChip(); $("#saveState").textContent = "saved " + new Date().toTimeString().slice(0, 5)}
+    return r;
+  }catch(e){if(E) E.active += delta; toast("Save failed: " + e.message, 5000); throw e}
+}
+async function leaveTile(){if(E && (E.dirty || E.active > 5)){try{await save()}catch(e){}} E = null}
+function step(d){
+  const ctx = sess.get("ctx", []), i = ctx.indexOf(E.id), j = i + d;
+  if(i < 0 || j < 0 || j >= ctx.length){toast(d > 0 ? "That was the last tile in this list." : "This is the first tile in this list."); return false}
+  location.hash = "#/tile/" + encodeURIComponent(ctx[j]); return true;
+}
+let doneWarned = null;   // tile id + time of the last "dashed boxes left" warning
+async function markDone(){
+  const s = E.objs.filter(o => o.suggested).length, missing = E.objs.filter(o => !o.suggested && !o.mask).length;
+  // dashed suggestions still open: not done yet. Warn and select the first one; pressing Mark done again within
+  // 8 s drops them anyway.
+  if(s && !(doneWarned && doneWarned.id === E.id && Date.now() - doneWarned.t < 8000)){
+    doneWarned = {id:E.id, t:Date.now()};
+    const first = E.objs.find(o => o.suggested);
+    if(first){E.sel = first.uid; afterChange()}
+    toast(`Not done yet: ${s} dashed suggestion${s > 1 ? "s" : ""} still to check. Accept or dismiss ${s > 1 ? "them" : "it"} (side panel: accept all / dismiss all), or press Mark done again to drop ${s > 1 ? "them" : "it"}.`, 7000);
+    return;
+  }
+  doneWarned = null;
+  await save("done");
+  toast(`Marked done${s ? ` (${s} unaccepted suggestions dropped)` : ""}${missing ? ` · ${missing} objects have no mask` : ""}`, 3000);
+  if(!step(1)) location.hash = "#/" + ctxFrom();
+}
+window.addEventListener("beforeunload", () => {
+  if(E && (E.dirty || E.active > 5)){
+    const body = JSON.stringify({objects:E.objs.filter(o => !o.suggested).map(ser), suggestion_ids:pendingSuggestionIds(), status:E.status === "to review" ? "in progress" : E.status, note:$("#note").value, active_delta:E.active});
+    navigator.sendBeacon(`/api/tile/${encodeURIComponent(E.id)}/save`, new Blob([body], {type:"application/json"}));
+  }
+});
+setInterval(() => {
+  if(!E || document.visibilityState !== "visible" || Date.now() - E.lastInput > 60000) return;
+  E.active++; $("#eTimer").textContent = "active " + fmtT(E.seconds + E.active);
+}, 1000);
+setInterval(() => {if(E && E.dirty && !E.drag && Date.now() - E.lastInput > 4000) save().catch(() => {})}, 15000);   // quiet autosave
+
+/* ---------------- side panel ---------------- */
+function renderSide(){
+  if(!E) return;
+  const o = selObj(), real = E.objs.filter(x => !x.suggested), sug = E.objs.filter(x => x.suggested);
+  $("#objCount").textContent = `${real.length}` + (E.listCat ? ` · showing ${E.listCat} only` : "");
+  $("#sugRow").innerHTML = (E.samAllowed && sug.length ? `<span style="color:var(--warn)">${sug.length} low-score suggestions</span>
+     <button id="sugAll" title="Turn every suggestion into an object">accept all</button><button id="sugNone" title="Remove all suggestions">dismiss all</button>` : "")
+    + (E.dismissed.length ? `<div style="flex-basis:100%;color:var(--dim)">${E.dismissed.length} box${E.dismissed.length > 1 ? "es" : ""} dismissed as far too big for the label
+       <button id="disBack" title="Show them again as dashed suggestions, in case one is real">bring back</button></div>` : "");
+  if(o){
+    const src = (o.suggested ? `suggestion · SAM score ${o.score.toFixed(2)}` : o.src_id ? `from SAM · score ${o.score.toFixed(2)}` : "added by you")
+      + (o.reason ? ` · was dismissed: ${esc(o.reason)}` : "");
+    $("#selBox").innerHTML = `<h3>Selected object <span style="text-transform:none;letter-spacing:0;color:var(--text)">${src}</span></h3>
+      <div class="row"><button class="catbtn" id="selCat" title="Change category (C): click and type">${esc(o.category)}</button></div>
+      <div class="row" style="color:var(--dim)">box ✓ · rotated ✓ · mask ${o.mask ? "✓" : '<b style="color:var(--bad)">missing</b>'}</div>
+      ${o.suggested ? `<div class="row"><button class="primary" id="aAccept">Accept (A)</button><button class="danger" id="aDel">Dismiss (Del)</button></div>` : `
+      <div class="row"><button id="aFit" title="Refit the upright and rotated box to the mask (F)">Boxes ← mask</button>
+        <button id="aRotBox" title="Rotated box = the upright box">Rotated ← box</button>
+        <button id="aSamBox" ${E.samAllowed ? 'title="Make the mask with SAM from the upright box"' : 'disabled title="SAM is off on this tile"'}>Mask ← SAM</button></div>
+      <div class="row"><button id="aClear">Clear mask</button><button id="aDup">Duplicate</button><button class="danger" id="aDel">Delete (Del)</button></div>`}`;
+  } else {
+    $("#selBox").innerHTML = `<h3>Selected object</h3><div style="color:var(--dim)">Click an object on the image or in the list.</div>
+      <div class="row" style="color:var(--dim)">New objects get <button class="catbtn" id="lastCat" title="Category for new objects">${esc(E.lastCat)}</button></div>`;
+  }
+  const list = E.objs.filter(visible);
+  $("#objList").innerHTML = list.length ? list.map(x => {
+    const i = E.objs.indexOf(x) + 1;
+    return `<div class="obj${x.uid === E.sel ? " sel" : ""}${x.suggested ? " sug" : ""}" data-uid="${x.uid}">
+      <span class="sw" style="background:${COL[x.category]}"></span><span class="n">${x.suggested ? "?" : "#" + i}</span>
+      <button class="catbtn" data-cat="${x.uid}" title="Change category: click and type">${esc(x.category)}</button>
+      <span class="g" title="${x.mask ? "has a mask" : "no mask yet"}"><i class="${x.mask ? "" : "miss"}">◐</i></span>
+      <span class="sc" title="SAM score">${x.score != null ? x.score.toFixed(2) : "new"}</span>
+      <button class="x" data-del="${x.uid}" title="${x.suggested ? "dismiss" : "delete"}">✕</button></div>`;
+  }).join("") : `<div class="empty">${E.arm === "manual" ? "No objects yet. Outline each object with Polygon (P), or draw a box with New (N)." : "No objects."}</div>`;
+  const sel = $("#objList .obj.sel"); if(sel) sel.scrollIntoView({block:"nearest"});
+  hint();
+}
+function addListCat(c){if(![...$("#listCat").options].some(x => x.value === c)) $("#listCat").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`)}
+function setCat(uid, c){const o = objBy(uid); if(!o || o.category === c) return; push(); o.category = c; E.lastCat = c; addListCat(c); afterChange()}
+function del(uid){const i = E.objs.findIndex(o => o.uid === uid); if(i < 0) return; push(); E.objs.splice(i, 1); if(E.sel === uid) E.sel = null; afterChange()}
+function accept(uid){const o = objBy(uid); if(!o || !o.suggested) return; push(); o.suggested = false; afterChange()}
+function select(uid){if(E.sel !== uid){E.samPts = []; E.poly = []} E.sel = uid; const o = selObj(); if(o) E.lastCat = o.category; afterChange()}
+$("#objList").addEventListener("click", e => {
+  const d = e.target.closest("[data-del]"); if(d){del(+d.dataset.del); return}
+  const cb = e.target.closest("[data-cat]"); if(cb){const uid = +cb.dataset.cat; select(uid); openPick($(`[data-cat="${uid}"]`) || cb, objBy(uid).category, c => setCat(uid, c)); return}
+  const r = e.target.closest(".obj"); if(r){select(+r.dataset.uid); centerOn(objBy(+r.dataset.uid))}
+});
+$("#selBox").addEventListener("click", async e => {
+  if(e.target.id === "lastCat"){openPick(e.target, E.lastCat, c => {E.lastCat = c; renderSide()}); return}
+  if(e.target.id === "selCat"){const uid = E.sel; openPick(e.target, selObj().category, c => setCat(uid, c)); return}
+  const o = selObj(); if(!o) return; const id = e.target.id;
+  if(id === "aAccept") accept(o.uid);
+  if(id === "aDel") del(o.uid);
+  if(id === "aFit"){push(); await fitToMask(o.uid)}
+  if(id === "aRotBox"){push(); o.obb = fromBox(o.hbb); o.dO = true; afterChange()}
+  if(id === "aClear"){push(); o.mask = null; o.dM = true; afterChange()}
+  if(id === "aDup"){push(); const m = cloneMask(o.mask); if(m){m.x += 8; m.y += 8}
+    const c = {...o, uid:++UID, src_id:null, score:null, hbb:o.hbb.map(v => v + 8), obb:{...o.obb, cx:o.obb.cx + 8, cy:o.obb.cy + 8}, mask:m, orig:{}, dH:true, dO:true, dM:true};
+    E.objs.push(c); E.sel = c.uid; afterChange()}
+  if(id === "aSamBox") samFromBox(o.uid);
+  if(id) cv.focus();
+});
+$("#sugRow").addEventListener("click", async e => {
+  if(e.target.id === "disBack"){push(); const back = await Promise.all(E.dismissed.map(async d => Object.assign(await mkObj(d), {suggested:true, reason:d.reason})));
+    E.objs.push(...back); E.dismissed = []; V.sug = true; $("#vSug").checked = true; afterChange(); toast(`${back.length} dismissed box(es) shown as dashed suggestions`); return}
+  if(e.target.id === "sugAll"){push(); E.objs.forEach(o => o.suggested = false); afterChange()}
+  if(e.target.id === "sugNone"){push(); E.objs = E.objs.filter(o => !o.suggested); if(E.sel && !selObj()) E.sel = null; afterChange()}
+});
+$("#listCat").onchange = e => {E.listCat = e.target.value; if(E.sel && !visible(selObj())) E.sel = null; afterChange(); cv.focus()};
+
+/* ---------------- tools ---------------- */
+const MASK_TOOLS = ["brush", "erase", "poly", "sam"];
+function setTarget(t){
+  E.target = t; store.set("target", t);
+  $$(".tools [data-target]").forEach(b => b.classList.toggle("on", b.dataset.target === t));
+  if(t !== "mask" && MASK_TOOLS.includes(E.tool)) E.tool = "edit";
+  $$(".tools [data-tool]").forEach(b => b.style.display = t === "mask" || !MASK_TOOLS.includes(b.dataset.tool) ? "" : "none");
+  ["brushLab", "brush", "brushTxt"].forEach(id => $("#" + id).style.display = t === "mask" ? "" : "none");
+  setTool(E.tool);
+}
+function setTool(t){
+  if(t === "sam" && !E.samAllowed){toast("SAM is switched off on this comparison tile."); return}
+  if(MASK_TOOLS.includes(t) && E.target !== "mask"){E.tool = t; setTarget("mask"); return}
+  E.tool = t; E.poly = []; E.samPts = [];
+  $$(".tools [data-tool]").forEach(b => b.classList.toggle("on", b.dataset.tool === t));
+  cv.style.cursor = t === "edit" ? "default" : t === "brush" || t === "erase" ? "none" : "crosshair";
+  hint(); need = true;
+}
+$$(".tools [data-target]").forEach(b => b.onclick = () => {setTarget(b.dataset.target); cv.focus()});
+$$(".tools [data-tool]").forEach(b => b.onclick = () => {setTool(b.dataset.tool); cv.focus()});
+$("#undoBtn").onclick = () => {undo(); cv.focus()}; $("#redoBtn").onclick = () => {redo(); cv.focus()}; $("#fitBtn").onclick = () => {fitView(); cv.focus()};
+const brushR = () => +$("#brush").value;
+$("#brush").oninput = () => {$("#brushTxt").textContent = brushR() + " px"; need = true};
+$("#brushTxt").textContent = brushR() + " px";
+function hint(){
+  if(!E) return;
+  const o = selObj(), T = E.tool;
+  const H = {
+    edit:{box:"Click an object to select it. Drag its corners or edges to resize it, drag inside to move it." + (V.auto && E.samAllowed ? " The mask and rotated box are remade when you let go." : ""),
+          rot:"Click an object to select it. Drag corners or edges to resize, the round handle to rotate (Shift snaps to 15°), inside to move.",
+          mask:"Click an object to select it, then use Brush, Eraser, Polygon" + (E.samAllowed ? " or SAM" : "") + " to change its mask."}[E.target],
+    new:"Drag a box around the new object." + (E.samAllowed ? " SAM makes its mask and rotated box." : " Then draw its mask with Polygon (P) or Brush (B)."),
+    brush:o ? "Paint to add to the mask. Hold Shift to erase. [ and ] change the size." : "Click an object first.",
+    erase:o ? "Paint to remove from the mask. [ and ] change the size." : "Click an object first.",
+    poly:(o ? "Click points around the part to add. " : "Click points around a new object. ") + "Enter = add, Shift+Enter = cut, Backspace = remove point, Esc = cancel.",
+    sam:o ? "Left click = part of the object, right click = background. Each click refines the mask." : "Left click on an object to make a new one with SAM.",
+  };
+  $("#hint").textContent = H[T] + (o ? `   ·   selected: ${o.category}` : "");
+}
+
+/* ---------------- view ---------------- */
+function resize(){const r = $("#stage").getBoundingClientRect(); dpr = window.devicePixelRatio || 1; cv.width = r.width * dpr; cv.height = r.height * dpr; need = true}
+window.addEventListener("resize", () => {if(E) resize()});
+function fitView(){if(!E) return; const r = $("#stage").getBoundingClientRect(), top = 46, bot = 40, s = Math.min(r.width / E.W, (r.height - top - bot) / E.H) * 0.98;
+  E.view = {s, tx:(r.width - E.W * s) / 2, ty:top + (r.height - top - bot - E.H * s) / 2}; need = true}
+function centerOn(o){if(!o) return; const r = $("#stage").getBoundingClientRect(), v = E.view, cx = (o.hbb[0] + o.hbb[2]) / 2, cy = (o.hbb[1] + o.hbb[3]) / 2;
+  const sx = cx * v.s + v.tx, sy = cy * v.s + v.ty; if(sx < 40 || sy < 60 || sx > r.width - 40 || sy > r.height - 50){v.tx = r.width / 2 - cx * v.s; v.ty = r.height / 2 - cy * v.s} need = true}
+const toImg = e => {const r = cv.getBoundingClientRect(); return [(e.clientX - r.left - E.view.tx) / E.view.s, (e.clientY - r.top - E.view.ty) / E.view.s]};
+function zoomBy(k){const r = cv.getBoundingClientRect(), v = E.view, mx = r.width / 2, my = r.height / 2, s = Math.max(0.2, Math.min(24, v.s * k));
+  v.tx = mx - (mx - v.tx) * s / v.s; v.ty = my - (my - v.ty) * s / v.s; v.s = s; need = true}
+
+/* ---------------- drawing ---------------- */
+function draw(){
+  requestAnimationFrame(draw);
+  if(!need || !E || !E.view || !$("#editor").classList.contains("on")) return; need = false;
+  const v = E.view, W = cv.width / dpr, H = cv.height / dpr;
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  g.save(); g.translate(v.tx, v.ty); g.scale(v.s, v.s);
+  g.imageSmoothingEnabled = v.s < 2.5;
+  g.filter = V.br !== 1 ? `brightness(${V.br})` : "none"; g.drawImage(E.img, 0, 0); g.filter = "none";
+  const px = 1 / v.s, objs = E.objs.filter(visible), sel = selObj();
+  if(!E.hideAll){
+    if(V.mask){g.globalAlpha = V.op; for(const o of objs) if(o.mask && !o.suggested) g.drawImage(tint(o), o.mask.x, o.mask.y); g.globalAlpha = 1}
+    for(const o of objs){
+      const isSel = o === sel, col = COL[o.category];
+      if(o.suggested){g.setLineDash([4 * px, 3 * px]); g.strokeStyle = "#ffe08a"; g.lineWidth = (isSel ? 2.5 : 1.3) * px;
+        g.strokeRect(o.hbb[0], o.hbb[1], o.hbb[2] - o.hbb[0], o.hbb[3] - o.hbb[1]); g.setLineDash([]); continue}
+      const bold = (isSel ? 2.6 : 1.6) * px, thin = (isSel ? 1.6 : 1) * px;
+      if(V.box){g.globalAlpha = E.target === "box" || isSel ? 1 : 0.75; g.strokeStyle = col; g.lineWidth = E.target === "box" ? bold : thin;
+        g.strokeRect(o.hbb[0], o.hbb[1], o.hbb[2] - o.hbb[0], o.hbb[3] - o.hbb[1])}
+      if(V.rot){g.globalAlpha = E.target === "rot" || isSel ? 1 : 0.75; g.strokeStyle = E.target === "rot" ? col : "#ffffff"; g.lineWidth = E.target === "rot" ? bold : thin;
+        if(E.target !== "rot") g.setLineDash([5 * px, 3 * px]);
+        const c = obbCorners(o.obb); g.beginPath(); c.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.stroke(); g.setLineDash([])}
+      g.globalAlpha = 1;
+    }
+    if(sel && !sel.suggested && E.target === "mask"){   // outline the selected object's mask area
+      g.strokeStyle = "#fff"; g.lineWidth = 1.5 * px; g.setLineDash([3 * px, 3 * px]);
+      g.strokeRect(sel.hbb[0] - 2 * px, sel.hbb[1] - 2 * px, sel.hbb[2] - sel.hbb[0] + 4 * px, sel.hbb[3] - sel.hbb[1] + 4 * px); g.setLineDash([])}
+    if(V.lab || E.listCat){g.font = `${12 * px}px system-ui`; g.textBaseline = "bottom";
+      for(const o of objs){const t = (o.suggested ? "? " : "") + o.category, w = g.measureText(t).width;
+        g.fillStyle = "rgba(0,0,0,.7)"; g.fillRect(o.hbb[0], o.hbb[1] - 14 * px, w + 6 * px, 14 * px);
+        g.fillStyle = o.suggested ? "#ffe08a" : COL[o.category]; g.fillText(t, o.hbb[0] + 3 * px, o.hbb[1] - px)}}
+    if(sel && !sel.suggested && E.tool === "edit" && E.target !== "mask"){
+      const hs = handles(sel);
+      if(E.target === "rot"){const c = obbCorners(sel.obb), h = hs.find(h => h.round); g.strokeStyle = "#fff"; g.lineWidth = px;
+        g.beginPath(); g.moveTo((c[0][0] + c[1][0]) / 2, (c[0][1] + c[1][1]) / 2); g.lineTo(h.x, h.y); g.stroke()}
+      g.fillStyle = "#fff"; g.strokeStyle = "#000"; g.lineWidth = px;
+      for(const h of hs){g.beginPath(); if(h.round) g.arc(h.x, h.y, 5 * px, 0, 7); else g.rect(h.x - 4 * px, h.y - 4 * px, 8 * px, 8 * px); g.fill(); g.stroke()}
+    }
+  }
+  if(E.drag && E.drag.kind === "new"){const d = E.drag; g.strokeStyle = COL[E.lastCat]; g.lineWidth = 2 * px; g.setLineDash([5 * px, 3 * px]);
+    g.strokeRect(Math.min(d.x0, d.x), Math.min(d.y0, d.y), Math.abs(d.x - d.x0), Math.abs(d.y - d.y0)); g.setLineDash([])}
+  if(E.poly.length){g.strokeStyle = "#fff"; g.lineWidth = 1.5 * px; g.beginPath(); E.poly.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]));
+    if(E.hover) g.lineTo(E.hover[0], E.hover[1]); g.stroke(); g.fillStyle = "#fff"; E.poly.forEach(p => {g.beginPath(); g.arc(p[0], p[1], 3 * px, 0, 7); g.fill()})}
+  for(const p of E.samPts){g.fillStyle = p[2] ? "#3ccf7a" : "#ff5d5d"; g.strokeStyle = "#000"; g.lineWidth = px; g.beginPath(); g.arc(p[0], p[1], 5 * px, 0, 7); g.fill(); g.stroke()}
+  if(E.hover && (E.tool === "brush" || E.tool === "erase")){g.strokeStyle = E.tool === "erase" || E.shift ? "#ff8080" : "#fff"; g.lineWidth = px;
+    g.beginPath(); g.arc(E.hover[0], E.hover[1], brushR(), 0, 7); g.stroke()}
+  g.restore();
+}
+requestAnimationFrame(draw);
+
+function handles(o){
+  const s = E.view.s;
+  if(E.target === "box"){const [x0, y0, x1, y1] = o.hbb, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+    return [["nw", x0, y0], ["n", mx, y0], ["ne", x1, y0], ["e", x1, my], ["se", x1, y1], ["s", mx, y1], ["sw", x0, y1], ["w", x0, my]].map(([id, x, y]) => ({id, x, y}))}
+  if(E.target === "rot"){const c = obbCorners(o.obb), b = o.obb, out = c.map((p, i) => ({id:"c" + i, x:p[0], y:p[1]}));
+    for(let i = 0; i < 4; i++){const p = c[i], q = c[(i + 1) % 4]; out.push({id:"m" + i, x:(p[0] + q[0]) / 2, y:(p[1] + q[1]) / 2})}
+    const [dx, dy] = rot(b.a, 0, -(b.h / 2 + 26 / s)); out.push({id:"rot", x:b.cx + dx, y:b.cy + dy, round:true}); return out}
+  return [];
+}
+function maskHit(o, x, y){const m = o.mask; if(!m) return false; const u = Math.floor(x - m.x), v = Math.floor(y - m.y);
+  if(u < 0 || v < 0 || u >= m.cv.width || v >= m.cv.height) return false; return m.cv.getContext("2d").getImageData(u, v, 1, 1).data[3] > 127}
+const inBox = (o, x, y) => x >= o.hbb[0] && x <= o.hbb[2] && y >= o.hbb[1] && y <= o.hbb[3];
+function inside(o, x, y){
+  if(o.suggested || E.target === "box") return inBox(o, x, y);
+  if(E.target === "rot"){const [u, v] = toLocal(o.obb, x, y); return Math.abs(u) <= o.obb.w / 2 && Math.abs(v) <= o.obb.h / 2}
+  return maskHit(o, x, y) || inBox(o, x, y);
+}
+function pick(x, y){
+  let best = null, ba = Infinity;
+  for(const o of E.objs){if(!visible(o) || !inside(o, x, y)) continue; const a = (o.hbb[2] - o.hbb[0]) * (o.hbb[3] - o.hbb[1]); if(a < ba){ba = a; best = o}}
+  return best;
+}
+const clampX = x => Math.max(0, Math.min(E.W, x)), clampY = y => Math.max(0, Math.min(E.H, y));
+
+/* ---------------- mouse ---------------- */
+cv.addEventListener("contextmenu", e => e.preventDefault());
+cv.addEventListener("wheel", e => {
+  if(!E) return; e.preventDefault();
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, v = E.view;
+  const s = Math.max(0.2, Math.min(24, v.s * Math.exp(-e.deltaY * 0.0015)));
+  v.tx = mx - (mx - v.tx) * s / v.s; v.ty = my - (my - v.ty) * s / v.s; v.s = s; need = true;
+}, {passive:false});
+cv.addEventListener("mousedown", e => {
+  if(!E) return; E.lastInput = Date.now(); cv.focus();
+  const [x, y] = toImg(e), T = E.tool;
+  if(e.button === 1 || (e.button === 2 && T !== "sam") || (e.button === 0 && E.space)){e.preventDefault(); E.drag = {kind:"pan", sx:e.clientX, sy:e.clientY, tx:E.view.tx, ty:E.view.ty}; return}
+  const o = selObj();
+  if(T === "sam"){samClick(x, y, e.button === 0 && !e.shiftKey ? 1 : 0); return}
+  if(e.button !== 0) return;
+  if(T === "new"){E.drag = {kind:"new", x0:clampX(x), y0:clampY(y), x:clampX(x), y:clampY(y)}; return}
+  if(T === "poly"){E.poly.push([clampX(x), clampY(y)]); need = true; return}
+  if(T === "brush" || T === "erase"){
+    if(!o || o.suggested){const p = pick(x, y); if(p) select(p.uid); return}
+    push(); o.mask = cloneMask(o.mask); o.dM = true;
+    const erase = T === "erase" || e.shiftKey; E.drag = {kind:"paint", uid:o.uid, erase, last:[x, y]}; paint(o, x, y, x, y, erase); return;
+  }
+  if(o && !o.suggested && E.target !== "mask"){
+    const tol = 7 / E.view.s, h = handles(o).find(h => Math.abs(h.x - x) <= tol && Math.abs(h.y - y) <= tol);
+    if(h){E.drag = {kind:"handle", id:h.id, uid:o.uid, snap:snap(), h0:[...o.hbb]}; return}
+    if(inside(o, x, y)){E.drag = {kind:"move", uid:o.uid, x, y, snap:snap(), h0:[...o.hbb]}; return}
+  }
+  const p = pick(x, y);
+  select(p ? p.uid : null);
+  if(p && !p.suggested && E.target !== "mask") E.drag = {kind:"move", uid:p.uid, x, y, snap:snap(), h0:[...p.hbb]}
+});
+window.addEventListener("mousemove", e => {
+  if(!E || !E.view) return;
+  const [x, y] = toImg(e), d = E.drag;
+  E.hover = [x, y]; E.shift = e.shiftKey;
+  if(E.tool !== "edit") need = true;
+  if(!d) return;
+  E.lastInput = Date.now();
+  if(d.kind === "pan"){E.view.tx = d.tx + e.clientX - d.sx; E.view.ty = d.ty + e.clientY - d.sy; need = true; return}
+  if(d.kind === "new"){d.x = clampX(x); d.y = clampY(y); need = true; return}
+  const o = objBy(d.uid); if(!o) return;
+  if(d.snap){E.undo.push(d.snap); if(E.undo.length > 80) E.undo.shift(); E.redo = []; d.snap = null; d.moved = true}   // first real change of this drag
+  if(d.kind === "paint"){paint(o, d.last[0], d.last[1], x, y, d.erase); d.last = [x, y]; return}
+  if(d.kind === "move"){
+    const dx = x - d.x, dy = y - d.y; d.x = x; d.y = y;
+    if(E.target === "box"){const w = o.hbb[2] - o.hbb[0], h = o.hbb[3] - o.hbb[1], nx = Math.max(0, Math.min(E.W - w, o.hbb[0] + dx)), ny = Math.max(0, Math.min(E.H - h, o.hbb[1] + dy));
+      o.hbb = [nx, ny, nx + w, ny + h]; o.dH = true}
+    else {o.obb = {...o.obb, cx:o.obb.cx + dx, cy:o.obb.cy + dy}; o.dO = true}
+    touch(); need = true; return;
+  }
+  if(d.kind === "handle"){
+    if(E.target === "box"){const b = [...o.hbb], X = clampX(x), Y = clampY(y);
+      if(d.id.includes("n")) b[1] = Y; if(d.id.includes("s")) b[3] = Y; if(d.id.includes("w")) b[0] = X; if(d.id.includes("e")) b[2] = X;
+      o.hbb = b; o.dH = true}
+    else {
+      const b = o.obb, c = obbCorners(b);
+      if(d.id === "rot"){let a = Math.atan2(y - b.cy, x - b.cx) + Math.PI / 2; if(e.shiftKey) a = Math.round(a / (Math.PI / 12)) * (Math.PI / 12); o.obb = {...b, a}}
+      else if(d.id[0] === "c"){const i = +d.id[1], opp = c[(i + 2) % 4], [u, v] = rot(-b.a, x - opp[0], y - opp[1]), [dx, dy] = rot(b.a, u / 2, v / 2);
+        o.obb = {...b, w:Math.abs(u), h:Math.abs(v), cx:opp[0] + dx, cy:opp[1] + dy}}
+      else {const i = +d.id[1], p = c[(i + 2) % 4], q = c[(i + 3) % 4], om = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], [u, v] = rot(-b.a, x - om[0], y - om[1]);
+        if(i % 2 === 0){const [dx, dy] = rot(b.a, 0, v / 2); o.obb = {...b, h:Math.abs(v), cx:om[0] + dx, cy:om[1] + dy}}
+        else {const [dx, dy] = rot(b.a, u / 2, 0); o.obb = {...b, w:Math.abs(u), cx:om[0] + dx, cy:om[1] + dy}}}
+      o.dO = true;
+    }
+    touch(); need = true;
+  }
+});
+window.addEventListener("mouseup", () => {
+  if(!E) return; const d = E.drag; E.drag = null; if(!d) return;
+  if(d.kind === "pan") return;
+  if(!d.moved && (d.kind === "move" || d.kind === "handle")) return;
+  if(d.kind === "handle" && E.target === "box"){const o = objBy(d.uid), b = o.hbb; o.hbb = [Math.min(b[0], b[2]), Math.min(b[1], b[3]), Math.max(b[0], b[2]), Math.max(b[1], b[3])]}
+  if((d.kind === "handle" || d.kind === "move") && E.target === "box" && V.auto) boxChanged(d.uid, d.h0);
+  if(d.kind === "new"){
+    const b = [Math.min(d.x0, d.x), Math.min(d.y0, d.y), Math.max(d.x0, d.x), Math.max(d.y0, d.y)];
+    need = true; if(b[2] - b[0] < 3 || b[3] - b[1] < 3) return;
+    push(); const o = newObj(b); E.objs.push(o); E.sel = o.uid; addListCat(o.category); afterChange();
+    if(E.samAllowed) regen(o.uid);
+    askCat(o.uid);
+    return;
+  }
+  if(d.kind === "paint" && V.auto) fitToMask(d.uid, true);
+  afterChange();
+});
+function paint(o, x0, y0, x1, y1, erase){
+  const r = brushR();
+  if(!erase) ensureMask(o, Math.min(x0, x1) - r, Math.min(y0, y1) - r, Math.max(x0, x1) + r, Math.max(y0, y1) + r);
+  const m = o.mask; if(!m) return;
+  const q = m.cv.getContext("2d");
+  q.globalCompositeOperation = erase ? "destination-out" : "source-over"; q.strokeStyle = q.fillStyle = "#fff"; q.lineWidth = 2 * r; q.lineCap = "round";
+  q.beginPath(); q.moveTo(x0 - m.x, y0 - m.y); q.lineTo(x1 - m.x, y1 - m.y); q.stroke();
+  q.globalCompositeOperation = "source-over"; m.ver++; touch(); need = true;
+}
+async function closePoly(cut){
+  if(E.poly.length < 3){toast("A polygon needs at least 3 points."); return}
+  const pts = E.poly; E.poly = [];
+  let o = selObj(); const created = !o || o.suggested;
+  if(created && cut){toast("Select an object to cut from."); return}
+  push();
+  if(created){o = newObj([0, 0, 1, 1]); E.objs.push(o); E.sel = o.uid; addListCat(o.category); askCat(o.uid)}
+  else o.mask = cloneMask(o.mask);
+  o.dM = true;
+  if(!cut){const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]); ensureMask(o, Math.min(...xs), Math.min(...ys), Math.max(...xs) + 1, Math.max(...ys) + 1)}
+  const m = o.mask;
+  if(m){const q = m.cv.getContext("2d"); q.globalCompositeOperation = cut ? "destination-out" : "source-over"; q.fillStyle = "#fff";
+    q.beginPath(); pts.forEach((p, i) => i ? q.lineTo(p[0] - m.x, p[1] - m.y) : q.moveTo(p[0] - m.x, p[1] - m.y)); q.closePath(); q.fill();
+    q.globalCompositeOperation = "source-over"; m.ver++}
+  afterChange();
+  if(created || V.auto) await fitToMask(o.uid, true);
+}
+async function samRun(uid, req, fitAlways){
+  $("#hint").textContent = "SAM is working…";
+  try{
+    const r = await api("/api/sam", {id:E.id, ...req});
+    const o = E && objBy(uid); if(!o) return;
+    if(!r.ok){toast("SAM found nothing there."); hint(); return}
+    const im = await loadImg(r.mask.png), c = mkCanvas(im.width, im.height); c.getContext("2d").drawImage(im, 0, 0);
+    o.mask = {x:r.mask.x, y:r.mask.y, cv:c, ver:(o.mask ? o.mask.ver : 0) + 1}; o.dM = true;
+    if(V.auto || fitAlways){o.hbb = [r.hbb[0], r.hbb[1], r.hbb[0] + r.hbb[2], r.hbb[1] + r.hbb[3]]; o.obb = fromPts(r.obb); o.dH = o.dO = true}
+    touch(); afterChange();
+  }catch(e){toast("SAM failed: " + e.message, 4000); hint()}
+}
+function samFromBox(uid){if(!objBy(uid)) return; push(); regen(uid)}
+/* the upright box was drawn or changed: remake the rotated box and the mask from it (the box itself is kept as drawn) */
+function boxChanged(uid, h0){
+  const o = objBy(uid); if(!o) return;
+  if(E.samAllowed){regen(uid); return}
+  const same = h0 && Math.abs((o.hbb[2] - o.hbb[0]) - (h0[2] - h0[0])) < 0.01 && Math.abs((o.hbb[3] - o.hbb[1]) - (h0[3] - h0[1])) < 0.01;
+  if(same){const dx = o.hbb[0] - h0[0], dy = o.hbb[1] - h0[1];          // moved: carry the rotated box and mask along
+    o.obb = {...o.obb, cx:o.obb.cx + dx, cy:o.obb.cy + dy};
+    if(o.mask){const m = cloneMask(o.mask); m.x += Math.round(dx); m.y += Math.round(dy); o.mask = m}}
+  else o.obb = fromBox(o.hbb);                                               // resized, no SAM: rotated box = upright box
+  o.dO = o.dM = true; touch(); afterChange();
+}
+const REGEN = new Map();
+async function regen(uid){
+  const o = objBy(uid); if(!o) return;
+  const tok = (REGEN.get(uid) || 0) + 1; REGEN.set(uid, tok);
+  $("#hint").textContent = "SAM is making the mask and rotated box from the box…";
+  try{
+    const r = await api("/api/sam", {id:E.id, box:o.hbb.map(Math.round), clip:true});
+    const p = E && objBy(uid); if(!p || REGEN.get(uid) !== tok) return;      // object gone or edited again meanwhile
+    if(!r.ok){p.obb = fromBox(p.hbb); p.dO = true; touch(); afterChange(); toast("SAM found no object in this box: rotated box set to the box, mask left as it was.", 3500); return}
+    const im = await loadImg(r.mask.png), c = mkCanvas(im.width, im.height); c.getContext("2d").drawImage(im, 0, 0);
+    if(REGEN.get(uid) !== tok) return;
+    p.mask = {x:r.mask.x, y:r.mask.y, cv:c, ver:(p.mask ? p.mask.ver : 0) + 1}; p.obb = fromPts(r.obb); p.dM = p.dO = true;
+    touch(); afterChange();
+  }catch(e){toast("SAM failed: " + e.message, 4000); hint()}
+}
+async function samClick(x, y, label){
+  let o = selObj();
+  if(!o || o.suggested){
+    if(!label) return;
+    push(); o = newObj([clampX(x - 4), clampY(y - 4), clampX(x + 4), clampY(y + 4)]); E.objs.push(o); E.sel = o.uid; addListCat(o.category);
+    E.samPts = [[x, y, 1]]; E.samFor = o.uid; afterChange(); askCat(o.uid);
+    await samRun(o.uid, {points:[[x, y]], labels:[1]}, true); return;
+  }
+  if(E.samFor !== o.uid){E.samPts = []; E.samFor = o.uid}
+  push(); E.samPts.push([x, y, label]); need = true;
+  await samRun(o.uid, {points:E.samPts.map(p => [p[0], p[1]]), labels:E.samPts.map(p => p[2])});
+}
+
+/* ---------------- category picker: click, type, Enter ---------------- */
+const PK = {on:false, cb:null, items:[], hi:0};
+function openPick(anchor, current, cb){
+  const r = anchor.getBoundingClientRect(), p = $("#pick");
+  PK.on = true; PK.cb = cb; PK.cur = current;
+  p.style.display = "block";
+  const left = Math.min(r.left, innerWidth - 270), top = r.bottom + 4 + 350 > innerHeight ? Math.max(8, r.top - 354) : r.bottom + 4;
+  p.style.left = left + "px"; p.style.top = top + "px";
+  $("#pickQ").value = ""; pickFilter(); $("#pickQ").focus();
+}
+function askCat(uid){   // right after a new object: type its category, Enter picks, Esc keeps the current one
+  renderSide(); const b = $("#selCat"); if(b && E && E.sel === uid) openPick(b, objBy(uid).category, c => setCat(uid, c));
+}
+function closePick(){PK.on = false; $("#pick").style.display = "none"; if(E) cv.focus()}
+function pickFilter(){
+  const q = $("#pickQ").value.trim().toLowerCase();
+  const score = v => {const n = v.name.toLowerCase(), al = v.also.map(a => a.toLowerCase());
+    if(!q) return 1; if(n.startsWith(q)) return 3; if(n.split(" ").some(w => w.startsWith(q))) return 2.5;
+    if(al.some(a => a.startsWith(q))) return 2; if(n.includes(q) || al.some(a => a.includes(q))) return 1; return 0};
+  PK.items = VOCAB.map(v => [score(v), v]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name)).map(x => x[1]);
+  PK.hi = Math.max(0, q ? 0 : PK.items.findIndex(v => v.name === PK.cur));
+  pickRender();
+}
+function pickRender(){
+  $("#pickList").innerHTML = PK.items.length ? PK.items.map((v, i) => `<div class="opt${i === PK.hi ? " hi" : ""}" data-i="${i}">
+    <span class="chip" style="background:${COL[v.name]};width:10px;height:10px;padding:0;border-radius:2px"></span>${esc(v.name)}
+    ${v.also.length ? `<small>${esc(v.also.join(", "))}</small>` : ""}</div>`).join("") : `<div class="none">No category matches.</div>`;
+  const h = $("#pickList .opt.hi"); if(h) h.scrollIntoView({block:"nearest"});
+}
+function pickChoose(i){const v = PK.items[i]; if(!v) return; const cb = PK.cb; closePick(); cb(v.name)}
+$("#pickQ").addEventListener("input", pickFilter);
+$("#pickQ").addEventListener("keydown", e => {
+  if(e.key === "ArrowDown"){e.preventDefault(); PK.hi = Math.min(PK.items.length - 1, PK.hi + 1); pickRender()}
+  else if(e.key === "ArrowUp"){e.preventDefault(); PK.hi = Math.max(0, PK.hi - 1); pickRender()}
+  else if(e.key === "Enter"){e.preventDefault(); pickChoose(PK.hi)}
+  else if(e.key === "Escape" || e.key === "Tab"){e.preventDefault(); closePick()}
+  e.stopPropagation();
+});
+$("#pickList").addEventListener("mousedown", e => {const o = e.target.closest(".opt"); if(o){e.preventDefault(); pickChoose(+o.dataset.i)}});
+document.addEventListener("mousedown", e => {if(PK.on && !e.target.closest("#pick") && !e.target.closest(".catbtn")) closePick()}, true);
+
+/* ---------------- keys ---------------- */
+document.addEventListener("keydown", e => {
+  if(PK.on) return;
+  const help = $("#help").classList.contains("on");
+  if(help){if(e.key === "Escape" || e.key === "?") $("#help").classList.remove("on"); return}
+  const typing = /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !["checkbox", "range"].includes(e.target.type);
+  if(e.key === "?" && !typing){$("#help").classList.add("on"); return}
+  if(!E || !$("#editor").classList.contains("on")) return;
+  E.lastInput = Date.now();
+  const k = e.key.toLowerCase(), mod = e.ctrlKey || e.metaKey;
+  if(mod && k === "s"){e.preventDefault(); save().then(() => toast("Saved")).catch(() => {}); return}
+  if(typing){if(e.key === "Escape"){e.target.blur(); cv.focus()} return}
+  if(mod && k === "z"){e.preventDefault(); e.shiftKey ? redo() : undo(); return}
+  if(mod && k === "y"){e.preventDefault(); redo(); return}
+  if(mod || e.altKey) return;
+  const o = selObj();
+  if(e.key === " "){E.space = true; e.preventDefault(); return}
+  if(e.key === "Enter" && E.tool === "poly"){e.preventDefault(); closePoly(e.shiftKey); return}
+  if(e.key === "Escape"){if(E.poly.length){E.poly = []; need = true} else if(E.samPts.length){E.samPts = []; need = true} else select(null); return}
+  if(e.key === "Backspace" && E.tool === "poly" && E.poly.length){e.preventDefault(); E.poly.pop(); need = true; return}
+  if((e.key === "Delete" || e.key === "Backspace") && o){e.preventDefault(); del(o.uid); return}
+  if(e.key === "Tab"){e.preventDefault(); const L = E.objs.filter(visible); if(!L.length) return; let i = L.findIndex(x => x.uid === E.sel);
+    i = (i + (e.shiftKey ? -1 : 1) + L.length) % L.length; select(L[i].uid); centerOn(L[i]); return}
+  if(e.key === "ArrowRight"){e.preventDefault(); step(1); return}
+  if(e.key === "ArrowLeft"){e.preventDefault(); step(-1); return}
+  if(e.key === "[" || e.key === "]"){const b = $("#brush"); b.value = +b.value + (e.key === "]" ? 1 : -1) * Math.max(1, Math.round(b.value / 6)); b.oninput(); return}
+  const map = {"1":() => setTarget("box"), "2":() => setTarget("rot"), "3":() => setTarget("mask"), v:() => setTool("edit"), n:() => setTool("new"),
+    b:() => setTool("brush"), e:() => setTool("erase"), p:() => setTool("poly"), s:() => setTool("sam"), "0":() => fitView(),
+    "+":() => zoomBy(1.25), "=":() => zoomBy(1.25), "-":() => zoomBy(0.8),
+    f:() => {if(o && !o.suggested){push(); fitToMask(o.uid)}}, a:() => {if(o) accept(o.uid)},
+    c:() => {const b = $("#selCat") || $("#lastCat"), uid = E.sel; if(uid) openPick(b, selObj().category, c => setCat(uid, c)); else openPick(b, E.lastCat, c => {E.lastCat = c; renderSide()})},
+    d:() => markDone(), l:() => bigList(), h:() => {E.hideAll = true; need = true}};
+  const f = map[k]; if(f){e.preventDefault(); f()}
+});
+document.addEventListener("keyup", e => {if(!E) return; if(e.key === " ") E.space = false; if(e.key.toLowerCase() === "h"){E.hideAll = false; need = true}});
+
+/* ---------------- view toggles, tile buttons ---------------- */
+[["vBox", "box"], ["vRot", "rot"], ["vMask", "mask"], ["vLab", "lab"], ["vSug", "sug"], ["vAuto", "auto"]].forEach(([id, k]) => {
+  $("#" + id).checked = V[k]; $("#" + id).onchange = e => {V[k] = e.target.checked; store.set("view", V); if(E){afterChange(); cv.focus()}}});
+[["vOp", "op"], ["vBr", "br"]].forEach(([id, k]) => {$("#" + id).value = V[k]; $("#" + id).oninput = e => {V[k] = +e.target.value; store.set("view", V); need = true}});
+$("#backBtn").onclick = () => location.hash = "#/" + ctxFrom();
+$("#prevBtn").onclick = () => step(-1); $("#nextBtn").onclick = () => step(1);
+$("#saveBtn").onclick = () => save().then(() => toast("Saved")).catch(() => {});
+$("#doneBtn").onclick = () => markDone();
+$("#note").oninput = () => touch();
+// L / ⤢: the object list takes the whole side panel (remembered per browser)
+function bigList(on){
+  const side = $(".side"); on = on ?? !side.classList.contains("big");
+  side.classList.toggle("big", on); $("#bigList").textContent = on ? "⤡" : "⤢";
+  try{localStorage.setItem("bigList", on ? "1" : "")}catch(_){}
+}
+$("#bigList").onclick = () => bigList();
+try{if(localStorage.getItem("bigList")) bigList(true)}catch(_){}
+$("#rejBtn").onclick = async () => {
+  const r = $("#rejReason").value; if(!r){toast("Pick a reason first."); $("#rejReason").focus(); return}
+  if(!$("#note").value.includes(r)) $("#note").value = ("rejected: " + r + ". " + $("#note").value).trim();
+  await save("rejected"); toast("Image rejected"); if(!step(1)) location.hash = "#/" + ctxFrom();
+};
+let resetArm = 0;
+$("#resetBtn").onclick = async () => {
+  if(Date.now() - resetArm > 3000){resetArm = Date.now(); $("#resetBtn").textContent = "Click again to confirm"; setTimeout(() => $("#resetBtn").textContent = "Start over", 3000); return}
+  const id = E.id; E = null; await api(`/api/tile/${encodeURIComponent(id)}/reset`, {}); $("#resetBtn").textContent = "Start over"; await openTile(id); toast("Started over from the original annotations");
+};
+$("#helpBtn").onclick = () => $("#help").classList.add("on");
+$("#helpClose").onclick = () => $("#help").classList.remove("on");
+$("#help").onclick = e => {if(e.target.id === "help") $("#help").classList.remove("on")};
+$("#exportBtn").onclick = async () => {try{const r = await api("/api/export", {}); toast(`Exported ${r.images} tiles, ${r.objects} objects → ${r.path}`, 5000)}catch(e){toast("Export failed: " + e.message)}};
+
+/* ---------------- comparison view ---------------- */
+async function renderCompare(){
+  STUDY = await api("/api/study");
+  const S = STUDY.summary, sam = S.sam, man = S.manual, n = STUDY.pairs.length;
+  const ch = sam.changes, chTot = ch ? ch.unchanged + ch.edited + ch.deleted : 0;
+  const cell = (t, k) => `<a href="#/tile/${encodeURIComponent(t.id)}" data-open="1">${t.id}</a><br>${stChip(t.status)}
+     <small>${t.seconds ? " " + fmtT(t.seconds) + " active" : ""}${t.n_final != null ? " · " + t.n_final + " objects" : ""}
+     ${k === "sam" && t.changes && t.status === "done" ? `<br>kept ${t.changes.unchanged}, edited ${t.changes.edited}, deleted ${t.changes.deleted}, added ${t.changes.added}` : ""}</small>`;
+  const byId = {}; STUDY.pairs.forEach(p => {byId[p.sam.id] = p.sam; byId[p.manual.id] = p.manual});
+  const next = STUDY.order.find(id => byId[id].status !== "done");
+  $("#cmp").innerHTML = `
+    <h2>How much does SAM help?</h2>
+    <p class="lead">${n} pairs of similar tiles: same source, same number of objects found by SAM, similar mix of categories.
+      In each pair, one tile opens <b>with SAM's annotations</b> for you to correct. The other opens <b>empty, with SAM switched off</b>, for you to annotate by hand.
+      Only active time is counted (the clock pauses after 60 s without input). Work through them in the order the button takes you: it alternates which kind comes first, so getting faster with practice does not favour either side.</p>
+    <p><button class="primary" id="cmpGo" ${next ? "" : "disabled"}>${next ? "Continue with the next comparison tile ›" : "All comparison tiles are done"}</button></p>
+    <div class="cards">
+      <div class="stat"><div class="k">With SAM (correcting)</div><div class="v">${sam.sec_per_object != null ? sam.sec_per_object + " s" : "–"}</div>
+        <div class="s">per object · ${sam.tiles_done}/${n} tiles done${sam.sec_per_tile != null ? " · " + fmtT(sam.sec_per_tile) + " per tile" : ""}</div></div>
+      <div class="stat"><div class="k">By hand (SAM off)</div><div class="v">${man.sec_per_object != null ? man.sec_per_object + " s" : "–"}</div>
+        <div class="s">per object · ${man.tiles_done}/${n} tiles done${man.sec_per_tile != null ? " · " + fmtT(man.sec_per_tile) + " per tile" : ""}</div></div>
+      <div class="stat"><div class="k">Speed-up from SAM</div><div class="v">${S.speedup_per_object ? S.speedup_per_object + "×" : "–"}</div>
+        <div class="s">${S.speedup_per_object ? "time per object by hand ÷ with SAM" : "shown once both kinds have finished tiles"}</div></div>
+      <div class="stat"><div class="k">SAM objects kept as they were</div><div class="v">${chTot ? Math.round(100 * ch.unchanged / chTot) + "%" : "–"}</div>
+        <div class="s">${chTot ? `${ch.unchanged} kept, ${ch.edited} edited, ${ch.deleted} deleted · ${ch.added} added by hand` : "on the finished SAM tiles"}</div></div>
+    </div>
+    <table><thead><tr><th>Pair</th><th>Source</th><th>With SAM</th><th>By hand (SAM off)</th><th>Objects found by SAM (used to match)</th></tr></thead><tbody>
+    ${STUDY.pairs.map(p => `<tr><td>${p.pair}</td><td>${p.source}</td><td>${cell(p.sam, "sam")}</td><td>${cell(p.manual, "manual")}</td>
+      <td>${p.sam.n_sam} vs ${p.manual.n_sam}<br><small>${esc(p.sam.cats.join(", "))}<br>vs ${esc(p.manual.cats.join(", "))}</small></td></tr>`).join("")}
+    </tbody></table>
+    <p class="lead" style="margin-top:14px"><small>Pair rule: ${esc(STUDY.rule)}. SAM's count for the hand tiles is only used to match the pairs and is never shown while annotating.
+      Time per object = active time ÷ objects on the finished tile.</small></p>`;
+  $("#cmpGo").onclick = () => {sess.set("ctx", STUDY.order); sess.set("ctxFrom", "compare"); location.hash = "#/tile/" + encodeURIComponent(next)};
+  $("#cmp").querySelectorAll("[data-open]").forEach(a => a.onclick = () => {sess.set("ctx", STUDY.order); sess.set("ctxFrom", "compare")});
+}
+
+/* ---------------- sentences: human check ---------------- */
+const KIND = {simple:"simple", complex:"complex", multi:"multi-target", zero_hard:"zero · hard", zero_easy:"zero · absent category"};
+let SL = null, S = null;
+// sentence filter: which kind, and what the machine / you said about it
+const SF = Object.assign({kind:"", state:""}, sess.get("sentFilter", {}));
+const STATE = {"":"all", audit:"audit sample (random, for the paper)", machine_fail:"failed a machine check", machine_ok:"passed all machine checks", open:"not checked by you yet",
+  kept:"kept by you", edited:"edited by you", rejected:"rejected by you"};
+function sMatch(it){
+  if(SF.kind && it.kind !== SF.kind) return false;
+  const ok = it.rules && it.found && it.c2 !== false;
+  return !SF.state || (SF.state === "audit" && it.audit) || (SF.state === "machine_fail" && !ok) || (SF.state === "machine_ok" && ok) || (SF.state === "open" && !it.dec)
+    || (SF.state === "kept" && it.dec === "keep") || (SF.state === "edited" && it.dec === "edit") || (SF.state === "rejected" && it.dec === "reject");
+}
+const sFiltered = () => SF.kind || SF.state;
+const sTiles = () => SL.rows.filter(r => r.items.some(sMatch));
+function setSF(k, v){SF[k] = v; sess.set("sentFilter", SF)}
+async function renderSentList(){
+  SL = await api("/api/expr/tiles");
+  const T = SL.total, rows = SL.rows, all = rows.flatMap(r => r.items);
+  const pct = (a, b) => b ? `${a}/${b} <small>(${Math.round(100 * a / b)}%)</small>` : "–";
+  const krow = (k, xs) => `<tr data-k="${k}"${SF.kind && SF.kind === k ? ' class="on"' : ""}><td>${k ? KIND[k] || k : "<b>all</b>"}</td><td>${xs.length}</td>
+    <td>${pct(xs.filter(x => x.rules).length, xs.length)}</td><td>${pct(xs.filter(x => x.found).length, xs.length)}</td>
+    <td>${pct(xs.filter(x => x.c2).length, xs.filter(x => x.c2 != null).length)}</td>
+    <td>${pct(xs.filter(x => x.rules && x.found && x.c2).length, xs.length)}</td><td>${pct(xs.filter(x => x.dec).length, xs.length)}</td>
+    <td>${pct(xs.filter(x => x.dec === "keep").length, xs.filter(x => x.dec).length)}</td></tr>`;
+  const kinds = Object.keys(KIND).filter(k => all.some(x => x.kind === k));
+  const shown = rows.filter(r => r.items.some(sMatch));
+  const nMatch = all.filter(sMatch).length;
+  $("#slistPage").innerHTML = `<h2>Sentences</h2>
+    <p class="lead">Sentences written by Qwen3.6 for the tiles you marked done. Machine checks: the <b>rules</b> (length, no category word, no marker words…),
+      then two <b>blind checkers</b> that see numbered objects and must pick the target from the sentence alone (for zero-target sentences: must say nothing matches):
+      Qwen itself, then <b>Gemma 4</b>, a model of another family. Sentences passing all three enter the benchmark without you.
+      Your part: the <b>audit sample</b>, a random set of those sentences; keep the right ones, reject (or fix) the wrong ones. It gives the error rate reported in the paper.</p>
+    <div class="cards">
+      <div class="stat"><div class="k">Sentences</div><div class="v">${T.n}</div><div class="s">from ${rows.length} tiles</div></div>
+      <div class="stat"><div class="k">Checked by you</div><div class="v">${T.decided}</div><div class="s">${T.kept} kept · ${T.edited} edited · ${T.rejected} rejected</div></div>
+      <div class="stat"><div class="k">Audit sample</div><div class="v">${all.filter(x => x.audit && x.dec).length}/${T.audit || 0}</div><div class="s">${T.audit ? `${all.filter(x => x.audit && x.dec && x.dec !== "keep").length} wrong so far` : "not drawn yet"}</div></div>
+      <div class="stat"><div class="k">Kept without edits</div><div class="v">${T.accept_no_edit != null ? Math.round(100 * T.accept_no_edit) + "%" : "–"}</div><div class="s">spec pass mark: 85%</div></div>
+    </div>
+    <h3>By kind <small style="color:var(--dim);font-weight:400">click a row to show only that kind</small></h3>
+    <table class="srows kinds"><thead><tr><th>Kind</th><th>Sentences</th><th>Pass the rules</th><th>Qwen found it</th><th>Gemma found it <small>(of those it read)</small></th><th>Pass all</th><th>Checked by you</th><th>Kept without edits</th></tr></thead><tbody>
+      ${kinds.map(k => krow(k, all.filter(x => x.kind === k))).join("")}${krow("", all)}</tbody></table>
+    <div class="row" style="margin:14px 0 8px;gap:10px;align-items:center;flex-wrap:wrap">
+      <label>Kind <select id="sfKind"><option value="">all kinds</option>${kinds.map(k => `<option value="${k}"${SF.kind === k ? " selected" : ""}>${KIND[k]}</option>`).join("")}</select></label>
+      <label>Show <select id="sfState">${Object.entries(STATE).map(([k, v]) => `<option value="${k}"${SF.state === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>
+      <span class="sub">${nMatch} sentence${nMatch === 1 ? "" : "s"} on ${shown.length} tile${shown.length === 1 ? "" : "s"}</span>
+      ${sFiltered() ? '<button id="sfClear">Clear filter</button>' : ""}
+      <span class="grow"></span>
+      <button class="primary" id="sGo" ${nMatch ? "" : "disabled"}>${sFiltered() ? "Go through these ›" : "Check the next tile ›"}</button>
+    </div>
+    <table class="srows"><thead><tr><th>Tile</th><th>Source</th><th>Sentences</th>${sFiltered() ? "<th>Matching the filter</th>" : ""}<th>Checked by you</th><th>Failed a machine check</th><th></th></tr></thead><tbody>
+    ${shown.map(r => `<tr data-id="${r.id}"><td>${r.id}</td><td>${r.source || ""}</td><td>${r.n}</td>${sFiltered() ? `<td>${r.items.filter(sMatch).length}</td>` : ""}
+      <td>${r.decided}/${r.n}${r.decided ? ` <small>(${r.kept} kept, ${r.edited} edited, ${r.rejected} rejected)</small>` : ""}</td>
+      <td>${r.checked ? r.flagged : "<small>being checked…</small>"}</td><td>${r.stale ? '<span class="chip st-in-progress">tile changed, will be rewritten</span>' : ""}</td></tr>`).join("")
+      || `<tr><td colspan="7" class="empty">${rows.length ? "No sentence matches the filter." : "No sentences yet. Mark tiles done in the Tiles tab; sentences are written in the background."}</td></tr>`}
+    </tbody></table>`;
+  $("#sfKind").onchange = e => {setSF("kind", e.target.value); renderSentList()};
+  $("#sfState").onchange = e => {setSF("state", e.target.value); renderSentList()};
+  if($("#sfClear")) $("#sfClear").onclick = () => {setSF("kind", ""); setSF("state", ""); renderSentList()};
+  $$(".kinds tr[data-k]").forEach(tr => tr.onclick = () => {setSF("kind", SF.kind === tr.dataset.k ? "" : tr.dataset.k); renderSentList()});
+  $("#sGo").onclick = () => {
+    const r = sFiltered() ? (shown.find(r => r.items.some(x => sMatch(x) && !x.dec)) || shown[0]) : rows.find(r => r.decided < r.n && r.checked);
+    if(r) location.hash = "#/sent/" + encodeURIComponent(r.id)};
+  $$(".srows tr[data-id]").forEach(tr => tr.onclick = () => location.hash = "#/sent/" + encodeURIComponent(tr.dataset.id));
+}
+async function openSent(id){
+  setContextTile(id);
+  const [ex, t] = await Promise.all([api("/api/expr/" + encodeURIComponent(id)), api("/api/tile/" + encodeURIComponent(id))]);
+  const img = await loadImg(t.image);
+  const objs = await Promise.all(t.objects.filter(o => !o.suggested).map(async o => {
+    const [x, y, w, h] = o.hbb; const r = {id:o.obj_id != null ? o.obj_id : o.src_id, category:o.category, hbb:[x, y, x + w, y + h], obb:o.obb, mask:null};
+    if(o.mask){const im = await loadImg(o.mask.png); r.mask = {x:o.mask.x, y:o.mask.y, im}} return r}));
+  S = {id, img, objs, W:t.size[0], H:t.size[1], rec:ex.record, dec:ex.decisions, cur:0}; SV = null;
+  $("#sTitle").textContent = id; $("#sSub").textContent = `${ex.record.source || ""} · ${ex.record.gsd_m || "?"} m/px · written by ${ex.record.writer.split("/").pop()}` + (ex.record.phase1_done ? ", checked by the same model in fresh calls" : ex.record.checker ? `, checked by ${ex.record.checker.split("/").pop()}` : ", not checked yet");
+  SL = await api("/api/expr/tiles");
+  const ids = sTiles().map(r => r.id), i = ids.indexOf(id);
+  $("#sPrev").disabled = i <= 0; $("#sNext").disabled = i >= ids.length - 1 || (i < 0 && !ids.length);
+  $("#sFilt").innerHTML = sFiltered() ? `tile list filtered by: ${[SF.kind && KIND[SF.kind], SF.state && STATE[SF.state]].filter(Boolean).join(", ")} · <a href="#" id="sfOff">clear filter</a>` : "";
+  if($("#sfOff")) $("#sfOff").onclick = ev => {ev.preventDefault(); setSF("kind", ""); setSF("state", ""); openSent(id)};
+  const vis = sVisible(), first = vis.find(j => !S.dec[ex.record.expressions[j].expr_id]);
+  S.cur = first != null ? first : (vis[0] != null ? vis[0] : 0);
+  renderCards(); sResize();
+}
+function sVisible(){
+  const row = SL.rows.find(r => r.id === S.id), its = row ? Object.fromEntries(row.items.map(x => [x.id, x])) : {};
+  if(SF.state === "audit") return S.rec.expressions.map((e, i) => e.audit ? i : -1).filter(i => i >= 0);   // audit: only the sampled sentences
+  if(SF.kind) return S.rec.expressions.map((e, i) => e.kind === SF.kind ? i : -1).filter(i => i >= 0);   // a kind filter (e.g. zero · hard): only those sentences
+  return S.rec.expressions.map((e, i) => i);   // otherwise every sentence of the tile is shown; the filter only picks the tiles
+}
+/* zoom on the sentence image: wheel = zoom at the cursor, drag = move, Z = zoom on the target, 0 / double-click = whole image */
+let SHL = true;  // highlight the described object
+let SALL = false; // show every labelled object
+let SV = null;   // null = whole image fitted; else {s, tx, ty}
+function sFit(){const c = $("#scv"), W = c.width / dpr, H = c.height / dpr, s = Math.min(W / S.W, (H - 40) / S.H) * 0.98;
+  return {s, tx:(W - S.W * s) / 2, ty:(H - 40 - S.H * s) / 2}}
+const sView = () => SV || sFit();
+function sZoomAt(mx, my, f){const v = sView(), fit = sFit(), ns = Math.min(Math.max(v.s * f, fit.s), 40);
+  if(ns <= fit.s * 1.0001){SV = null} else {SV = {s:ns, tx:mx - (mx - v.tx) * ns / v.s, ty:my - (my - v.ty) * ns / v.s}} drawSent()}
+function sZoomTarget(){
+  const e = S.rec.expressions[S.cur]; if(!e) return;
+  const ids = new Set([...(e.targets || []), ...(e.edited_from_targets || [])]), os = S.objs.filter(o => ids.has(o.id));
+  if(!os.length){toast("No object to zoom on for this sentence.", 2000); return}
+  const x0 = Math.min(...os.map(o => o.hbb[0])), y0 = Math.min(...os.map(o => o.hbb[1])), x1 = Math.max(...os.map(o => o.hbb[2])), y1 = Math.max(...os.map(o => o.hbb[3]));
+  const c = $("#scv"), W = c.width / dpr, H = c.height / dpr - 40;
+  // show the target with plenty of surroundings (about 4x its size, at least 160 px of image) so relations can be checked
+  const bw = Math.max((x1 - x0) * 4, 160), bh = Math.max((y1 - y0) * 4, 160), sc = Math.max(Math.min(W / bw, H / bh), sFit().s);
+  SV = {s:sc, tx:W / 2 - (x0 + x1) / 2 * sc, ty:H / 2 - (y0 + y1) / 2 * sc}; drawSent();
+}
+(() => {
+  const c = $("#scv"); let drag = null;
+  const pos = ev => {const r = c.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]};
+  c.addEventListener("wheel", ev => {if(!S) return; ev.preventDefault(); const [x, y] = pos(ev); sZoomAt(x, y, Math.exp(-ev.deltaY * 0.0015))}, {passive:false});
+  c.addEventListener("mousedown", ev => {if(!S) return; ev.preventDefault(); const v = sView(); drag = {x:ev.clientX, y:ev.clientY, v}; c.style.cursor = "grabbing"});
+  window.addEventListener("mousemove", ev => {if(!drag) return; SV = {s:drag.v.s, tx:drag.v.tx + ev.clientX - drag.x, ty:drag.v.ty + ev.clientY - drag.y}; drawSent()});
+  window.addEventListener("mouseup", () => {if(drag){drag = null; c.style.cursor = ""}});
+  c.addEventListener("dblclick", () => {SV = null; drawSent()});
+  c.addEventListener("contextmenu", ev => ev.preventDefault());
+})();
+function sResize(){const r = $("#sstage").getBoundingClientRect(), c = $("#scv"); c.width = r.width * dpr; c.height = r.height * dpr; drawSent()}
+window.addEventListener("resize", () => {if(S && $("#sent").classList.contains("on")) sResize()});
+function drawSent(){
+  if(!S) return;
+  const c = $("#scv"), q = c.getContext("2d"), W = c.width / dpr, H = c.height / dpr;
+  const {s, tx, ty} = sView();
+  q.setTransform(dpr, 0, 0, dpr, 0, 0); q.clearRect(0, 0, W, H); q.save(); q.translate(tx, ty); q.scale(s, s);
+  q.imageSmoothingEnabled = s < 3; q.drawImage(S.img, 0, 0); q.imageSmoothingEnabled = true;
+  const e = S.rec.expressions[S.cur]; if(!e){q.restore(); return}
+  // only the object(s) the sentence describes, one colour, outline only; H hides it to see the object beneath
+  // (a zero-target sentence edited from an object shows that object, since the sentence was written about it)
+  const ids = new Set(e.targets && e.targets.length ? e.targets : (e.edited_from_targets || []));
+  const px = 1 / s, poly = o => {q.beginPath(); (o.obb || [[o.hbb[0], o.hbb[1]], [o.hbb[2], o.hbb[1]], [o.hbb[2], o.hbb[3]], [o.hbb[0], o.hbb[3]]]).forEach((p, i) => i ? q.lineTo(p[0], p[1]) : q.moveTo(p[0], p[1])); q.closePath()};
+  if(SALL) for(const o of S.objs){        // every labelled object, thin, in its category colour
+    poly(o); q.strokeStyle = "rgba(0,0,0,.5)"; q.lineWidth = 3 * px; q.stroke();
+    q.strokeStyle = COL[o.category] || "#fff"; q.lineWidth = 1.5 * px; q.stroke();
+  }
+  // the checker's pick, when it differs from the right answer: yellow dashed (drawn under the red)
+  const picked = new Set((e.check && e.check.picked) || []);
+  if(SHL) for(const o of S.objs) if(picked.has(o.id) && !ids.has(o.id)){
+    poly(o); q.setLineDash([6 * px, 4 * px]); q.strokeStyle = "rgba(0,0,0,.55)"; q.lineWidth = 4 * px; q.stroke();
+    q.strokeStyle = "#ffd60a"; q.lineWidth = 2.5 * px; q.stroke(); q.setLineDash([]);
+  }
+  if(SHL) for(const o of S.objs) if(ids.has(o.id)){
+    poly(o); q.strokeStyle = "rgba(0,0,0,.55)"; q.lineWidth = 4 * px; q.stroke();
+    q.strokeStyle = "#ff3b3b"; q.lineWidth = 2 * px; q.stroke();
+  }
+  q.restore();
+  $("#sHl").textContent = SHL ? "Highlight: on (H)" : "Highlight: off (H)";
+  $("#sHl").classList.toggle("on", SHL);
+  $("#sAll").textContent = SALL ? "All objects: on (A)" : "All objects: off (A)";
+  $("#sAll").classList.toggle("on", SALL);
+}
+function renderCards(){
+  const E = S.rec.expressions;
+  $("#sCount").textContent = `${E.filter(e => S.dec[e.expr_id]).length}/${E.length} checked`;
+  const vis = new Set(sVisible());
+  $("#sCards").innerHTML = E.map((e, i) => {
+    if(!vis.has(i)) return "";
+    const d = S.dec[e.expr_id], ck = e.check;
+    const chk = !ck ? '<span class="why">not checked by the machine yet</span>'
+      : ck.ok ? `<span class="chip st-done">checker found it ✓</span>`
+      : `<span class="chip st-rejected">checker: ${ck.picked == null ? "no answer" : e.n_type === "zero" ? "says an object matches" : ck.picked.length ? "picked another object (yellow dashed)" : "found nothing"}</span>`;
+    const c2 = e.check2, chk2 = !c2 ? "" : c2.ok ? '<span class="chip st-done">Gemma found it ✓</span>'
+      : `<span class="chip st-rejected">Gemma: ${c2.picked == null ? "no answer" : e.n_type === "zero" ? "says an object matches" : c2.picked.length ? "picked another object" : "found nothing"}</span>`;
+    const extra = [
+      e.fine_name ? `fine name: <b>${esc(e.fine_name)}</b> (block C)` : "",
+      e.category_ok === false ? `<span class="warn">writer doubts the category${e.category_fix ? ": maybe " + esc(e.category_fix) : ""}</span>` : "",
+      e.edited_from ? `edited from: “${esc(e.edited_from)}”${e.what ? " (" + esc(e.what) + ")" : ""}` : "",
+      e.abs_pos ? '<span class="warn">uses an image-position word</span>' : "",
+      ...(e.problems || []).map(p => `<span class="bad">⚠ ${esc(p)}</span>`),
+      ck && !ck.ok && ck.why ? `checker said: ${esc(ck.why)}` : "",
+      c2 && !c2.ok && c2.why ? `Gemma said: ${esc(c2.why)}` : ""].filter(Boolean);
+    return `<div class="sc${i === S.cur ? " cur" : ""}${d ? " " + d.decision : ""}" data-i="${i}">
+      <div class="meta"><span class="chip k-${e.kind}">${KIND[e.kind] || e.kind}${e.expr_type ? " · " + e.expr_type : ""}</span>
+        <span class="chip plain">block ${e.block}</span>${e.category ? `<span class="chip plain">${esc(e.category)}</span>` : ""}
+        ${e.audit ? '<span class="chip rerun">audit</span>' : ""}<span class="grow"></span>${chk}${chk2}</div>
+      <textarea rows="2" data-t="${i}">${esc(d ? d.text : e.text)}</textarea>
+      ${extra.map(x => `<div class="why">${x}</div>`).join("")}
+      <div class="row" style="margin-top:6px"><button class="primary" data-a="keep" data-i="${i}">Keep ⏎</button><button class="danger" data-a="reject" data-i="${i}">Reject X</button>
+        ${d ? `<button data-a="undo" data-i="${i}">Undo</button><span class="why">${d.decision === "edit" ? "kept with your edit" : d.decision === "keep" ? "kept" : "rejected"}</span>` : ""}</div></div>`;
+  }).join("") || `<div class="empty">${E.length ? "No sentence on this tile matches the filter." : "No sentences on this tile."}</div>`;
+  const cur = $(`#sCards .sc[data-i="${S.cur}"]`); if(cur) cur.scrollIntoView({block:"nearest"});
+  drawSent();
+}
+let sQueue = Promise.resolve();
+function decide(i, decision){
+  // applied on screen at once; saves go to the server one after another, so fast key presses never land on the wrong sentence
+  const e = S.rec.expressions[i], ta = $(`#sCards textarea[data-t="${i}"]`), text = (ta ? ta.value : e.text).trim();
+  if(decision === "undo") delete S.dec[e.expr_id];
+  else S.dec[e.expr_id] = {decision:decision === "keep" && text !== e.text ? "edit" : decision, text};
+  if(decision !== "undo"){const vis = sVisible(), n = vis.find(j => j > i && !S.dec[S.rec.expressions[j].expr_id]); S.cur = n != null ? n : (vis.find(j => j > i) ?? i)}
+  renderCards();
+  const tid = S.id;
+  sQueue = sQueue.then(() => api(`/api/expr/${encodeURIComponent(tid)}/decide`, {expr_id:e.expr_id, decision, text}))
+                 .catch(err => toast("Save failed: " + err.message + " (reload the page)", 6000));
+  if(sVisible().every(j => S.dec[S.rec.expressions[j].expr_id])) toast("All sentences shown on this tile are checked. → for the next tile.", 3000);
+}
+$("#sCards").addEventListener("click", e => {
+  const b = e.target.closest("[data-a]"); if(b){decide(+b.dataset.i, b.dataset.a); return}
+  const c = e.target.closest(".sc"); if(c && +c.dataset.i !== S.cur){S.cur = +c.dataset.i; renderCards()}
+});
+function sStep(d){
+  const ids = SL.rows.map(r => r.id), ok = new Set(sTiles().map(r => r.id));
+  for(let j = ids.indexOf(S.id) + d; j >= 0 && j < ids.length; j += d) if(ok.has(ids[j])){location.hash = "#/sent/" + encodeURIComponent(ids[j]); return}
+  toast(d > 0 ? "No more tiles with matching sentences." : "This is the first matching tile.", 2500);
+}
+$("#sBack").onclick = () => location.hash = "#/sentences";
+$("#sHl").onclick = () => {SHL = !SHL; drawSent()};
+$("#sAll").onclick = () => {SALL = !SALL; drawSent()};
+$("#sPrev").onclick = () => sStep(-1); $("#sNext").onclick = () => sStep(1);
+document.addEventListener("keydown", e => {
+  if(!S || !$("#sent").classList.contains("on") || $("#help").classList.contains("on")) return;
+  const typing = e.target.tagName === "TEXTAREA";
+  if(typing){
+    if(e.key === "Enter" && !e.shiftKey){e.preventDefault(); e.target.blur(); decide(S.cur, "keep")}
+    if(e.key === "Escape") e.target.blur();
+    return;
+  }
+  const n = S.rec.expressions.length;
+  const vis = sVisible(), k = vis.indexOf(S.cur);
+  if(e.key === "ArrowDown"){e.preventDefault(); if(k < vis.length - 1) S.cur = vis[k + 1]; renderCards()}
+  else if(e.key === "ArrowUp"){e.preventDefault(); if(k > 0) S.cur = vis[k - 1]; renderCards()}
+  else if(e.key === "Enter"){e.preventDefault(); decide(S.cur, "keep")}
+  else if(e.key.toLowerCase() === "x"){e.preventDefault(); decide(S.cur, "reject")}
+  else if(e.key.toLowerCase() === "e"){e.preventDefault(); const t = $(`#sCards textarea[data-t="${S.cur}"]`); if(t){t.focus(); t.setSelectionRange(t.value.length, t.value.length)}}
+  else if(e.key.toLowerCase() === "z"){e.preventDefault(); sZoomTarget()}
+  else if(e.key.toLowerCase() === "h"){e.preventDefault(); SHL = !SHL; drawSent()}
+  else if(e.key.toLowerCase() === "a"){e.preventDefault(); SALL = !SALL; drawSent()}
+  else if(e.key === "0"){e.preventDefault(); SV = null; drawSent()}
+  else if(e.key === "+" || e.key === "="){e.preventDefault(); const c = $("#scv"); sZoomAt(c.width / dpr / 2, c.height / dpr / 2, 1.4)}
+  else if(e.key === "-"){e.preventDefault(); const c = $("#scv"); sZoomAt(c.width / dpr / 2, c.height / dpr / 2, 1 / 1.4)}
+  else if(e.key === "ArrowRight"){e.preventDefault(); sStep(1)}
+  else if(e.key === "ArrowLeft"){e.preventDefault(); sStep(-1)}
+});
+
+/* ---------------- start ---------------- */
+(async () => {
+  VOCAB = await api("/api/vocab"); colours();
+  if(!location.hash || location.hash === "#") location.hash = "#/tiles"; else route();
+  if(!store.get("seenHelp", false)){store.set("seenHelp", true); $("#help").classList.add("on")}
+})();
+</script>
+</body>
+</html>

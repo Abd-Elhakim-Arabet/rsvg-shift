@@ -1,0 +1,50 @@
+{
+ "ign": {
+  "tiles": 950,
+  "gsd": [
+   0.25
+  ],
+  "objects_per_tile_median": 35.0,
+  "vehicle_length_px_median": 19.0,
+  "vehicle_score_median": 0.7294,
+  "uncertain_share": 0.23316376888618937
+ },
+ "naip": {
+  "tiles": 945,
+  "gsd": [
+   0.3,
+   0.6
+  ],
+  "objects_per_tile_median": 36.0,
+  "vehicle_length_px_median": 16.0,
+  "vehicle_score_median": 0.6842,
+  "uncertain_share": 0.33157701057139033
+ },
+ "pdok": {
+  "tiles": 1009,
+  "gsd": [
+   0.25
+  ],
+  "objects_per_tile_median": 33.0,
+  "vehicle_length_px_median": 20.0,
+  "vehicle_score_median": 0.7318,
+  "uncertain_share": 0.26184794329249966
+ },
+ "swisstopo": {
+  "tiles": 973,
+  "gsd": [
+   0.201,
+   0.202,
+   0.203,
+   0.204,
+   0.205,
+   0.206,
+   0.207,
+   0.208
+  ],
+  "objects_per_tile_median": 30.0,
+  "vehicle_length_px_median": 23.0,
+  "vehicle_score_median": 0.816,
+  "uncertain_share": 0.24930238326546642
+ }
+}
