@@ -54,30 +54,52 @@ format is described in the [dataset card](https://huggingface.co/datasets/HakimA
 
 ### Scoring a model
 
-Write one JSON line per expression:
+Wrap your model in a function that takes a PIL image and a sentence and returns a box, then call `evaluate`:
+
+```python
+import sys; sys.path.insert(0, "benchmark")       # from the root of this repository
+import rsvg_shift
+
+def predict(image, text):                         # image: PIL.Image (RGB), text: str
+    ...                                           # run your model
+    return [x1, y1, x2, y2]                       # pixels, upright box; None = "nothing matches"
+
+results = rsvg_shift.evaluate(predict, out="my_model", dior_root="path/to/DIOR-RSVG")
+```
+
+This downloads the benchmark (409 images, about 0.4 GB, cached afterwards), runs `predict` on all expressions, writes
+`my_model.jsonl` (an interrupted run resumes where it stopped) and `my_model.results.json`, and prints Pr@0.5 per block
+with 95% intervals and the shift gaps. `predict` may also return several boxes (`[[x1, y1, x2, y2], ...]`, best first)
+or a dict `{"boxes": [...], "scores": [...], "obbs": [...], "masks": [...]}`. Scores are used for block G and the
+"nothing matches" metrics (boxes below 0.5 are dropped there). `limit=50` gives a quick trial run, `blocks="BC"` keeps
+only some blocks.
+
+Block A is the DIOR-RSVG test set, which is not redistributed. `dior_root` points to your copy
+(https://github.com/ZhanYang-nwpu/RSVG-pytorch, with `JPEGImages/` and `Annotations/`); the 300 items are rebuilt from
+`benchmark/block_a_refs.jsonl` on the hub. Without it, blocks B, C and G are scored and the source gap A−B is not
+reported.
+
+Predictions made by your own code can be scored from the command line instead. Write one JSON line per expression:
 
 ```json
 {"image_id": "ign_ile-de-france_0034", "expr_id": "e1", "boxes": [[x1, y1, x2, y2]], "scores": [0.9]}
 ```
 
-Boxes are in pixels, upright, in corner format. An empty `boxes` list means "nothing matches". Optional `obbs`
-(4 corner points) and `masks` (COCO RLE) are scored too. Then:
-
 ```bash
-python benchmark/evaluate.py --gt rsvg_shift_v1.0.jsonl --pred my_model.jsonl --out results.json
-python benchmark/evaluate.py --gt rsvg_shift_v1.0.jsonl --pred a.jsonl --compare b.jsonl   # paired difference
+python benchmark/rsvg_shift.py download                         # fetch the data, print where it is
+python benchmark/rsvg_shift.py score my_model.jsonl --dior path/to/DIOR-RSVG
+python benchmark/evaluate.py --gt <data>/benchmark/rsvg_shift_v1.0.jsonl --pred a.jsonl --compare b.jsonl   # paired difference
 ```
 
-The metrics are Pr@0.5, Pr@0.7, mIoU and cumIoU for single targets, plus N-acc, T-acc and multi-target F1 for block G.
-They come with 95% bootstrap intervals over images, because expressions on the same image are not independent. Block A
-needs your own copy of the DIOR-RSVG test set. `benchmark/block_a_refs.jsonl` on the hub lists its 300 items (image
-file and target box) without DIOR-RSVG text or images; `benchmark/block_a.py` shows how they were drawn.
+The metrics are Pr@0.5 (main), Pr@0.7, mIoU and cumIoU for single targets, plus N-acc, T-acc and multi-target F1 for
+block G, with 95% bootstrap intervals over images, because expressions on the same image are not independent.
+`benchmark/baselines/` holds the runners of the ten models in the paper, as examples.
 
 ## Repository layout
 
 | path | what |
 |---|---|
-| `benchmark/` | `evaluate.py` (metrics), `export.py` (assembles the benchmark from reviewed tiles and checked expressions), `audit.py` (human audit), `block_a.py`, the model runners in `baselines/` and `rsvg_models/`, and `run_baselines.sh` |
+| `benchmark/` | `rsvg_shift.py` (one-call evaluation), `evaluate.py` (metrics), `export.py` (assembles the benchmark from reviewed tiles and checked expressions), `audit.py` (human audit), `block_a.py`, the model runners in `baselines/` and `rsvg_models/`, and `run_baselines.sh` |
 | `scripts/` | construction pipeline: tile locations from OpenStreetMap, tile download and quality gates, SAM 3 box stage, tile selection, expression writing and checking, hub upload |
 | `tool/` | review tool: correct boxes and masks tile by tile (with SAM assistance), and keep, edit or reject expressions |
 | `validation/` | validation of the box stage against xView and FAIR1M, and the near-duplicate (leakage) check |
